@@ -1,3 +1,0 @@
-**TEAM MEMBERS**
-* Burak Ömür
-* 
