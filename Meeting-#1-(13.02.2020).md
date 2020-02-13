@@ -69,7 +69,7 @@
 | 1 | Ertuğrul Bülbül | Create a Slack workspace | 15.02.2020 @23:00 |
 | 2 | Ahmet Dadak | Prepare the communication plan | 16.02.2020 @23:00 |
 | 3 | Hasan Ramazan Yurt | Create the `README` for repository | 16.02.2020 @23:00 |
-| 4 | Halil Umut Özdemir | Take meeting notes and upload it to repository | 16.02.2020 @23:00 |
+| 4 | Halil Umut Özdemir | Take meeting notes and upload it to repository | 15.02.2020 @23:00 |
 | 5 | Everyone | Find ideas about the label tags and sends their ideas on Slack | 16.02.2020 @12:00 |
 | 6 | Everyone | Create a research document for Assingment 1 | 16.02.2020 @12:00 |
 | 8 | Meltem Arslan | Summarize the GitHub repository research | 17.02.2020 @23:00 |
