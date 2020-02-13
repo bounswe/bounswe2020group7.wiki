@@ -20,7 +20,9 @@ ___
 
 :mag: **Research**
 * [**GitHub Repository Exploration**](https://github.com/bounswe/bounswe2020group7/wiki/Research:-GitHub-Repository-Exploration)
+  * [Contribution of individuals]()
 * [**Git as a version management system**](https://github.com/bounswe/bounswe2020group7/wiki/Research:-Git-as-a-version-management-system)
+  * [Contribution of individuals]()
 
 ___
 [:clock4: **Communication Plan**](https://github.com/bounswe/bounswe2020group7/wiki/Communication-Plan)
