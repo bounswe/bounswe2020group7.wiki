@@ -15,12 +15,12 @@ ___
 
 ___
 :ledger: **Meeting Notes**
-* [**Meeting #1**](#)
+* [**Meeting #1**](https://github.com/bounswe/bounswe2020group7/wiki/Meeting-%231)
 ___
 
 :mag: **Research**
-* [**GitHub Repository Exploration**](#)
-* [**Git as a version management system**](#)
+* [**GitHub Repository Exploration**](https://github.com/bounswe/bounswe2020group7/wiki/Research:-GitHub-Repository-Exploration)
+* [**Git as a version management system**](https://github.com/bounswe/bounswe2020group7/wiki/Research:-Git-as-a-version-management-system)
 
 ___
-[:clock4: **Communication Plan**](#)
+[:clock4: **Communication Plan**](https://github.com/bounswe/bounswe2020group7/wiki/Communication-Plan)
