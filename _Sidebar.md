@@ -15,7 +15,7 @@ ___
 
 ___
 :ledger: **Meeting Notes**
-* [**Meeting #1**](https://github.com/bounswe/bounswe2020group7/wiki/Meeting-%231)
+* [**Meeting #1**](https://github.com/bounswe/bounswe2020group7/wiki/Meeting-%231-(13.02.2020))
 ___
 
 :mag: **Research**
