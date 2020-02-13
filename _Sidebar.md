@@ -19,8 +19,8 @@ ___
 ___
 
 :mag: **Research**
-1. [**GitHub Repository Exploration**](#)
-2. [**Git as a version management system**](#)
+* [**GitHub Repository Exploration**](#)
+* [**Git as a version management system**](#)
 
 ___
 [:clock4: **Communication Plan**](#)
