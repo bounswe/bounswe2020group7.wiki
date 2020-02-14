@@ -25,5 +25,5 @@ Hi, I'm Mehmet. I'm junior computer engineering student in Boğaziçi University
 ## Contact With Me
 
 * [**Linkedin**](https://www.linkedin.com/in/mehmet-temizel-779b2814b/)
-* [**Mail**](mailto:meehmettemizel80@gmail.com)
+* [**Mail**](meehmettemizel80@gmail.com)
 * [**GitHub**](https://github.com/MEHMETTEMIZEL)
