@@ -1,5 +1,3 @@
-![Me](https://www.facebook.com/photo.php?fbid=1143535545719078&set=pob.100001879301636&type=3&theater)
-
 ## Who am i?
 
 Hi, I'm Mehmet. I'm junior computer engineering student in Boğaziçi University. I'm from Kadirli/Osmaniye. I graduated from Kahramanmaraş Süleyman Demirel Science High School.
