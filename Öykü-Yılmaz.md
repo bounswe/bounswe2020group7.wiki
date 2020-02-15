@@ -1,11 +1,11 @@
-![Me](https://i.vippng.com/png/small/355-3554387_create-digital-profile-icon-blue-profile-icon-png.png)
+![Me](C:\Users\Oyku\Desktop\oyku_yilmaz_pp.jpg)
 
 ## Who am I?
 
 A junior CmpE student in Bogazici University. Loves to learn new things, swimming, and also doing nothing.
 
 
-## Contact With Me
+## Contact
 
 * [**Linkedin**](https://www.linkedin.com/in/oykuyilmaz1)
 * E-Mail: <oykuyilmaz.228@gmail.com>
