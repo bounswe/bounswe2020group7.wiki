@@ -58,7 +58,7 @@
 
 * Hasan Ramazan Yurt is selected to create the `README` file of the repository. The content of the `README` file can change in the future.
 
-* The agenda of the meeting should be prepared before the meeting according to discussions on Slack in the next meetings. Everyone will read that week's assignment and be aware of the tasks given.
+* The agenda of the meeting should be prepared before the meeting according to discussions on Slack. Everyone will read that week's assignment and be aware of the tasks given.
 
 * We talked about the research of Assignment 1 and how the document will be created. We decide that everyone make their own research, Meltem Arslan and Öykü Yılmaz will summarize them. Both personal and summary documents will be on the wiki page in GitHub repository.
 
