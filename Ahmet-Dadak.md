@@ -12,4 +12,4 @@
 ## Contact
 
 * [**Linkedin**](https://www.linkedin.com/in/ahmetdadak)
-* [**Mail**](ahmetdadak06@gmail.com)
+* [**Mail**][mailto](ahmetdadak06@gmail.com)
