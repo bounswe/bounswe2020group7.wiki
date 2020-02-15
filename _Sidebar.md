@@ -19,8 +19,8 @@ ___
 ___
 
 :mag: **Research**
-* [**GitHub Repository Exploration**](https://github.com/bounswe/bounswe2020group7/wiki/Research:-GitHub-Repository-Exploration)
-* [**Git as a version management system**](https://github.com/bounswe/bounswe2020group7/wiki/Research:-Git-as-a-version-management-system)
+* [**GitHub Repository Exploration**](https://github.com/bounswe/bounswe2020group7/wiki/Research-GitHub-Repository-Exploration)
+* [**Git as a version management system**](https://github.com/bounswe/bounswe2020group7/wiki/Research-Git-as-a-version-management-system)
 
 
 ___
