@@ -9,4 +9,5 @@ A junior CmpE student in Bogazici University. Loves to learn new things, swimmin
 
 * [**Linkedin**](https://www.linkedin.com/in/oykuyilmaz1)
 * [**Mail**]<oykuyilmaz.228@gmail.com>
+* [mailto](mailto: oykuyilmaz.228@gmail.com)
 * [**GitHub**](https://github.com/oykuyilmaz1)
