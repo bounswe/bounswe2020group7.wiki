@@ -7,6 +7,6 @@ A junior CmpE student in Bogazici University. Loves to learn new things, swimmin
 
 ## Contact With Me
 
-* [**Linkedin**](www.linkedin.com/in/oykuyilmaz1)
+* [**Linkedin**](https://www.linkedin.com/in/oykuyilmaz1)
 * [**Mail**](oykuyilmaz.228@gmail.com)
 * [**GitHub**](https://github.com/oykuyilmaz1)
