@@ -43,7 +43,8 @@ Git lets developers see the entire timeline of their changes, decisions, and pro
 
 When you type `git init`, it creates a repository. That resembles the root if a tree:
 
-![1](https://user-images.githubusercontent.com/54734583/74591987-eb522100-502d-11ea-8feb-c043fcb13d93.jpg)
+![1](https://user-images.githubusercontent.com/54734583/74592713-13914e00-5035-11ea-8ef3-b0816f97976b.jpg)
+
 
 When you `git add` files, it creates a staging area like:
 
