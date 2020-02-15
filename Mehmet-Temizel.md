@@ -1,4 +1,4 @@
-![MehmetTemizel_pp](https://user-images.githubusercontent.com/44057947/74593986-43931e00-5042-11ea-973f-dc1d308faabe.jpeg)
+![MehmetTemizel_pp](https://user-images.githubusercontent.com/44057947/74594026-b3090d80-5042-11ea-8505-9b18b3cf84d2.jpeg)
 
 ## Who am i?
 
