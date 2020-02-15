@@ -1,3 +1,5 @@
+![MehmetTemizel_pp](https://user-images.githubusercontent.com/44057947/74593986-43931e00-5042-11ea-973f-dc1d308faabe.jpeg)
+
 ## Who am i?
 
 Hi, I'm Mehmet. I'm junior computer engineering student in Boğaziçi University. I'm from Kadirli/Osmaniye. I graduated from Kahramanmaraş Süleyman Demirel Science High School.
