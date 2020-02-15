@@ -2,11 +2,11 @@
 
 ## Who am I?
 
-A junior CmpE student in Bogazici University. Loves to learn new things, swimming, and also dong nothing.
+A junior CmpE student in Bogazici University. Loves to learn new things, swimming, and also doing nothing.
 
 
 ## Contact With Me
 
 * [**Linkedin**](https://www.linkedin.com/in/oykuyilmaz1)
-* [**Mail**](oykuyilmaz.228@gmail.com)
+* [**Mail**]<oykuyilmaz.228@gmail.com>
 * [**GitHub**](https://github.com/oykuyilmaz1)
