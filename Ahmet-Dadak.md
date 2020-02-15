@@ -1,24 +1,15 @@
-![Me](https://i.vippng.com/png/small/355-3554387_create-digital-profile-icon-blue-profile-icon-png.png)
+## About
 
-## Who am i?
-
-*
-
-## Where do i work/study?
-
-*
+* Junior computer engineering student at Bogazici University. Writes code, scripts, and lyrics. Interested in Web Applications and ML. Interested in sports, literature, design, and music.
 
 ## Things that i am skilled with
 
-*
-
-## Things that i love to do
-
-*
-
+* Java
+* C/C++
+* Python
+* HTML/CSS
 
 ## Contact With Me
 
-* [**Linkedin**]()
-* [**Mail**]()
-* [**Some Additional**]()
+* [**Linkedin**](https://www.linkedin.com/in/ahmetdadak)
+* [**Mail**](ahmetdadak06@gmail.com)
