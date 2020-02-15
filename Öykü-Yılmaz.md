@@ -1,4 +1,4 @@
-![Me](C:\Users\Oyku\Desktop\oyku_yilmaz_pp.jpg)
+![oyku_yilmaz_pp](https://user-images.githubusercontent.com/54734583/74590696-8bee1400-5021-11ea-8e0e-c4e4c33eea78.png)
 
 ## Who am I?
 
