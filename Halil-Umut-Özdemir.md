@@ -1,5 +1,3 @@
-![Me](https://i.vippng.com/png/small/355-3554387_create-digital-profile-icon-blue-profile-icon-png.png)
-
 ## Who am I?
 
 I am a junior student at Boğaziçi University and my major degree is in Computer Engineering, also I study a minor degree in Electrics and Electronics Engineering. As a student, I am a responsible and hardworking person. I want to work on Robotics in the future. Finally, I like everything about basketball.
