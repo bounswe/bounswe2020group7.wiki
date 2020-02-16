@@ -2,23 +2,22 @@
 
 ## Who am i?
 
-*
+*I am a junior Computer Engineering student at Boğaziçi University. I can describe myself as a human that is creative, sociable and an engineer ready to learn. Also, I am a passionate esports follower. 
 
 ## Where do i work/study?
 
-*
+*Intern at TUBITAK UZAY for 20 days
+*Intern at MuseBirds for 6 months
 
 ## Things that i am skilled with
 
-*
-
-## Things that i love to do
-
-*
-
+*Entrepreneurship
+*C++\C#
+*Python
+*HTML\CSS
+*Javascript
 
 ## Contact With Me
 
-* [**Linkedin**]()
-* [**Mail**]()
-* [**Some Additional**]()
+* [**Linkedin**](https://www.linkedin.com/in/hryurt/)
+* [**Mail**](h.ramazan.yurt@gmail.com)
