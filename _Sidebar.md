@@ -20,9 +20,7 @@ ___
 
 :mag: **Research**
 * [**GitHub Repository Exploration**](https://github.com/bounswe/bounswe2020group7/wiki/Research-GitHub-Repository-Exploration)
-  * [***Contribution Of Individuals***](https://github.com/bounswe/bounswe2020group7/wiki/Repository-Research:-Contribution-of-Individuals)
 * [**Git as a version management system**](https://github.com/bounswe/bounswe2020group7/wiki/Research-Git-as-a-version-management-system)
-  * [***Contribution Of Individuals***](https://github.com/bounswe/bounswe2020group7/wiki/Git-as-a-version-management-system:-Contribution-of-Individuals)
 
 
 ___
