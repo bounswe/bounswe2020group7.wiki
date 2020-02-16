@@ -79,31 +79,31 @@ When you type `git init`, it creates a repository. That resembles the root if a 
 
 When you `git add` files, it creates a staging area like:
 
-![2](https://user-images.githubusercontent.com/54734583/74592035-70d5d100-502e-11ea-8ce2-f6a5056c6b09.jpg)
+![2](https://user-images.githubusercontent.com/54734583/74609404-cc6d9080-50fa-11ea-9317-5fbd4515ee2e.jpg)
 
 When you `git commit`, you see that it gives this commit an id(it is A in the figure but normally it is a long hash, you can check Basic Terminology). Also your default branch(master in the figure) and head branch comes with you along your journey:
 
-![3](https://user-images.githubusercontent.com/54734583/74592041-84813780-502e-11ea-9832-9d354c1ea823.jpg)
+![3](https://user-images.githubusercontent.com/54734583/74609405-cd062700-50fa-11ea-87ff-4571ab24fd65.jpg)
 
 Then suppose you made a change and added this change. It creates another staging area on the top of your first commit:
 
-![4](https://user-images.githubusercontent.com/54734583/74592042-85b26480-502e-11ea-80d2-06d1399f7603.jpg)
+![4](https://user-images.githubusercontent.com/54734583/74609406-cd9ebd80-50fa-11ea-827d-7c9dcd61db5f.jpg)
 
 And when you `git commit`, the head and master branches come with you to your last commit. Also your commit has another id(in the figure it is B):
 
-![5](https://user-images.githubusercontent.com/54734583/74592054-8ba84580-502e-11ea-9af5-2a9178dd281d.jpg)
+![5](https://user-images.githubusercontent.com/54734583/74609407-cd9ebd80-50fa-11ea-8163-3771c2368280.jpg)
 
 Now, if you want to make changes but you do not want to mess with your original files, you create a branch. Let's call it feature. The code for that is `git branch branchname`. If you want to continiue with your new branch you need to `git checkout branchname`. Or you can type(in this case of course) `git checkout -b feature` to do both of the tasks in the same line:
 
-![6](https://user-images.githubusercontent.com/54734583/74592043-877c2800-502e-11ea-901a-ed48b9d194f3.jpg)
+![6](https://user-images.githubusercontent.com/54734583/74609409-ce375400-50fa-11ea-8df8-1ff07d9a20ed.jpg)
 
 So that you have a new branch, you can `git add` your changed files:
 
-![7](https://user-images.githubusercontent.com/54734583/74592044-8814be80-502e-11ea-8cc9-b8d8ef05fa29.jpg)
+![7](https://user-images.githubusercontent.com/54734583/74609410-ce375400-50fa-11ea-90d1-e37c06e20e2e.jpg)
 
 When you `git commit`, this time your selected branch(which is green) goes with this commit and your inactive branch(master, blue) stays where you leave it:
 
-![8](https://user-images.githubusercontent.com/54734583/74592047-8814be80-502e-11ea-8da4-8c850bce0bba.jpg)
+![8](https://user-images.githubusercontent.com/54734583/74609412-cecfea80-50fa-11ea-982e-5a9d21acc6e7.jpg)
 
 Now suppose you made some changes and added them and committed them three times:
 
@@ -120,19 +120,19 @@ Now suppose you made some changes and added them and committed them three times:
 `git commit`
  Then your tree should look like this:
 
-![9](https://user-images.githubusercontent.com/54734583/74592048-88ad5500-502e-11ea-98e4-7ac4766310b3.jpg)
+![9](https://user-images.githubusercontent.com/54734583/74609415-cf688100-50fa-11ea-9e73-97a90287b6f5.jpg)
 
 Now comes the good part, suppose you want to go back to the point where you left the master branch. All you need to do is `git checkout master`. your master branch becomes active(green) and your feature branch becomes inactive. Remember, head follows you no matter which branch is selected:
 
-![10](https://user-images.githubusercontent.com/54734583/74592049-8945eb80-502e-11ea-83e1-e1b7aa503368.jpg)
+![10](https://user-images.githubusercontent.com/54734583/74609416-cf688100-50fa-11ea-86c2-113fa81fc1bd.jpg)
 
 You can `git add files` and `git commit` and your tree becomes:
 
-![11](https://user-images.githubusercontent.com/54734583/74592051-8945eb80-502e-11ea-93b5-9a8ce7768e7a.jpg)
+![11](https://user-images.githubusercontent.com/54734583/74609417-d0011780-50fa-11ea-9bab-8dba425c23c5.jpg)
 
 And if you think that all changes are okay and you no longer need to seperate them, you can `git merge` and ta-daa, all your changes merge to one last commit:
 
-![12](https://user-images.githubusercontent.com/54734583/74592052-89de8200-502e-11ea-8958-ac3755ff76b5.jpg)
+![12](https://user-images.githubusercontent.com/54734583/74609419-d0011780-50fa-11ea-99de-0e59a4cc3f24.jpg)
 
 ## Additional links and References
 
