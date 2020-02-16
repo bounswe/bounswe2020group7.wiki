@@ -75,7 +75,7 @@ To make any change in the repository, the first files that have modification mus
 
 When you type `git init`, it creates a repository. That resembles the root if a tree:
 
-![1](https://user-images.githubusercontent.com/54734583/74591987-eb522100-502d-11ea-8feb-c043fcb13d93.jpg)
+![1](https://user-images.githubusercontent.com/54734583/74609357-7dbff680-50fa-11ea-85e3-b4987815edc7.jpg)
 
 When you `git add` files, it creates a staging area like:
 
