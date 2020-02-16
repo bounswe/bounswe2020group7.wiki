@@ -3,7 +3,7 @@
 Have you ever heard about Git or GitHub? Do you ever wonder how Git stores all the versions of you work? Or have you ever lost time just because you made a mistake somewhere in your project and cannot find your old version of code? No worries, you can find the answers you need in this research.
 
 Jump to:
-* [**What is a Version Control System?**](https://github.com/bounswe/bounswe2020group7/wiki/Git-Research-Final#whats-a-version-control-system)
+* [**What is a Version Control System?**](#whats-a-version-control-system)
 * [**What is Git and Why Do We Use It**](https://github.com/bounswe/bounswe2020group7/wiki/Git-Research-Final#what-is-git-and-why-do-we-use-it)
 * [**Basic Terminology**](https://github.com/bounswe/bounswe2020group7/wiki/Git-Research-Final#basic-terminology)
 * [**Basic Commands**](https://github.com/bounswe/bounswe2020group7/wiki/Git-Research-Final#basic-commands)
