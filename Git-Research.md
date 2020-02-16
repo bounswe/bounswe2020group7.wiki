@@ -7,7 +7,7 @@ Jump to:
 * [**What is Git and Why Do We Use It**](#what-is-git-and-why-do-we-use-it)
 * [**Basic Terminology**](#basic-terminology)
 * [**Basic Commands**](#basic-commands)
-* [**What do these commands do behind the curtains?**#what-do-these-commands-do-behind-the-curtains)
+* [**What do these commands do behind the curtains?**](#what-do-these-commands-do-behind-the-curtains)
 * [**Additional links and References**](#additional-links-and-references)
 
 ## What’s a version control system?
