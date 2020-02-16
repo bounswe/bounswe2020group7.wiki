@@ -1,4 +1,4 @@
-![Me](https://i.vippng.com/png/small/355-3554387_create-digital-profile-icon-blue-profile-icon-png.png)
+![Me](https://avatars3.githubusercontent.com/u/44054324?s=400&u=d5cb53ffbbd5809d29841fc894b73e5a5ddc590c&v=4)
 
 ## Who am i?
 
