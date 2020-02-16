@@ -4,11 +4,11 @@ Have you ever heard about Git or GitHub? Do you ever wonder how Git stores all t
 
 Jump to:
 * [**What is a Version Control System?**](#whats-a-version-control-system)
-* [**What is Git and Why Do We Use It**](https://github.com/bounswe/bounswe2020group7/wiki/Git-Research-Final#what-is-git-and-why-do-we-use-it)
-* [**Basic Terminology**](https://github.com/bounswe/bounswe2020group7/wiki/Git-Research-Final#basic-terminology)
-* [**Basic Commands**](https://github.com/bounswe/bounswe2020group7/wiki/Git-Research-Final#basic-commands)
-* [**What do these commands do behind the curtains?**](https://github.com/bounswe/bounswe2020group7/wiki/Git-Research-Final#what-do-these-commands-do-behind-the-curtains)
-* [**Additional links and References**](https://github.com/bounswe/bounswe2020group7/wiki/Git-Research-Final#what-do-these-commands-do-behind-the-curtains)
+* [**What is Git and Why Do We Use It**](#what-is-git-and-why-do-we-use-it)
+* [**Basic Terminology**](#basic-terminology)
+* [**Basic Commands**](#basic-commands)
+* [**What do these commands do behind the curtains?**#what-do-these-commands-do-behind-the-curtains)
+* [**Additional links and References**](#additional-links-and-references)
 
 ## What’s a version control system?
 A version control system tracks the history of changes as people and teams collaborate on projects together. Everyone can find out an old version of the project, and the code can be turned back to the earlier versions. They also can answer these questions about a change: Who made it, when was it made, the comments of the developers when these changes were made.
