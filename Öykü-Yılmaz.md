@@ -7,7 +7,7 @@ A junior CmpE student in Bogazici University. Loves to learn new things, swimmin
 ## Research
 
 * [**Git Research**](https://github.com/bounswe/bounswe2020group7/wiki/%C3%96yk%C3%BC-Y%C4%B1lmaz-Git-Research)
-
+* [**GitHub Repository Exploration**](https://github.com/bounswe/bounswe2020group7/wiki/%C3%96yk%C3%BC-Y%C4%B1lmaz-Repository-Exploration)
 
 
 ## Contact
