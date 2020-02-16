@@ -14,7 +14,7 @@ I am junior student in Bogazici University and my major is Computer Engineering.
 
 ## Researches
 * [**GitHub Repository**](https://github.com/bounswe/bounswe2020group7/wiki/Burak-%C3%96m%C3%BCr:-GitHub-Repository-Research)
-*
+* [**Git as a version management system**](https://github.com/bounswe/bounswe2020group7/wiki/Burak-%C3%96m%C3%BCr:-Git-as-a-version-management-system)
 
 ## Contact With Me
 
