@@ -46,7 +46,7 @@
 
 * We decide that Slack can be more useful for our communication. So we decide to create a Slack workspace.
 
-* Weekly meetings were set on Wednesdays @17:00 at Department. Date and place can be changed in the future.
+* Weekly meetings were set on Thursdays @17:00 at Department. Date and place can be changed in the future.
 
 * We decide that some labels for priority can be added. For additional label suggestions everyone will find ideas until 16.02.2020 @12:00 and send their ideas on Slack.
 
