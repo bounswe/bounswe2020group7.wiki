@@ -12,6 +12,10 @@ I am junior student in Bogazici University and my major is Computer Engineering.
 * Java
 * Python
 
+## Researches
+* [**GitHub Repository**](https://github.com/bounswe/bounswe2020group7/wiki/Burak-%C3%96m%C3%BCr:-GitHub-Repository-Research)
+*
+
 ## Contact With Me
 
 * [**Linkedin**](https://www.linkedin.com/in/burak-%C3%B6m%C3%BCr-1a3461131/)
