@@ -14,7 +14,44 @@ Let’s try to understand some key terminologies over here:
 ## Conclusion
 Git is an open source tool that empowers individuals or groups that work on a detailed project. Each user's commit contains the name of it, the description of the commit. Git is useful in cases where a team is working from remote areas. Since, any individual can make changes provided the access is given for the remote repository.
 
+## Essential git commands
+* **git config**
+  * Utility : To set your user name and email in the main configuration file.
+* **git init**
+  * Utility : To initialise a git repository for a new or existing project.
+* **git clone**
+  * Utility : To copy a git repository from remote source, also sets the remote to original source so that you can pull 
+again.
+* **git status**
+  * Utility : To check the status of files you’ve changed in your working directory, i.e, what all has changed since your last commit.
+* **git add**
+  * Utility : adds changes to stage/index in your working directory.
+* **git commit**
+  * Utility : commits your changes and sets it to new commit object for your remote.
+* **git push/git pull**
+  * Utility : Push or Pull your changes to remote. If you have added and committed your changes and you want to push them. Or if your remote has updated and you want those latest changes.
+
+* **git branch**
+  * Utility : Lists out all the branches.
+
+* **git checkout**
+  * Utility : Switch to different branches
+
+* **git stash**
+  * Utility : Save changes that you don’t want to commit immediately.
+
+* **git merge**
+  * Utility : Merge two branches you were working on.
+
+* **git reset**
+  * Utility : You know when you commit changes that are not complete, this sets your index to the latest commit that you want to work on with.
+
+* **git remote**
+  * Utility : To check what remote/source you have or add a new remote.
+
+
 ## References
 * https://towardsdatascience.com/git-version-control-system-666a1ffd85d3
 * https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control
+* https://dev.to/dhruv/essential-git-commands-every-developer-should-know-2fl
 
