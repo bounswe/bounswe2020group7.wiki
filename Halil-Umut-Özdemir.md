@@ -19,3 +19,9 @@ I am a junior student at Boğaziçi University and my major degree is in Compute
 * [Github](https://github.com/HUmutOzdemir)
 
 * E-mail : <halilumutozdemir10@gmail.com>
+
+## Research
+
+* [GitHub Repository Research](https://github.com/bounswe/bounswe2020group7/wiki/Halil-Umut-%C3%96zdemir-Repository-Research) 
+
+* [Git Research](https://github.com/bounswe/bounswe2020group7/wiki/Halil-Umut-%C3%96zdemir-Git-Research)
