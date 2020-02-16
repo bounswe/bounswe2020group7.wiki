@@ -8,7 +8,9 @@ Jump to:
 * [**Basic Terminology**](#basic-terminology)
 * [**Basic Commands**](#basic-commands)
 * [**What do these commands do behind the curtains?**](#what-do-these-commands-do-behind-the-curtains)
+* [**Conclusion**](#conclusion)
 * [**Additional links and References**](#additional-links-and-references)
+
 
 ## What’s a version control system?
 A version control system tracks the history of changes as people and teams collaborate on projects together. Everyone can find out an old version of the project, and the code can be turned back to the earlier versions. They also can answer these questions about a change: Who made it, when was it made, the comments of the developers when these changes were made.
@@ -33,6 +35,8 @@ Branching and merging is also a benefit of Git. With branches, Git can keep mult
 
 * Staging Area: A file that stores the information about the changes of your directory. These changes will be the information needed in the next commit.
 
+* SHA (Secure Hash Algorithm): A unique ID given to each commit.
+
 * Tagging: We can add some tags to our commits. With using these tags the important commits can be remembered. For example, at the end of the development of each version of the software, a tag can be added to remember to the last commit.
 
 * Branching: Branches can be thought of as a series of commits and some pointers that point the latest commit in that series. When a new branch is created, a new pointer is initialized at your current branch. If you make any commit to the new branch the old branch is not affected by this commit.
@@ -44,6 +48,8 @@ There are some merge conflict indicators that is explained in the picture
 
 
 ## Basic Commands
+
+`git config` - To set your user name and email in the main configuration file.
 
 `git init` - initializes a repository
 
@@ -64,6 +70,12 @@ There are some merge conflict indicators that is explained in the picture
 `git pull` - takes the updates from your remote
 
 `git merge` - combines two branches
+
+`git stash` - Save changes that you don’t want to commit immediately.
+
+`git reset` - You know when you commit changes that are not complete, this sets your index to the latest commit that you want to work on with.
+
+`git remote` - To check what remote/source you have or add a new remote.
 
 For more commands, you can check this [**link**](https://confluence.atlassian.com/bitbucketserver/basic-git-commands-776639767.html)
 
@@ -118,6 +130,7 @@ Now suppose you made some changes and added them and committed them three times:
 `git add files`
 
 `git commit`
+
  Then your tree should look like this:
 
 ![9](https://user-images.githubusercontent.com/54734583/74609415-cf688100-50fa-11ea-9e73-97a90287b6f5.jpg)
@@ -133,6 +146,10 @@ You can `git add files` and `git commit` and your tree becomes:
 And if you think that all changes are okay and you no longer need to seperate them, you can `git merge` and ta-daa, all your changes merge to one last commit:
 
 ![12](https://user-images.githubusercontent.com/54734583/74609419-d0011780-50fa-11ea-99de-0e59a4cc3f24.jpg)
+
+## Conclusion
+
+Git is an open source tool that empowers individuals or groups that work on a detailed project. Each user's commit contains the name of it, the description of the commit. Git is useful in cases where a team is working from remote areas. Since, any individual can make changes provided the access is given for the remote repository.
 
 ## Additional links and References
 
