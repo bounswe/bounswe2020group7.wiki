@@ -5,7 +5,7 @@
 
 * 
 ## Halil Umut Özdemir
-* 
+* https://github.com/bounswe/bounswe2020group7/wiki/Halil-Umut-%C3%96zdemir-Git-Research
 ## Hasan Ramazan Yurt
 * 
 ## Öykü Yılmaz
