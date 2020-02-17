@@ -1,6 +1,6 @@
 
 ***
-![Me](https://i.vippng.com/png/small/355-3554387_create-digital-profile-icon-blue-profile-icon-png.png)
+![Me](https://ibb.co/vLj5Q7g)
 
 ## Who am i?
 
