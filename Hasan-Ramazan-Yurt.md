@@ -17,7 +17,7 @@ I am a junior Computer Engineering student at Boğaziçi University. I can descr
 
 ## Research
 * [**Favorite GitHub Repos** ](https://github.com/bounswe/bounswe2020group7/wiki/Hasan-Ramazan-Yurt-GitHub-Repositories-Research)
-* [Git Research](https://github.com/bounswe/bounswe2020group7/wiki/Hasan-Ramazan-Yurt-Git-Research)
+* [**Git Research**](https://github.com/bounswe/bounswe2020group7/wiki/Hasan-Ramazan-Yurt-Git-Research)
 
 ## Contact With Me
 * [**Linkedin**](https://www.linkedin.com/in/hryurt/)
