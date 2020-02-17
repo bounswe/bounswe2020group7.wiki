@@ -1,5 +1,3 @@
-
-***
 ![me](https://user-images.githubusercontent.com/44380647/74687316-20ed3a80-51e5-11ea-996c-5d01372651b7.PNG)
 
 ## Who am i?
