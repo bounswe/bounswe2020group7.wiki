@@ -2,7 +2,7 @@
 
 ## Who am I?
 
-I'm a Computer Engineering student currently attending Boğaziçi University.
+I'm a Computer Engineering undergraduate currently attending Boğaziçi University.
 
 ## Programming Languages
 
