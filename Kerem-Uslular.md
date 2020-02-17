@@ -2,14 +2,14 @@
 
 ## Who am I?
 
-*I'm a Computer Engineering student currently attending Boğaziçi University.
+I'm a Computer Engineering student currently attending Boğaziçi University.
 
 ## Programming languages
 
-*Python
-*C#
-*C++
-*Java
+Python
+C#
+C++
+Java
 
 
 ## Contact With Me
