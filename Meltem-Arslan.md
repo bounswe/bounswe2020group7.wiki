@@ -2,23 +2,11 @@
 
 ## Who am i?
 
-* An undergraduate Computer Engineering student.
+* An undergraduate Computer Engineering student in Boğaziçi University.
 
-## Where do i work/study?
-
-*
-
-## Things that i am skilled with
-
-*
-
-## Things that i love to do
-
-*
 
 
 ## Contact With Me
 
-* [**https://www.linkedin.com/in/meltem-arslan-a30151144/**]()
-* [**E-mail: Meltemmarslannn@gmail.com**]()
-* [**Some Additional**]()
+* Linkedin: <https://www.linkedin.com/in/meltem-arslan-a30151144/>
+* E-Mail: <Meltemmarslannn@gmail.com>
