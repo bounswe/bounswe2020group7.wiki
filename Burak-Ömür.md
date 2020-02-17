@@ -5,7 +5,7 @@
 I am junior student in Bogazici University and my major is Computer Engineering. As a student, i can describe myself as an avid learner. In future, I want to work on Machine Learning more specificly Data Science.
 
 ## Work Experiences
-* I worked in Sutas as an intern 34 days long. My project was designing an Android App to help company. In other words, the design, implementation and test of app was on me.
+* I worked in Sutas as a Software Development Intern.
 
 ## Programming languages that i am experienced with
 * C++
