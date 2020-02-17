@@ -14,7 +14,7 @@ I'm a Computer Engineering student currently attending Boğaziçi University.
 
 ## Contact With Me
 
-* [**Linkedin**](www.linkedin.com/in/kerem-uslular-ba26bb128/)
+* [Linkedin](www.linkedin.com/in/kerem-uslular-ba26bb128/)
 * [**Mail**](kerem.uslular@hotmail.com)
 
 ## Research
