@@ -34,7 +34,7 @@
 
 * Discussion about the `README`
 
-* Select the issue tag and lables (also colors of them)
+* Select the issue tag and labels (also colors of them)
 
 * Create issues and assign the appropriate persons
 
