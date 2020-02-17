@@ -1,6 +1,6 @@
 
 ***
-![me](https://user-images.githubusercontent.com/44380647/74686936-2007d900-51e4-11ea-9b01-868ba4f41570.PNG)
+![me](https://user-images.githubusercontent.com/44380647/74687316-20ed3a80-51e5-11ea-996c-5d01372651b7.PNG)
 
 ## Who am i?
 
