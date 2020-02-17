@@ -4,7 +4,7 @@
 
 I'm a Computer Engineering student currently attending Boğaziçi University.
 
-## Programming languages
+## Programming Languages
 
 * Python
 * C#
@@ -12,10 +12,10 @@ I'm a Computer Engineering student currently attending Boğaziçi University.
 * Java
 
 
-## Contact With Me
+## Contact Me
 
-* [Linkedin](www.linkedin.com/in/kerem-uslular-ba26bb128/)
-* [**Mail**](kerem.uslular@hotmail.com)
+* [Linkedin](https://www.linkedin.com/in/kerem-uslular-ba26bb128/)
+* **Mail:**(kerem.uslular@hotmail.com)
 
 ## Research
 
