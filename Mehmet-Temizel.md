@@ -24,7 +24,7 @@ Hi, I'm Mehmet. I'm junior computer engineering student in Boğaziçi University
 
 ## Some Researches
 * [**My Favorite GitHub Repositories** ](https://github.com/bounswe/bounswe2020group7/wiki/Mehmet-TEM%C4%B0ZEL-GitHub-Repository-Research)
-* [**About Git**]()
+* [**About Git**](https://github.com/bounswe/bounswe2020group7/wiki/Mehmet-TEM%C4%B0ZEL-Git-Research)
 
 
 
