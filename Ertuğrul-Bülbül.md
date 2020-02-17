@@ -32,9 +32,12 @@
 
 * Eating dessert
 
+## Research
+
+* [**GitHub Repository Research**](https://github.com/bounswe/bounswe2020group7/wiki/Ertu%C4%9Frul-B%C3%BClb%C3%BCl-GitHub-Repository-Research)
+
 ## Contact With Me
 
 * [**Linkedin**](https://www.linkedin.com/in/ertu%C4%9Frul-b%C3%BClb%C3%BCl-3921a5141/)
 * [**GitHub**](https://github.com/ertbulbul)
-* [**Instagram**](https://www.instagram.com/ebulbull/?hl=tr)
 * Mail: ertbulbull@gmail.com
