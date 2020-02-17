@@ -19,6 +19,6 @@ I'm a Computer Engineering undergraduate currently attending Boğaziçi Universi
 
 ## Research
 
-* [GitHub Repository Research](https://github.com/bounswe/bounswe2020group7/wiki/Kerem-Uslular-GitHub-Repository-Research) 
+* [GitHub Repository Research](https://github.com/bounswe/bounswe2020group7/wiki/Kerem-Uslular-GitHub-Repository-Research)
 
 * [Git Research]()
