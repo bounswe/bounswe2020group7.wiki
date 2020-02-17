@@ -75,4 +75,4 @@ The basic steps to start working in a Git environment is to have a local reposit
 References:
 * https://www.git-tower.com/learn/git/ebook/en/command-line/basics/why-use-version-control
 * https://towardsdatascience.com/git-version-control-system-666a1ffd85d3
-* 
+* https://opensource.com/article/19/2/git-terminology
