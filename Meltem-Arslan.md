@@ -1,8 +1,8 @@
-![Me](https://i.vippng.com/png/small/355-3554387_create-digital-profile-icon-blue-profile-icon-png.png)
+![Me](https://avatars3.githubusercontent.com/u/44238703?s=400&u=43b508a561a2dd93fa187406802d2c372bd376f6&v=4)
 
 ## Who am i?
 
-*
+* An undergraduate Computer Engineering student.
 
 ## Where do i work/study?
 
@@ -19,6 +19,6 @@
 
 ## Contact With Me
 
-* [**Linkedin**]()
-* [**Mail**]()
+* [**https://www.linkedin.com/in/meltem-arslan-a30151144/**]()
+* [**E-mail: Meltemmarslannn@gmail.com**]()
 * [**Some Additional**]()
