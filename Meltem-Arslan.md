@@ -4,7 +4,10 @@
 
 * An undergraduate Computer Engineering student in Boğaziçi University.
 
+## Work Experiences
 
+* Worked at 3DUniversum as a Research & Development Intern. 
+* Worked at BluTV as a Product Development Intern.
 
 ## Contact With Me
 
