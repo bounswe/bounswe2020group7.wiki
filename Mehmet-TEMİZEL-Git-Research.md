@@ -9,17 +9,29 @@ Finally, sometimes several projects which are being run in parallel involve the 
 ## Some Basic Commands
 
 `git init` - This command adds a local Git repository to the project.
+
 `git clone <url>` - This command is used to clone an existing remote repository into your computer.
+
 `git status` - This command shows which files are in which states. (modified, staged, unmodified)
+
 `git add` - This command adds files to Git you want to track.
+
 `git add <path>` - This command begins tracking the file or the directory in the given path. Also, you can use the same command to stage file.
+
 `git commit` - This command commits the staging area. If you don't stage a file, after a commit, the file is still in the working directory as before.
+
 `git commit -a` - This command skips the staging area and commits all the tracked files.
+
 `git commit -m` - This command add README to initial commit.
+
 `git status` - Use git status to find out information regarding what files are modified and what files are there in the staging area.
+
 `git diff` - This command shows the difference between staged area and working directory.
+
 `git diff --staged` - This command shows difference between staged area and last commit.
+
 `git rm <filename>` - This command removes the file from the working directory and also from the index of Git.
+
 `git rm --cached <filename>` - This command removes the file from Git, but the file is still in your working directory.
 
 ## GitHub and the command line
