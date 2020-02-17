@@ -2,7 +2,7 @@
 
 ## Who am i?
 
-I am a junior Computer Engineering student at Boğaziçi University. I can describe myself as a human that is creative, sociable and an engineer ready to learn. Also, I am a passionate esports follower. 
+I am a junior Computer Engineering student at Boğaziçi University. I can describe myself as creative, sociable and an engineer ready to learn. Also, I am a passionate esports follower. 
 
 ## Where do i work/study?
 * Intern at TUBITAK UZAY for 20 days
