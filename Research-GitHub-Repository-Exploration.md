@@ -161,7 +161,18 @@ The solution to both of those problems is server rendering, also called static p
 * It provides highly optimized performance while doing these data operations.
 * The official documentation can be reachable from here <https://pandas.pydata.org/pandas-docs/stable>
 
+You can find the GitHub repositories I find interesting below:
 
+## [**gecko-dev**](https://github.com/mozilla/gecko-dev)
+* It is the current official git mirror of the Firefox code base.
+* "As I prefer Firefox over other web browsers, being able to see the source code of my favorite browser is exciting!" - Alperen Divriklioğlu
+
+## [**localstack**](https://github.com/localstack/localstack) 
+* LocalStack provides the same functionality and APIs as the real AWS cloud environment on your local machine, and therefore it allows apps using AWS for free.
+
+## [**linux**](https://github.com/torvalds/linux)
+* The repository stores the Linux kernel source code.
+* It had 24,065 contributors so far! (Probably the GitHub repository with the highest number of contributors!)
 
 ### **References**
 
@@ -185,4 +196,6 @@ The solution to both of those problems is server rendering, also called static p
 * <https://github.com/pytorch/pytorch>
 * <https://github.com/pandas-dev/pandas>
 * <https://www.geeksforgeeks.org/python-data-analysis-using-pandas/>
-
+* <https://github.com/mozilla/gecko-dev>
+* <https://github.com/localstack/localstack>
+* <https://github.com/torvalds/linux>
