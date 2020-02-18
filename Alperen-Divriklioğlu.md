@@ -1,24 +1,25 @@
-![Me](https://i.vippng.com/png/small/355-3554387_create-digital-profile-icon-blue-profile-icon-png.png)
+## Who am I?
 
-## Who am i?
+I'm Alperen, a junior computer engineering student at Boğaziçi University. 
 
-*
+## Work experience
 
-## Where do i work/study?
+* I worked as a student assistant for "CMPE 150: Introduction to Computing" and "ENG 101: Introduction to Computers" courses for three years in total, between 2016 and 2019.
+* I worked as a software engineering intern at Fazla Gıda (during the the summer terms of 2017 and 2018) and Lifemote Networks (during the summer of 2019)
 
-*
+## Things that I am skilled with
 
-## Things that i am skilled with
+* Python
+* C
+* Shell scripting
 
-*
+## Things I love doing
 
-## Things that i love to do
-
-*
-
+* Long walks
+* Cooking
 
 ## Contact With Me
 
-* [**Linkedin**]()
-* [**Mail**]()
-* [**Some Additional**]()
+* [**Github**](https://github.com/alperendivriklioglu)
+* [**Linkedin**](https://www.linkedin.com/in/alperen-divriklioglu/)
+* [**Mail**](alperen.divriklioglu@boun.edu.tr)
