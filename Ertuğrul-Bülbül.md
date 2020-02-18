@@ -2,7 +2,7 @@
 
 ## Who am i?
 
-* Hi, I am Ertuğrul Bülbül. I am a junior Computer Engineering student at Boğaziçi University. I like playing and watching all kinds of sports. I am trying to be a computer engineer and I'll be...
+* Hi, I am Ertuğrul Bülbül. I am a junior Computer Engineering student at Boğaziçi University. I like playing and watching all kinds of sports. I am trying to be a computer engineer.
 
 ## Where do i work/study?
 
