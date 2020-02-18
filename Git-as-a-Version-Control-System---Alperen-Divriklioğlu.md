@@ -55,4 +55,4 @@ To use Git, developers use specific commands to copy, create, change, and combin
 
 ## References
 
-[Git Handbook - GitHub](https://guides.github.com/introduction/git-handbook/)
+[Git Handbook - GitHub Guides](https://guides.github.com/introduction/git-handbook/)
