@@ -1,5 +1,5 @@
 
-Here, you can find the repositories I find useful and the brief descriptions taken from their GitHub pages.
+Here, you can find the repositories that we find useful and the brief descriptions taken from their GitHub pages.
 
 ## [**VS Code**](https://github.com/microsoft/vscode)
 
