@@ -13,10 +13,9 @@ I'm Alperen, a junior computer engineering student at Boğaziçi University.
 * C
 * Shell scripting
 
-## Things I love doing
+## Things I love
 
-* Long walks
-* Cooking
+Long walks and cooking
 
 ## Contact With Me
 
