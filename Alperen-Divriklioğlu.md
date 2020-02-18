@@ -21,4 +21,4 @@ Long walks and cooking
 
 * [**Github**](https://github.com/alperendivriklioglu)
 * [**Linkedin**](https://www.linkedin.com/in/alperen-divriklioglu/)
-* [**Mail**](alperen.divriklioglu@boun.edu.tr)
+* [**Mail**](mailto:alperen.divriklioglu@boun.edu.tr)
