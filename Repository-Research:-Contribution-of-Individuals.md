@@ -19,4 +19,4 @@
 ## Ertuğrul Bülbül
 * 
 ## Alperen Divriklioğlu
-* 
+* https://github.com/bounswe/bounswe2020group7/wiki/Alperen-Divriklio%C4%9Flu-Repository-Research
