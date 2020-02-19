@@ -18,7 +18,8 @@ A version control system tracks the history of changes as people and teams colla
 Version control software helps prevent concurrent work from conflicting. So, 2 different developers can make changes to different parts of the same code.
 
 Here is an image that shows the distributed control system mechanism:
-![1234] (https://camo.githubusercontent.com/f959a3b1cddb6ecca2350e32df2eb93569a0e63b/68747470733a2f2f6769742d73636d2e636f6d2f626f6f6b2f656e2f76322f696d616765732f64697374726962757465642e706e67)
+![](https://camo.githubusercontent.com/f959a3b1cddb6ecca2350e32df2eb93569a0e63b/68747470733a2f2f6769742d73636d2e636f6d2f626f6f6b2f656e2f76322f696d616765732f64697374726962757465642e706e67)
+
 ## What is Git and why do we use it?
 From the definition of the official website of Git, "Git is a free and open source distributed version control system designed to handle everything from small to very large projects with speed and efficiency."
 
