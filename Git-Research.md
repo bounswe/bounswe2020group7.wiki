@@ -23,11 +23,15 @@ Here is an image that shows the distributed control system mechanism:
 ## What is Git and why do we use it?
 From the definition of the official website of Git, "Git is a free and open source distributed version control system designed to handle everything from small to very large projects with speed and efficiency."
 
-Git lets developers see the entire timeline of their changes, decisions, and progression of any project in one place. 
+* Collaboration: With a Version Control System, everybody on the team is able to work absolutely freely - on any file at any time. The VCS will later allow you to merge all the changes into a common version. There's no question where the latest version of a file or the whole project is. It's in a common, central place: your version control system.
 
-Also, it is easy for developers to communicate through Git. 
+* Storing Versions: Saving a version of your project after making changes is an essential habit. But without a VCS, this becomes tedious and confusing very quickly. A version control system acknowledges that there is only one project. Therefore, there's only the one version on your disk that you're currently working on. Everything else - all the past versions and variants - are neatly packed up inside the VCS. When you need it, you can request any version at any time and you'll have a snapshot of the complete project right at hand.
 
-Branching and merging is also a benefit of Git. With branches, Git can keep multiple streams of work independent from each other while also providing the feature to merge them. So, for any software different branches can be created for the development part and in the end, all branches can be merged.
+* Restoring Previous Versions: Being able to restore older versions of a file (or even the whole project) effectively means one thing: you can't mess up! If the changes you've made lately prove to be garbage, you can simply undo them in a few clicks. Knowing this should make you a lot more relaxed when working on important bits of a project.
+
+* Understanding What Happened: Every time you save a new version of your project, your VCS requires you to provide a short description of what was changed. Additionally (if it's a code / text file), you can see what exactly was changed in the file's content. This helps you understand how your project evolved between versions.
+
+* Backup: A side-effect of using a distributed VCS like Git is that it can act as a backup; every team member has a full-blown version of the project on his disk - including the project's complete history. Should your beloved central server break down (and your backup drives fail), all you need for recovery is one of your teammates' local Git repository.
 
 
 ## Basic Terminology
@@ -168,3 +172,9 @@ https://dev.to/dhruv/essential-git-commands-every-developer-should-know-2fl
 https://guides.github.com/introduction/git-handbook/#basic-git
 
 https://git-scm.com
+
+https://www.git-tower.com/learn/git/ebook/en/command-line/basics/why-use-version-control
+
+https://towardsdatascience.com/git-version-control-system-666a1ffd85d3
+
+https://opensource.com/article/19/2/git-terminology
