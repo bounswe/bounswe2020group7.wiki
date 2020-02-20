@@ -1,11 +1,42 @@
 ___
 
-**Welcome** to the Group 7's wiki!
-* Here you can find general documentation about our project, group members, meeting logs and issues that we have faced.
+# **Welcome** to the Group 7's wiki!
+
+
+## About Us
+* We are some junior computer students at Boğaziçi University and we take CMPE 352 course with together. They call us as a Group 7 but we are a team. 
+* Here you can find general documentation about our project, group members, meeting notes and communication plan.
+
+![WhatsApp Image 2020-02-20 at 12 23 00](https://user-images.githubusercontent.com/44057947/74977199-512e1680-543b-11ea-8719-fccd2b0bc3e3.jpeg)
+## Who we are
+* [***Ahmet Dadak***](https://github.com/bounswe/bounswe2020group7/wiki/Ahmet-Dadak)
+* [***Alperen Divriklioğlu***](https://github.com/bounswe/bounswe2020group7/wiki/Alperen-Divriklio%C4%9Flu)
+* [***Burak Ömür***](https://github.com/bounswe/bounswe2020group7/wiki/Burak-%C3%96m%C3%BCr)
+* [***Ertuğrul Bülbül***](https://github.com/bounswe/bounswe2020group7/wiki/Ertu%C4%9Frul-B%C3%BClb%C3%BCl)
+* [***Halil Umut Özdemir***](https://github.com/bounswe/bounswe2020group7/wiki/Halil-Umut-%C3%96zdemir)
+* [***Hasan Ramazan Yurt***](https://github.com/bounswe/bounswe2020group7/wiki/Hasan-Ramazan-Yurt)
+* [***Kerem Uslular***](https://github.com/bounswe/bounswe2020group7/wiki/Kerem-Uslular)
+* [***Mehmet Temizel***](https://github.com/bounswe/bounswe2020group7/wiki/Mehmet-Temizel)
+* [***Meltem Arslan***](https://github.com/bounswe/bounswe2020group7/wiki/Meltem-Arslan)
+* [***Öykü Yılmaz***](https://github.com/bounswe/bounswe2020group7/wiki/%C3%96yk%C3%BC-Y%C4%B1lmaz)
+
+
+
 ___
 
-# About Us
+## Project
+* Project information will be upload in future.
 
-* Some kind of things
+## :mag: **Some Researches**
+* [**GitHub Repository Exploration**](https://github.com/bounswe/bounswe2020group7/wiki/Research-GitHub-Repository-Exploration)
+* [**Git as a version management system**](https://github.com/bounswe/bounswe2020group7/wiki/Git-Research)
+
+## :clock4: Communication Plan
+* [ **Communication Plan**](https://github.com/bounswe/bounswe2020group7/wiki/Communication-Plan)
+
+
+## :ledger: **Meeting Notes**
+* [**Meeting #1 (13.02.2020)**](https://github.com/bounswe/bounswe2020group7/wiki/Meeting-%231-(13.02.2020))
+
 
 ___
