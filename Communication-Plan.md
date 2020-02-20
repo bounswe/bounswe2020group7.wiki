@@ -2,7 +2,7 @@
 
 | Who | Why | When | Where |
 | --- | --- | --- | --- |
-| All team members | Weekly Meeting | Thursday afternoons - 17.00 | CMPE Lounge |
+| All team members | Weekly Meeting | Thursday - 12.00 | CMPE Lounge |
 | All team members | Discussion about project | Anytime | Online communication platforms |
 | All team members | Urgent issues | When necessary | Online communication platforms |
 
