@@ -26,7 +26,7 @@
 
 * Watching basketball
 
-* Thinking basketball
+* Thinking about basketball
 
 * Eating dessert
 
@@ -38,4 +38,4 @@
 
 * [**Linkedin**](https://www.linkedin.com/in/ertu%C4%9Frul-b%C3%BClb%C3%BCl-3921a5141/)
 * [**GitHub**](https://github.com/ertbulbul)
-* Mail: ertbulbull@gmail.com
+* ertbulbull@gmail.com
