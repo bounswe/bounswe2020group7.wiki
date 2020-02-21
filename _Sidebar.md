@@ -4,7 +4,7 @@ ___
 
 ___
 
-:construction: **Project: Academic Colloboration Platform**
+:construction: **Project: AC Platform**
 * [**Requirements**](https://github.com/bounswe/bounswe2020group7/wiki/Project-Requirements)
 
 
