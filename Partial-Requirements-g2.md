@@ -24,7 +24,7 @@
             2. **Filtered Search**
                 1. _Users are able to search content concerning the research area, topic, scope and difficulty._ 
         2. **W3C Activity Stream Protocol**
-            1. _The activities on the platform are expressed as a stream. _
+            1. _The activities on the platform are expressed as a stream._
 2. **Non-Functional Requirements**
     1. **Performance**
     2. **Database**
