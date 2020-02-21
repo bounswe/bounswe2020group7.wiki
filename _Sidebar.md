@@ -1,6 +1,16 @@
 ___
 [:house: **Home**](https://github.com/bounswe/bounswe2020group7/wiki)
+
+
 ___
+
+:construction: **Project: Academic Colloboration Platform**
+* [**Requirements**](https://github.com/bounswe/bounswe2020group7/wiki/Project-Requirements)
+
+
+___
+
+
 :family: **Team Members**
 * [***Burak Ömür***](https://github.com/bounswe/bounswe2020group7/wiki/Burak-%C3%96m%C3%BCr)
 * [***Meltem Arslan***](https://github.com/bounswe/bounswe2020group7/wiki/Meltem-Arslan)
@@ -26,4 +36,5 @@ ___
 
 
 ___
+
 [:clock4: **Communication Plan**](https://github.com/bounswe/bounswe2020group7/wiki/Communication-Plan)
