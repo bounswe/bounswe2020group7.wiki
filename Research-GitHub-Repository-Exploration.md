@@ -89,14 +89,6 @@ Here you can find details about [Next.js](https://github.com/zeit/next.js/) - Ah
 * It has a showcase page which is very good for an app to show its importance.
 * Main reason i pick this, it has very wide community that contributes to its development which is interesting to see for an open-source. -Burak Ömür
 
-
-## [**openpilot**](https://github.com/commaai/openpilot)
-
-* Open to improvement.
-* Very widely used, over 14 million.
-* Website is https://comma.ai/
-
-
 ## [**FreeCodeCamp**](https://github.com/freeCodeCamp/freeCodeCamp)
 
 * Widely used non-profit repository for learning to code and help others to do so.
