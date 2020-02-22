@@ -35,8 +35,6 @@ I chose this repository for two reasons. Firstly, it is a simple and nice readme
 
 Here you can find details about [Next.js](https://github.com/zeit/next.js/) - Ahmet Dadak.
 
-* Here you can find details about [Flask](https://github.com/pallets/flask)
-
 ## [Coding Interview University](https://github.com/jwasham/coding-interview-university)
 * It is very useful to see what is a code interview and how it works.
 * It is a self-taught repo.
