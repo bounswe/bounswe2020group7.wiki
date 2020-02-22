@@ -74,20 +74,20 @@ Here you can find details about [Next.js](https://github.com/zeit/next.js/) - Ah
 * In the wiki page of the repository, there is detailed information about versions of the library. Also, they archive all of their meeting notes in their repository(2008 to 2020). In meeting notes, they explained the agenda and action items of the meeting as short as possible. This feature can make old meeting notes more reusable.
 
 ## [**Fish**](https://github.com/fish-shell/fish-shell)
-* "What i most like on fish is that it foresees the command you want to write on shell. It remembers previous and auto completes. Shortly, it makes your life more more easier."  -Burak Ömür
-* An easy to use shell
-* It has good documentation
-* It has a special website as https://fishshell.com/
+* It has a FAQ page which is interesting to me.
+* It has very good documentation on https://fishshell.com/ and issuing system of it works well.
+* It uses gitter and/or irc to take other user's questions which is very interesting. -Burak Ömür
 
 ## [**FastAPI**](https://github.com/tiangolo/fastapi)
-* It is a known web framework for python.
-* You can code with it faster and more errorrlessly.
-* It has tutorials and documentation on special website as https://fastapi.tiangolo.com/
+* It has many tutorials, and examples of usage of it.
+* It uses a different documentation place that is rather than github wiki, it uses https://fastapi.tiangolo.com/ to document itself.
+* Main reason i like it that, It has "Opinions" section on wiki&readme that shows some people's opinions about api. -Burak Ömür
 
 ## [**ReactNative**](https://github.com/facebook/react-native)
-* It is from a huge company as Facebook.
-* It has very well documentation on https://facebook.github.io/react-native/
-* "What i like on ReactNative is that it is very widely used mobile code platform using JavaScript, and so that it has so many solved issues and bugs. There are many available resources." -Burak Ömür
+* It is from a huge company as Facebook which took my interest.
+* It has very well documentation on https://facebook.github.io/react-native/ and resource.
+* It has a showcase page which is very good for an app to show its importance.
+* Main reason i pick this, it has very wide community that contributes to its development which is interesting to see for an open-source. -Burak Ömür
 
 
 ## [**openpilot**](https://github.com/commaai/openpilot)
