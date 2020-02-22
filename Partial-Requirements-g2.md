@@ -1,10 +1,12 @@
 # 1. Functional Requirements
 ## 1.1. User Requirements
+
+
 <details>
 <summary><b>1.1.1. Sign Up</b></summary><br>
-<i>Guests may sign up and create their profiles.</i>
-<br><br>1.1.1.1. Private Accounts 
-<br>1.1.1.1. Public Accounts  
+<i>Guests may sign up and create their profiles.</i><br>
+<br>1.1.1.1. Private Accounts <br>
+<br>1.1.1.1. Public Accounts  <br>
 </details>
 
 <details>
@@ -33,9 +35,6 @@
 </ul>
 <br>1.1.3.5. Followers / Following Profiles 
 </details>
-
-
-
 
 <details>
 <summary><b>1.1.4. Events</b></summary>
@@ -75,6 +74,12 @@
 <summary><b>1.1.6. Disciplinary Studies</b></summary>
 <br>1.1.6.1. List of the people with the same disciplinaries 
 </details>
+
+
+
+
+
+
 
 ## 1.2. System Requirements
 <details>
