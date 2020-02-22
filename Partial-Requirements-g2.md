@@ -1,10 +1,10 @@
 # 1. Functional Requirements
 ## 1.1. User Requirements
 <details>
-<summary><b>1.1.1. Sign Up</b></summary>
-Guests may sign up and create their profiles.
-<h4>1.1.1.1. Private Accounts </h4> 
-<h4>1.1.1.1. Public Accounts </h4> 
+<summary><b>1.1.1. Sign Up</b></summary><br>
+<i>Guests may sign up and create their profiles.</i>
+<br><br>1.1.1.1. Private Accounts 
+<br>1.1.1.1. Public Accounts  
 </details>
 
 <details>
@@ -13,25 +13,25 @@ Guests may sign up and create their profiles.
 
 <details>
 <summary><b>1.1.3. Profile</b> </summary>
-<h4>1.1.3.1. Comments and Ratings </h4> 
+<br>1.1.3.1. Comments and Ratings  
 <ul>
     <li><i>Users have comments and ratings section on profile page.</i></li>
     <li><i>Users are able to rate and comment their colloborators.</i></li>
 </ul>
-<h4>1.1.3.2. Personal Calendar </h4> 
+<br>1.1.3.2. Personal Calendar  
 <ul>
     <li><i>There will be a calendar that shows upcoming events. (upcoming conferences, special issues, submission deadlines, and link to cfp docs)</i></li>
 </ul>
-<h4>1.1.3.3. Event/Project Creation </h4> 
+<br>1.1.3.3. Event/Project Creation  
 <ul>
     <li><i>Author Users are able to create conference/journal/project processes and manage them.</i></li>
-</ul><h4>1.1.3.4. Project Tracking </h4> 
+</ul><br>1.1.3.4. Project Tracking  
 <ul>
     <li><i>Colloborator Users are able to track and manage the project using Project Management Tab.</i></li>
     <li><i>Colloborators are able to share information documents to project page.</i></li>
     <li><i>Colloborators are able to create certain events to improve projects.</i></li>
 </ul>
-<h4>1.1.3.5. Followers / Following Profiles </h4>
+<br>1.1.3.5. Followers / Following Profiles 
 </details>
 
 
@@ -39,11 +39,11 @@ Guests may sign up and create their profiles.
 
 <details>
 <summary><b>1.1.4. Events</b></summary>
-<h4>1.1.4.1. Date </h4>
-<h4>1.1.4.2. Link to CFP(call for papers) files </h4>
-<h4>1.1.4.3. Submission Deadlines </h4>
-<h4>1.1.4.4. Holders </h4>
-<h4>1.1.4.5. Tags </h4>
+<br>1.1.4.1. Date 
+<br>1.1.4.2. Link to CFP(call for papers) files 
+<br>1.1.4.3. Submission Deadlines 
+<br>1.1.4.4. Holders 
+<br>1.1.4.5. Tags 
 <ul>
     <li><i>Helps in the search</i></li>
 </ul>
@@ -51,7 +51,7 @@ Guests may sign up and create their profiles.
 
 <details>
 <summary><b>1.1.5. Project/Paper calls</b></summary>
-<h4>1.1.5.1. Who can join </h4>
+<br>1.1.5.1. Who can join 
 <h5>1.1.5.1.1. Public </h5>
 <ul>
     <li><i>Any collaborator may request to join the team of authors.</i></li>
@@ -60,34 +60,34 @@ Guests may sign up and create their profiles.
 <ul>
     <li><i>This post cannot be seen by the users but the creator of the post can invite any academician to participate.</i></li>
 </ul>
-<h4>1.1.5.2. Date </h4>
-<h4>1.1.5.3. Link to CFP(call for papers) files </h4>
-<h4>1.1.5.4. Submission Deadlines </h4>
-<h4>1.1.5.5. Holders </h4>
-<h4>1.1.5.6. Tags </h4>
+<br>1.1.5.2. Date 
+<br>1.1.5.3. Link to CFP(call for papers) files 
+<br>1.1.5.4. Submission Deadlines 
+<br>1.1.5.5. Holders 
+<br>1.1.5.6. Tags 
 <ul>
     <li><i>Helps in the search</i></li>
 </ul>
-<h4>1.1.5.7. Milestones </h4>
+<br>1.1.5.7. Milestones 
 </details>
 
 <details>
 <summary><b>1.1.6. Disciplinary Studies</b></summary>
-<h4>1.1.6.1. List of the people with the same disciplinaries </h4>
+<br>1.1.6.1. List of the people with the same disciplinaries 
 </details>
 
 ## 1.2. System Requirements
 <details>
 <summary><b>1.2.1. Search</b></summary>
-<h4>1.2.1.1. Keyword Search </h4> 
+<br>1.2.1.1. Keyword Search  
 <ul>
     <li><i>Users are able to search content using keywords</i></li>
 </ul>
-<h4>1.2.1.2. Filtered Search </h4> 
+<br>1.2.1.2. Filtered Search  
 <ul>
     <li><i>Users are able to search content concerning the research area, topic, scope and difficulty.</i></li>
 </ul>
-<h4>1.2.1.3. Semantic Search </h4> 
+<br>1.2.1.3. Semantic Search  
 <ul>
     <li><i>Users are able to search content with tags to extend scope of their research.</i></li>
 </ul>
@@ -102,9 +102,9 @@ Guests may sign up and create their profiles.
 
 <details>
 <summary><b>1.2.3. Project/Journal/Conference Management</b></summary>
-<h4>1.2.3.1. Set the deadlines </h4> 
-<h4>1.2.3.2. Set the milestones </h4> 
-<h4>1.2.3.3. Prepare the submission document/article </h4> 
+<br>1.2.3.1. Set the deadlines  
+<br>1.2.3.2. Set the milestones  
+<br>1.2.3.3. Prepare the submission document/article  
 <ul>
     <li><i>This file can be accessed by the collaborators simultaneously.</i></li>
 </ul>
