@@ -1,4 +1,4 @@
-![Me](https://avatars1.githubusercontent.com/u/keremuslular)
+![Me](https://avatars3.githubusercontent.com/u/45578933?s=400&v=4)
 
 ## Who am I?
 
