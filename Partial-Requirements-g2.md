@@ -1,18 +1,18 @@
 # 1. Functional Requirements
 ## 1.1. User Requirements
 <details>
-<summary>**1.1.1. Sign Up**</summary>
+<summary><b>1.1.1. Sign Up</b></summary>
 Guests may sign up and create their profiles.
 <h4>1.1.1.1. Private Accounts </h4> 
 <h4>1.1.1.1. Public Accounts </h4> 
 </details>
 
 <details>
-<summary>**1.1.2. Sign In**</summary>
+<summary><b>1.1.2. Sign In</b></summary>
 </details>
 
 <details>
-<summary>**1.1.3. Profile **</summary>
+<summary><b>1.1.3. Profile</b> </summary>
 <h4>1.1.3.1. Comments and Ratings </h4> 
 <ul>
     <li><i>Users have comments and ratings section on profile page.</i></li>
@@ -33,9 +33,8 @@ Guests may sign up and create their profiles.
 </ul>
 </details>
 
-
 <details>
-<summary>**1.1.4. Events**</summary>
+<summary><b>1.1.4. Events</b></summary>
 <h4>1.1.4.1. Date </h4>
 <h4>1.1.4.2. Link to CFP(call for papers) files </h4>
 <h4>1.1.4.3. Submission Deadlines </h4>
@@ -47,7 +46,7 @@ Guests may sign up and create their profiles.
 </details>
 
 <details>
-<summary>**1.1.5. Project/Paper calls**</summary>
+<summary><b>1.1.5. Project/Paper calls</b></summary>
 <h4>1.1.5.1. Who can join </h4>
 <h5>1.1.5.1.1. Public </h5>
 <ul>
@@ -69,13 +68,13 @@ Guests may sign up and create their profiles.
 </details>
 
 <details>
-<summary>**1.1.6. Disciplinary Studies**</summary>
+<summary><b>1.1.6. Disciplinary Studies</b></summary>
 <h4>1.1.6.1. List of the people with the same disciplinaries </h4>
 </details>
 
 ## 1.2. System Requirements
 <details>
-<summary>**1.2.1. Search**</summary>
+<summary><b>1.2.1. Search</b></summary>
 <h4>1.2.1.1. Keyword Search </h4> 
 <ul>
     <li><i>Users are able to search content using keywords</i></li>
@@ -91,14 +90,14 @@ Guests may sign up and create their profiles.
 </details>
 
 <details>
-<summary>**1.2.2. W3C Activity Stream Protocol**</summary>
+<summary><b>1.2.2. W3C Activity Stream Protocol</b></summary>
 <ul>
     <li><i>The activities on the platform are expressed as a stream.</i></li>
 </ul>
 </details>
 
 <details>
-<summary>**1.2.3. Project/Journal/Conference Management**</summary>
+<summary><b>1.2.3. Project/Journal/Conference Management</b></summary>
 <h4>1.2.3.1. Set the deadlines </h4> 
 <h4>1.2.3.2. Set the milestones </h4> 
 <h4>1.2.3.3. Prepare the submission document/article </h4> 
@@ -111,14 +110,14 @@ Guests may sign up and create their profiles.
 </details>
 
 <details>
-<summary>**1.2.4. Collaboration**</summary>
+<summary><b>1.2.4. Collaboration</b></summary>
 <ul>
     <li><i>Any request can be evaluated by inspecting the profile page, the previous work, and the experiences of other authors.</i></li>
 </ul>
 </details>
 
 <details>
-<summary>**1.2.5. Recommendatiton**</summary>
+<summary><b>1.2.5. Recommendatiton</b></summary>
 <ul>
     <li><i>Based on the user activities and profile, the recommendation mechanism that the system provides may recommend a set of paper or project proposal that the user may be interested in.</i></li>
 </ul>
@@ -126,17 +125,17 @@ Guests may sign up and create their profiles.
 
 # 2. Non-Functional Requirements
 <details>
-<summary>**2.1. Performance**</summary>
+<summary><b>2.1. Performance</b></summary>
 </details>
 
 <details>
-<summary>**2.2. Database**</summary>
+<summary><b>2.2. Database</b></summary>
 </details>
 
 <details>
-<summary>**2.3. Security**</summary>
+<summary><b>2.3. Security</b></summary>
 </details>
 
 <details>
-<summary>**2.4. Reliability**</summary>
+<summary><b>2.4. Reliability</b></summary>
 </details>
