@@ -1,11 +1,14 @@
 1. **Functional Requirements**
     1. **User Requirements**
         1. **Guests**
+            1. _Unregistered users are able to see public projects/meetings/researchs._
+            2. _Unregistered users are able to register and sign in to system._
         2. **Registered Users**
             1. **Sign up**
                 1. **Private Accounts**
                 2. **Public Accounts**
             2. **Sign in**
+                1. _Users are able to sign in to system and continue previous work._
             3. **Profile Comments and Ratings**
                 1. _Users have comments and ratings section on profile page._
                 2. _Users are able to rate and comment their colloborators._
