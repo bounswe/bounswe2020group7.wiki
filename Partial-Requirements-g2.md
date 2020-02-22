@@ -1,68 +1,142 @@
-1. **Functional Requirements**
-    1. **User Requirements**
-        1. **Guests**
-        2. **Registered Users**
-            1. **Sign up**
-                1. **Private Accounts**
-                2. **Public Accounts**
-            2. **Sign in**
-            3. **Profile Comments and Ratings**
-                1. _Users have comments and ratings section on profile page._
-                2. _Users are able to rate and comment their colloborators._
-            4. **Project Creation**
-            5. **Event Creation**
-                1. _Author Users are able to create conference/journal/project processes and manage them._
-            6. **Personal Calendar**
-                1. _There will be a calendar that shows upcoming events. (upcoming conferences, special issues, submission deadlines, and link to cfp docs)_
-            7. **Project Tracking**
-                1. _Colloborator Users are able to track and manage the project using Project Management Tab._
-            8. **Project Lifecycle**
-                1. _Colloborators are able to share information documents to project page._
-                2. _Colloborators are able to create certain events to improve projects._
-        3. **Events**
-            1. **Date**
-            2. **Link to CFP(call for papers) files**
-            3. **Submission Deadlines**
-            4. **Holders**
-            5. **Tags**
-                1. _Helps in the search_
-        4. **Project/Paper calls**
-            1. **Who can join**
-                1. **Public**
-                    * _Any collaborator may request to join the team of authors._
-                2. **Private**
-                    * _This post cannot be seen by the users but the creator of the post can invite any academician to participate._
-            2. **Date**
-            3. **Link to CFP(call for papers) files**
-            4. **Submission Deadlines**
-            5. **Authors**
-            6. **Tags**
-                1. _Helps in the search_
-            7. **Milestones**
-        5. **Disciplinary Studies**
-            1. **List of the people with the same disciplinaries**
-    2. **System Requirements**
-        1. **Search**
-            1. **Keyword Search**
-                1. _Users are able to search content using keywords._
-            2. **Filtered Search**
-                1. _Users are able to search content concerning the research area, topic, scope and difficulty._ 
-            3. **Semantic Search**
-                1. _Users are able to search content with tags to extend scope of their researches._ 
-        2. **W3C Activity Stream Protocol**
-            1. _The activities on the platform are expressed as a stream._
-        3. **Project/Journal/Conference Management**
-            1. **Set the deadlines**
-            2. **Set the milestones**
-            3. **Prepare the submission document/article**
-                1. _This file can be accessed by the collaborators simultaneously._
-                2. _The result plots, the figures, codes, and any other content can be shared through this platform._
-        4. **Collaboration**
-            * _Any request can be evaluated by inspecting the profile page, the previous work, and the experiences of other authors._    
-        5. **Recommendatiton**
-            * _Based on the user activities and profile, the recommendation mechanism that the system provides may recommend a set of paper or project proposal that the user may be interested in._
-2. **Non-Functional Requirements**
-    1. **Performance**
-    2. **Database**
-    3. **Security**
-    4. **Reliability**
+# 1. Functional Requirements
+## 1.1. User Requirements
+<details>
+<summary>1.1.1. Sign Up</summary>
+Guests may sign up and create their profiles.
+<h4>1.1.1.1. Private Accounts </h4> 
+<h4>1.1.1.1. Public Accounts </h4> 
+</details>
+
+<details>
+<summary>1.1.2. Sign In</summary>
+</details>
+
+<details>
+<summary>1.1.3. Profile </summary>
+<h4>1.1.3.1. Comments and Ratings </h4> 
+<ul>
+    <li><i>Users have comments and ratings section on profile page.</i></li>
+    <li><i>Users are able to rate and comment their colloborators.</i></li>
+</ul>
+<h4>1.1.3.2. Personal Calendar </h4> 
+<ul>
+    <li><i>There will be a calendar that shows upcoming events. (upcoming conferences, special issues, submission deadlines, and link to cfp docs)</i></li>
+</ul>
+<h4>1.1.3.3. Event/Project Creation </h4> 
+<ul>
+    <li><i>Author Users are able to create conference/journal/project processes and manage them.</i></li>
+</ul><h4>1.1.3.4. Project Tracking </h4> 
+<ul>
+    <li><i>Colloborator Users are able to track and manage the project using Project Management Tab.</i></li>
+    <li><i>Colloborators are able to share information documents to project page.</i></li>
+    <li><i>Colloborators are able to create certain events to improve projects.</i></li>
+</ul>
+</details>
+
+
+<details>
+<summary>1.1.4. Events</summary>
+<h4>1.1.4.1. Date </h4>
+<h4>1.1.4.2. Link to CFP(call for papers) files </h4>
+<h4>1.1.4.3. Submission Deadlines </h4>
+<h4>1.1.4.4. Holders </h4>
+<h4>1.1.4.5. Tags </h4>
+<ul>
+    <li><i>Helps in the search</i></li>
+</ul>
+</details>
+
+<details>
+<summary>1.1.5. Project/Paper calls</summary>
+<h4>1.1.5.1. Who can join </h4>
+<h5>1.1.5.1.1. Public </h5>
+<ul>
+    <li><i>Any collaborator may request to join the team of authors.</i></li>
+</ul>
+<h5>1.1.5.1.2. Private </h5>
+<ul>
+    <li><i>This post cannot be seen by the users but the creator of the post can invite any academician to participate.</i></li>
+</ul>
+<h4>1.1.5.2. Date </h4>
+<h4>1.1.5.3. Link to CFP(call for papers) files </h4>
+<h4>1.1.5.4. Submission Deadlines </h4>
+<h4>1.1.5.5. Holders </h4>
+<h4>1.1.5.6. Tags </h4>
+<ul>
+    <li><i>Helps in the search</i></li>
+</ul>
+<h4>1.1.5.7. Milestones </h4>
+</details>
+
+<details>
+<summary>1.1.6. Disciplinary Studies</summary>
+<h4>1.1.6.1. List of the people with the same disciplinaries </h4>
+</details>
+
+## 1.2. System Requirements
+<details>
+<summary>1.2.1. Search</summary>
+<h4>1.2.1.1. Keyword Search </h4> 
+<ul>
+    <li><i>Users are able to search content using keywords</i></li>
+</ul>
+<h4>1.2.1.2. Filtered Search </h4> 
+<ul>
+    <li><i>Users are able to search content concerning the research area, topic, scope and difficulty.</i></li>
+</ul>
+<h4>1.2.1.3. Semantic Search </h4> 
+<ul>
+    <li><i>Users are able to search content with tags to extend scope of their research.</i></li>
+</ul>
+</details>
+
+<details>
+<summary>1.2.2. W3C Activity Stream Protocol</summary>
+<ul>
+    <li><i>The activities on the platform are expressed as a stream.</i></li>
+</ul>
+</details>
+
+<details>
+<summary>1.2.3. Project/Journal/Conference Management</summary>
+<h4>1.2.3.1. Set the deadlines </h4> 
+<h4>1.2.3.2. Set the milestones </h4> 
+<h4>1.2.3.3. Prepare the submission document/article </h4> 
+<ul>
+    <li><i>This file can be accessed by the collaborators simultaneously.</i></li>
+</ul>
+<ul>
+    <li><i>The result plots, the figures, codes, and any other content can be shared through this platform.</i></li>
+</ul>
+</details>
+
+<details>
+<summary>1.2.4. Collaboration</summary>
+<ul>
+    <li><i>Any request can be evaluated by inspecting the profile page, the previous work, and the experiences of other authors.</i></li>
+</ul>
+</details>
+
+<details>
+<summary>1.2.5. Recommendatiton</summary>
+<ul>
+    <li><i>Based on the user activities and profile, the recommendation mechanism that the system provides may recommend a set of paper or project proposal that the user may be interested in.</i></li>
+</ul>
+</details>
+
+# 2. Non-Functional Requirements
+<details>
+<summary>2.1. Performance</summary>
+</details>
+
+<details>
+<summary>2.2. Database</summary>
+</details>
+
+<details>
+<summary>2.3. Security</summary>
+</details>
+
+<details>
+<summary>2.4. Reliability</summary>
+</details>
