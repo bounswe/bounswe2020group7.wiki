@@ -10,6 +10,7 @@
                 1. _Users have comments and ratings section on profile page._
                 2. _Users are able to rate and comment their colloborators._
             4. **Project Creation**
+                1. _Users able to create special projects by giving description._
             5. **Event Creation**
                 1. _Author Users are able to create conference/journal/project processes and manage them._
             6. **Personal Calendar**
