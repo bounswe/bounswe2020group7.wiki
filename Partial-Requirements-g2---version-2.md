@@ -19,6 +19,9 @@
             8. **Project Lifecycle**
                 1. _Colloborators are able to share information documents to project page._
                 2. _Colloborators are able to create certain events to improve projects._
+            9. **Following other users**
+                1. Profiles can request to follow other profiles
+                2. The events on the platform may cover, but not limited to, the actions taken by the set of users that follow each other or cooperate in a project.
         3. **Events**
             1. **Date**
             2. **Link to CFP(call for papers) files**
