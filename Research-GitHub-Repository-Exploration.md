@@ -11,7 +11,7 @@ Here, you can find the repositories that we find useful and the brief descriptio
 
 * Also on the wiki page of that repository, there is detailed information about how to contribute to the Visual Studio Code Project. We think it can be useful to solve bugs and errors in the projects.
 
-* Regularly updated and progressive.
+* External links to Stack Overflow to separate bugs and feature requests from user-related problems.
 
 ## [**edx**](https://github.com/edx/edx-platform)
 
@@ -103,18 +103,13 @@ Here you can find details about [Next.js](https://github.com/zeit/next.js/) - Ah
 * It's an open-source community with thousands of members.
 * freeCodeCamp (also referred to as “Free Code Camp”) is a non-profit organization that consists of an interactive learning web platform, an online community forum, chat rooms, online publications and local organizations that intend to make learning web development accessible to anyone. Beginning with tutorials that introduce students to HTML, CSS and JavaScript, students progress to project assignments that they must complete either alone or in pairs. Upon completion of all project tasks, students are partnered with other nonprofits to build web applications, giving the students practical development experience.
 
-
-## [**The Algorithms - Python**](https://github.com/TheAlgorithms/Python)
-
-* A very interesting repository that shows the implementations of algorithms in Python language.
-* Wide-range of demonstrations from neural network and machine learning to linear algebra.
-
-
 ## [**Bootstrap**](https://github.com/twbs/bootstrap)
 
-* A very popular web design framework.
-* Informative `README` file that guides the user from installation to all features.
-* Includes useful external links.
+* The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.
+* Informative `README` file that guides the user from installation to tutorials.
+* A convenient list of features that are included in the latest version.
+* Easily accessible bugs and feature requests that can be filtered via useful tag labels from `issues` according to different types of questions and solutions.
+* Useful external links in the `README` file that redirects to previous releases of the Bootstrap library in case one needs to access a specific version.(Bootstrap is a constantly updated library and when one re-designs or edits a pre-existing website they will be needing a specific old version of it)
 
 ## [**GitHub History**](https://github.com/pomber/git-history)
 * When you research about a topic you can learn it with it's veterans so you can see this in this repository.
@@ -189,3 +184,4 @@ You can find the GitHub repositories I find interesting below:
 * <https://github.com/mozilla/gecko-dev>
 * <https://github.com/localstack/localstack>
 * <https://github.com/torvalds/linux>
+* <https://github.com/twbs/bootstrap>
