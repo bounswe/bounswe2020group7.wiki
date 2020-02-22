@@ -47,6 +47,8 @@
                 1. _Users are able to search content using keywords._
             2. **Filtered Search**
                 1. _Users are able to search content concerning the research area, topic, scope and difficulty._ 
+            3. **Semantic Search**
+                1. _Users are able to search content with tags to extend scope of their researches._ 
         2. **W3C Activity Stream Protocol**
             1. _The activities on the platform are expressed as a stream._
         3. **Project/Journal/Conference Management**
