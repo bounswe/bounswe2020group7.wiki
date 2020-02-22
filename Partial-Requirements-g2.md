@@ -31,7 +31,11 @@ Guests may sign up and create their profiles.
     <li><i>Colloborators are able to share information documents to project page.</i></li>
     <li><i>Colloborators are able to create certain events to improve projects.</i></li>
 </ul>
+<h4>1.1.3.5. Followers / Following Profiles </h4>
 </details>
+
+
+
 
 <details>
 <summary><b>1.1.4. Events</b></summary>
@@ -120,6 +124,16 @@ Guests may sign up and create their profiles.
 <summary><b>1.2.5. Recommendatiton</b></summary>
 <ul>
     <li><i>Based on the user activities and profile, the recommendation mechanism that the system provides may recommend a set of paper or project proposal that the user may be interested in.</i></li>
+</ul>
+</details>
+
+<details>
+<summary><b>1.2.6. Following other users</b></summary>
+<ul>
+    <li><i>Profiles can request to follow other profiles</i></li>
+</ul>
+<ul>
+    <li><i>The events on the platform may cover, but not limited to, the actions taken by the set of users that follow each other or cooperate in a project.</i></li>
 </ul>
 </details>
 
