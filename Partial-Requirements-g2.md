@@ -56,6 +56,7 @@
                 1. _This file can be accessed by the collaborators simultaneously._
                 2. _The result plots, the figures, codes, and any other content can be shared through this platform._
         4. **Collaboration**
+            * _Any request can be evaluated by inspecting the profile page, the previous work, and the experiences of other authors._    
         5. **Recommendatiton**
             * _Based on the user activities and profile, the recommendation mechanism that the system provides may recommend a set of paper or project proposal that the user may be interested in._
 2. **Non-Functional Requirements**
