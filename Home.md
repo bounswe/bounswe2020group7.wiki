@@ -5,7 +5,7 @@ ___
 
 ## About Us
 * We are some junior computer students at Boğaziçi University and we take CMPE 352 course together. They call us Group 7 but we are a team. 
-* Here you can find general documentation about our project, group members, meeting notes and communication plan.
+* Here you can find general documentation about our project, group members, meeting notes, and communication plan.
 
 ![WhatsApp Image 2020-02-20 at 12 23 00](https://user-images.githubusercontent.com/44057947/74977199-512e1680-543b-11ea-8719-fccd2b0bc3e3.jpeg)
 ## Who we are
