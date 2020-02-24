@@ -39,7 +39,7 @@
 * 2.1.1 The design project shall include necessary API implementations.
 * 2.1.2 There shall be a web platform and a native Android application that supports same functionalities.
 * 2.1.3 Both web platform and Android application should be user friendly.
-** 2.1.4 There must be a "Saved" section for users to use when they are not online.
+* 2.1.4 There must be a "Saved" section for users to use when they are not online.
 
 2.2 Implementation
 
