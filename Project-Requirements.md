@@ -29,65 +29,67 @@
 
 #### 1.1.1 User
 
-1.1.1.1 User shall have a profile page.
-1.1.1.2 User can create a project.
-1.1.1.3 User can invite other users and create a team.
-1.1.1.4 User can upload the research paper.
-1.1.1.5 User can post his/her idea.
-1.1.1.6 User can comment on other users' ideas.
-1.1.1.7 User can specify the requirements about the project.
-1.1.1.8 User can link his/her other related accounts.
+* 1.1.1.1 User shall have a profile page.
+* 1.1.1.2 User can create a project.
+* 1.1.1.3 User can invite other users and create a team.
+* 1.1.1.4 User can upload the research paper.
+* 1.1.1.5 User can post his/her idea.
+* 1.1.1.6 User can comment on other users' ideas.
+* 1.1.1.7 User can specify the requirements about the project. 
+* 1.1.1.8 User can link his/her other related accounts.
 
 #### 1.1.2 Register 
 
-1.1.2.1 User shall provide his/her full name while registering.
-1.1.2.2 User shall provide a unique email address 
-1.1.2.3 User shall provide a password while registering.
-1.1.2.4 User shall provide his/her institutions while registering.
-1.1.2.5 User shall provide his/her while registering.
-1.1.2.6 User should provide his/her expertise while registering.
+* 1.1.2.1 User shall provide his/her full name while registering.
+* 1.1.2.2 User shall provide a unique email address 
+* 1.1.2.3 User shall provide a password while registering.
+* 1.1.2.4 User shall provide his/her institutions while registering.
+* 1.1.2.5 User shall provide his/her while registering.
+* 1.1.2.6 User should provide his/her expertise while registering.
 
 #### 1.1.3 Login
 
-1.1.3.1 User shall be able to login by providing his/her e-mail and password.
+* 1.1.3.1 User shall be able to login by providing his/her e-mail and password.
 
 #### 1.1.4 Project
 
-1.1.4.1 A project proposal should be public or private.
-1.1.4.2 A project should have a deadline for the submission.
-1.1.4.3 A project should be shared.
-1.1.4.4 A project should be monitored.
-1.1.4.5 A project's milestones throughout the collaboration should exist, be shared and monitored.
-1.1.4.6 A project's submission document should exist, be shared and monitored.
-1.1.4.7 A project's codes should exist, be shared and monitored.
-1.1.4.8 A project's related materials should be shared and monitored.
+* 1.1.4.1 A project proposal should be public or private.
+* 1.1.4.2 A project should have a deadline for the submission.
+* 1.1.4.3 A project should be shared.
+* 1.1.4.4 A project should be monitored.
+* 1.1.4.5 A project's milestones throughout the collaboration should exist, be shared and monitored.
+* 1.1.4.6 A project's submission document should exist, be shared and monitored.
+* 1.1.4.7 A project's codes should exist, be shared and monitored.
+* 1.1.4.8 A project's related materials should be shared and monitored.
 
 #### 1.1.5 Research Paper
 
-1.1.5.1 A public research paper can be seen by all users and guests.
-1.1.5.2 A private research paper can be seen by only the owner of the research paper and people who have the permission given by the owner of the research paper.
+* 1.1.5.1 A public research paper can be seen by all users and guests.
+* 1.1.5.2 A private research paper can be seen by only the owner of the research paper and people who have the permission given by the owner of the research paper.
 
 #### 1.1.6 Profile Page
 
-1.1.6.1 The profile page shall provide information about the research area.
-1.1.6.2 The profile page shall provide information about recent publications.
-1.1.6.3 The profile page shall provide information about affiliation.
-1.1.6.4 The profile page shall provide information about any other related content.
-1.1.6.5 The profile page should be fetched from the users' accounts of other related sites.
+* 1.1.6.1 The profile page shall provide information about the research area.
+* 1.1.6.2 The profile page shall provide information about recent publications.
+* 1.1.6.3 The profile page shall provide information about affiliation.
+* 1.1.6.4 The profile page shall provide information about any other related content.
+* 1.1.6.5 The profile page should be fetched from the users' accounts of other related sites.
 
-#### 1.2 Search Meachanism
+### 1.2 System Requirements
 
-* 1.1 The platform shall support a search engine which can use a set of basic keywords.
-* 1.1.7.2 Search engine shall search content concerning the research area, topic, scope and difficulty.
-* 1.1.7.3 There should be tags of contents to improve the functionality of the search engine.
-* 1.1.7.4 Recent searches should appear when the user clicks on the search engine.
+#### 1.2.1 Search Meachanism
 
-1.1 Recommendation Mechanism
+* 1.2.1.1 The platform shall support a search engine which can use a set of basic keywords.
+* 1.2.1.2 Search engine shall search content concerning the research area, topic, scope and difficulty.
+* 1.2.1.3 There should be tags of contents to improve the functionality of the search engine.
+* 1.2.1.4 Recent searches should appear when the user clicks on the search engine.
 
-* 1.2.1 The platform must have a history section to keep user activity.
-* 1.2.2 The platform should assign labels according to the user's skills.
-* 1.2.3 The platform shall support a recommendation system.
-* 1.2.4 The recommendation system shall work according to the old project or paper preferences of the user.
+#### 1.2.2 Recommendation Mechanism
+
+* 1.2.2.1 The platform must have a history section to keep user activity.
+* 1.2.2.2 The platform should assign labels according to the user's skills.
+* 1.2.2.3 The platform shall support a recommendation system.
+* 1.2.2.4 The recommendation system shall work according to the old project or paper preferences of the user.
 
 ## 2. Non-Functional Requirements
 
