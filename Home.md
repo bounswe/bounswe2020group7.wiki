@@ -25,7 +25,7 @@ ___
 ___
 
 ## Project
-* Project information will be upload soon.
+* Project information will be uploaded soon.
 
 ## :mag: **Research**
 * [**GitHub Repository Exploration**](https://github.com/bounswe/bounswe2020group7/wiki/Research-GitHub-Repository-Exploration)
