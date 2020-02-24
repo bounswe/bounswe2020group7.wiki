@@ -120,19 +120,6 @@
 
 * 2.4.3 New users sholud accept the "Terms of Use" and "Privacy Policy" of the platform which are prepared according to relevant regulations. 
 
-# Questions
-
-* Is there also public/private academician accounts? If so, which properties will private accounts have?
-
-* Is there a way to search academician accounts in the search engine?
-
-* Should recommendation system work for the guests?
-
-* In which versions of Android or browsers is the product used?
-
-* When users post their ideas is specifying requirements an obligation or not?
-
-* What is managing all of the platform? Is there an issue management system etc.?
 
 
 References : 
