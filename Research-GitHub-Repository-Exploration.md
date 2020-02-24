@@ -157,8 +157,6 @@ Here you can find details about [Next.js](https://github.com/zeit/next.js/) - Ah
 * <https://github.com/microsoft/vscode>
 * <https://github.com/tensorflow/tensorflow>
 * <https://github.com/opencv/opencv>
-* <https://github.com/pytorch/pytorch>
-* <https://github.com/pandas-dev/pandas>
 * <https://www.geeksforgeeks.org/python-data-analysis-using-pandas/>
 * <https://github.com/mozilla/gecko-dev>
 * <https://github.com/localstack/localstack>
