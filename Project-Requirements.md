@@ -38,6 +38,7 @@
 * 1.1.1.6 User can comment on other users' ideas.
 * 1.1.1.7 User can specify the requirements about the project. 
 * 1.1.1.8 User can link his/her other related accounts.
+* 1.1.1.9 There will be a calendar that shows upcoming events.
 
 #### 1.1.2 Register 
 
@@ -75,6 +76,7 @@
 * 1.1.6.3 The profile page shall provide information about affiliation.
 * 1.1.6.4 The profile page shall provide information about any other related content.
 * 1.1.6.5 The profile page should be fetched from the users' accounts of other related sites.
+* 1.1.6.6 The profile page should have a comments and ratings section.
 
 ### 1.2 System Requirements
 
@@ -91,6 +93,10 @@
 * 1.2.2.2 The platform should assign labels according to the user's skills.
 * 1.2.2.3 The platform shall support a recommendation system.
 * 1.2.2.4 The recommendation system shall work according to the old project or paper preferences of the user.
+
+#### 1.2.3 Project/Journal/Conference Management
+
+* 1.2.3.1 The platform must have deadline and milestone mechanism for project management.
 
 ## 2. Non-Functional Requirements
 
