@@ -18,18 +18,18 @@
 
 * When users post their ideas is specifying requirements an obligation or not?
 
-#Q6
+# Q6
 
 * What is managing all of the platform? Is there an issue management system etc.?
 
-#Q7
+# Q7
 
 * Do users send messages to each other?
 
-#Q8
+# Q8
 
 * Does the user have to be academician (works as an academician or able to work as) or is that not needed (can a student be a user)?
 
-#Q9
+# Q9
 
 * "A project proposal should be public or private"?
