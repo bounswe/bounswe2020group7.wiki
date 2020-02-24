@@ -1,6 +1,4 @@
-# Requirements
-
-## Glossary
+# Glossary
 
 1. Search Engine: A tool that enables users to locate information in the application or web.
 
