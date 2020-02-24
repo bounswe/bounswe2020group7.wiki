@@ -1,6 +1,6 @@
 # Q1
 
-*Is there also public/private academician accounts? If so, which properties will private accounts have?
+* Is there also public/private academician accounts? If so, which properties will private accounts have?
 
 # Q2
 
