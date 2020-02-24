@@ -103,19 +103,22 @@
 
 ### 2.2 Implementation
 
-* 2.2.1 The implementation of the system should follow W3C standards which can be found [here](<https://www.w3.org/standards/>)
+* 2.2.1 The application shall be deployable on a remote and manually configurable remate server.
 
-* 2.2.2 The application shall be deployable on a remote and manually configurable remate server.
+* 2.2.2 The application shoul be dockerized.
 
-* 2.2.3 The application shoul be dockerized.
+### 2.3 Annotations
 
-### 2.3 Legal and Ethical Issues
+* 2.3.1 The implementation of the system should follow W3C standards which can be found [here](<https://www.w3.org/standards/>)
 
-* 2.3.1 In this application "personal information", "contact information", "copyrighted contents", etc. shall be used according to the rules of [GDPR and KVKK](https://github.com/bounswe/bounswe2020group7/wiki/GDPR-Research).
 
-* 2.3.2 In this project, ethical constraints shall be complied according to [this document](< https://ethics.acm.org/>)
+### 2.4 Legal and Ethical Issues
 
-* 2.3.3 New users sholud accept the "Terms of Use" and "Privacy Policy" of the platform which are prepared according to relevant regulations. 
+* 2.4.1 In this application "personal information", "contact information", "copyrighted contents", etc. shall be used according to the rules of [GDPR and KVKK](https://github.com/bounswe/bounswe2020group7/wiki/GDPR-Research).
+
+* 2.4.2 In this project, ethical constraints shall be complied according to [this document](< https://ethics.acm.org/>)
+
+* 2.4.3 New users sholud accept the "Terms of Use" and "Privacy Policy" of the platform which are prepared according to relevant regulations. 
 
 # Questions
 
