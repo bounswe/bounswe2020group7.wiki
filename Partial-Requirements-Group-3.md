@@ -10,55 +10,68 @@
 
 4. API: A set of routines, protocols, and tools for building software applications.
 
+5. Terms of Use: The legal agreements between a service provider and a person who wants to use that service.
+
+6. Privacy Policy: A statement or a legal document (in privacy law) that discloses some or all of the ways a party gathers, uses, discloses, and manages a customer or client's data.
+
+7. Saved: A section of the platform where users can save the sharings they want.
+
 ## 1. Funtional Requirements
 
-1.1 Search Mechanism
+1.1 Search Meachanism
 
 * 1.1.1 The platform shall support a search engine which can use a set of basic keywords.
-* 1.1.2 Search engine shall search content concerning the research area, topic, scope, and difficulty.
+* 1.1.2 Search engine shall search content concerning the research area, topic, scope and difficulty.
 * 1.1.3 There should be tags of contents to improve the functionality of the search engine.
+* 1.1.4 Recent searches should appear when the user clicks on the search engine.
 
 1.2 Recommendation Mechanism
 
-* 1.2.1 The platform shall support a recommendation system.
-* 1.2.2 The recommendation system shall work according to the old project or paper preferences of the user.
+* 1.2.1 The platform must have a history section to keep user activity.
+* 1.2.2 The platform should assign labels according to the user's skills.
+* 1.2.3 The platform shall support a recommendation system.
+* 1.2.4 The recommendation system shall work according to the old project or paper preferences of the user.
 
 ## 2. Non-Functional Requirements
 
 2.1 Design of the Project
 
 * 2.1.1 The design project shall include necessary API implementations.
-* 2.1.2 There shall be a web platform and a native Android application that supports the same functionalities.
-* 2.1.3 Both web platform and Android application should be user-friendly.
+* 2.1.2 There shall be a web platform and a native Android application that supports same functionalities.
+* 2.1.3 Both web platform and Android application should be user friendly.
+** 2.1.4 There must be a "Saved" section for users to use when they are not online.
 
 2.2 Implementation
 
 * 2.2.1 The implementation of the system should follow W3C standards which can be found [here](<https://www.w3.org/standards/>)
 
-* 2.2.2 The application shall be deployable on a remote and manually configurable remote server.
+* 2.2.2 The application shall be deployable on a remote and manually configurable remate server.
 
-* 2.2.3 The application should be dockerized.
+* 2.2.3 The application shoul be dockerized.
 
 2.3 Legal and Ethical Issues
 
-* 2.3.1 In this application "personal information", "contact information", "copyrighted contents", etc. shall be used according to the rules of [GDPR and KVKK](<https://github.com/bounswe/bounswe2020group7/wiki/GDPR-Research>).
+* 2.3.1 In this application "personal information", "contact information", "copyrighted contents", etc. shall be used according to the rules of [GDPR and KVKK](https://github.com/bounswe/bounswe2020group7/wiki/GDPR-Research).
 
-* 2.3.2 In this project, ethical constraints shall be complied according to [this document](<Link Buraya Gelecek>)
+* 2.3.2 In this project, ethical constraints shall be complied according to [this document](< https://ethics.acm.org/>)
+
+* 2.3.3 New users sholud accept the "Terms of Use" and "Privacy Policy" of the platform which are prepared according to relevant regulations. 
 
 # Questions
 
-* Are there also public/private academician accounts? If so, which properties will private accounts have?
+* Is there also public/private academician accounts? If so, which properties will private accounts have?
 
 * Is there a way to search academician accounts in the search engine?
 
-* Should the recommendation system work for the guests?
+* Should recommendation system work for the guests?
 
-* In which versions of Android or browsers are the product used?
+* In which versions of Android or browsers is the product used?
 
 * When users post their ideas is specifying requirements an obligation or not?
 
-* What is managing all of the platforms? Is there an issue management system etc.?
+* What is managing all of the platform? Is there an issue management system etc.?
 
 
-
-* THIS PAGE WILL BE UPDATED LATER.
+References : 
+* https://en.wikipedia.org/wiki/Privacy_policy
+* https://en.wikipedia.org/wiki/Terms_of_service
