@@ -41,7 +41,7 @@
 
 # 3. Meeting Notes
 
-1- Everyone commented on our performance of previous week and found the shortcomings and added them to new issues.
+1- Everyone commented on our performance of previous week according to lecture notes and found the shortcomings, then we added them to the new issues.
 
 2- We decided to create Slack channels. 
 
@@ -49,7 +49,7 @@
 
 4- We decide that the wiki page should be rearranged.
 
-5- Issues are assigned to appropriate people.
+5- Issues were assigned to appropriate people.
 
 
 # 4. Action Items
