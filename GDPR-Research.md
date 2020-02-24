@@ -50,5 +50,3 @@ For more information about [GDPR](https://gdpr-info.eu/) and [KVKK](https://www.
 1. <https://en.wikipedia.org/wiki/General_Data_Protection_Regulation>
 2. <https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf>
 3. <https://www.kvkk.gov.tr/yayinlar/veri_guvenligi_rehberi.pdf>
-
-* THIS PAGE WILL BE UPDATED LATER.
