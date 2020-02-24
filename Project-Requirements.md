@@ -1,26 +1,27 @@
 # Glossary
 
-**1. Search Engine:** A tool that enables users to locate information in the application or web.
+**1. User:** a registered person who uses the application
 
-**2. Tags of contents:** A label attached to someone or something for the purpose of identification or to give other information.
+**2. Guest:** an unregistered person who uses the application
 
-**3. Recommendation System:** A subclass of information filtering system that seeks to predict the preferences and interests of a person.
+**3. Admin:** a user who is capable of managing the whole application.
 
-**4. API:** A set of routines, protocols, and tools for building software applications.
+**4. Research Paper:** a document which contains information about user's research
 
-**5. Terms of Use:** The legal agreements between a service provider and a person who wants to use that service.
+**5. Tags of contents:** A label attached to someone or something for the purpose of identification or to give other information.
 
-**6. Privacy Policy:** A statement or a legal document (in privacy law) that discloses some or all of the ways a party gathers, uses, discloses, and manages a customer or client's data.
+**6. Recommendation System:** A subclass of information filtering system that seeks to predict the preferences and interests of a person.
 
-**7. Saved:** A section of the platform where users can save the sharings they want.
+**7. Search Engine:** A tool that enables users to locate information in the application or web.
 
-**8. User:** a registered person who uses the application
+**8. API:** A set of routines, protocols, and tools for building software applications.
 
-**9. Guest:** an unregistered person who uses the application
+**9. Terms of Use:** The legal agreements between a service provider and a person who wants to use that service.
 
-**10. Admin:** a user who is capable of managing the whole application.
+**10. Privacy Policy:** A statement or a legal document (in privacy law) that discloses some or all of the ways a party gathers, uses, discloses, and manages a customer or client's data.
 
-**11. Research Paper:** a document which contains information about user's research
+**11. Saved:** A section of the platform where users can save the sharings they want.
+
 
 * **
 
