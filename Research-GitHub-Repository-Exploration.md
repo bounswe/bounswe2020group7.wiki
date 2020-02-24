@@ -126,19 +126,6 @@ Here you can find details about [Next.js](https://github.com/zeit/next.js/) - Ah
 * I began to study machine learning with Tensorflow. It was easy to understand the documentation, so it is a good framework for new ML programmers.
 * The installation guideline is explanatory.
 
-## [**PyTorch**](https://github.com/pytorch/pytorch)
-
-* A Python package which provides fast Tensor computations. 
-* The Tensors can work either on the CPU or the GPU (GPU-Ready Tensors). 
-* It provides also an API for C/C++ programmers. (No need to learn Python first)
-
-## [**Pandas**](https://github.com/pandas-dev/pandas)
-
-* Pandas is the most popular Python data analysis and data manipulation library. 
-* It provides highly optimized performance while doing these data operations.
-* The official documentation can be reachable from here <https://pandas.pydata.org/pandas-docs/stable>
-
-You can find the GitHub repositories I find interesting below:
 
 ## [**gecko-dev**](https://github.com/mozilla/gecko-dev)
 * It is the current official git mirror of the Firefox code base.
