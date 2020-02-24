@@ -23,9 +23,9 @@
 * User shall provide his/her institutions while registering.
 * User shall provide his/her while registering.
 * User should provide his/her expertise while registering.
-#### 1.1.x. Login
+#### 1.1.3. Login
 * User shall be able to login by providing his/her e-mail and password.
-#### 1.1.x. Project
+#### 1.1.4. Project
 * A project proposal should be public or private.
 * A project should have a deadline for the submission.
 * A project should be shared.
@@ -34,10 +34,10 @@
 * A project's submission document should exist, be shared and monitored.
 * A project's codes should exist, be shared and monitored.
 * A project's related materials should be shared and monitored.
-#### 1.1.x. Research Paper
+#### 1.1.5. Research Paper
 * A public research paper can be seen by all users and guests.
 * A private research paper can be seen by only the owner of the research paper and people who have the permission given by the owner of the research paper.
-#### 1.1.x. Profile Page
+#### 1.1.6. Profile Page
 * The profile page shall provide information about the research area.
 * The profile page shall provide information about recent publications.
 * The profile page shall provide information about affiliation.
