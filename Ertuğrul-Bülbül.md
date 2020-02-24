@@ -7,27 +7,20 @@
 ## Where do i work/study?
 
 * Skylb Inc. for 7 month
-
 * Anadolu Sigorta for 1 month (still working)
 
 ## Things that i am skilled with
 
 * C/C++
-
 * Python
-
 * Java
-
 * Swift
 
 ## Things that i love to do
 
 * Playing basketball
-
 * Watching basketball
-
 * Thinking about basketball
-
 * Eating dessert
 
 ## Research
