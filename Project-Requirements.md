@@ -94,14 +94,14 @@
 
 ## 2. Non-Functional Requirements
 
-2.1 Design of the Project
+### 2.1 Design of the Project
 
 * 2.1.1 The design project shall include necessary API implementations.
 * 2.1.2 There shall be a web platform and a native Android application that supports same functionalities.
 * 2.1.3 Both web platform and Android application should be user friendly.
 * 2.1.4 There must be a "Saved" section for users to use when they are not online.
 
-2.2 Implementation
+### 2.2 Implementation
 
 * 2.2.1 The implementation of the system should follow W3C standards which can be found [here](<https://www.w3.org/standards/>)
 
@@ -109,7 +109,7 @@
 
 * 2.2.3 The application shoul be dockerized.
 
-2.3 Legal and Ethical Issues
+### 2.3 Legal and Ethical Issues
 
 * 2.3.1 In this application "personal information", "contact information", "copyrighted contents", etc. shall be used according to the rules of [GDPR and KVKK](https://github.com/bounswe/bounswe2020group7/wiki/GDPR-Research).
 
