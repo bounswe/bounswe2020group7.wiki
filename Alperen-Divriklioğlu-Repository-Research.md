@@ -12,6 +12,3 @@ You can find the GitHub repositories I find interesting below:
 [linux](https://github.com/torvalds/linux)
 * The repository stores the Linux kernel source code.
 * The repository had 24,065 contributors so far! (Probably the GitHub repository with the highest number of contributors!)
-
-
-
