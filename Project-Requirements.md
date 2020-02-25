@@ -110,9 +110,9 @@
 
 ### 2.2 Implementation
 
-* 2.2.1 The application shall be deployable on a remote and manually configurable remate server.
+* 2.2.1 The application shall be deployable on a remote and manually configurable remote server.
 
-* 2.2.2 The application shoul be dockerized.
+* 2.2.2 The application should be dockerized.
 
 ### 2.3 Annotations
 
