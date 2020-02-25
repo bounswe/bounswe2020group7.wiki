@@ -45,9 +45,9 @@
 
 * 2.2.1 The implementation of the system should follow W3C standards which can be found [here](<https://www.w3.org/standards/>)
 
-* 2.2.2 The application shall be deployable on a remote and manually configurable remate server.
+* 2.2.2 The application shall be deployable on a remote and manually configurable remote server.
 
-* 2.2.3 The application shoul be dockerized.
+* 2.2.3 The application should be dockerized.
 
 2.3 Legal and Ethical Issues
 
