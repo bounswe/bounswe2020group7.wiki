@@ -17,7 +17,7 @@ ___
 * [***Meltem Arslan***](https://github.com/bounswe/bounswe2020group7/wiki/Meltem-Arslan)
 * [***Halil Umut Özdemir***](https://github.com/bounswe/bounswe2020group7/wiki/Halil-Umut-%C3%96zdemir)
 * [***Hasan Ramazan Yurt***](https://github.com/bounswe/bounswe2020group7/wiki/Hasan-Ramazan-Yurt)
-* [***Öykü Yılmaz***](https://github.com/bounswe/bounswe2020group7/wiki/%C3%96yk%C3%BC-Y%C4%B1lmaz)
+* [***Öykü Yılmaz(Communicator)***](https://github.com/bounswe/bounswe2020group7/wiki/%C3%96yk%C3%BC-Y%C4%B1lmaz)
 * [***Ahmet Dadak***](https://github.com/bounswe/bounswe2020group7/wiki/Ahmet-Dadak)
 * [***Kerem Uslular***](https://github.com/bounswe/bounswe2020group7/wiki/Kerem-Uslular)
 * [***Mehmet Temizel***](https://github.com/bounswe/bounswe2020group7/wiki/Mehmet-Temizel)
