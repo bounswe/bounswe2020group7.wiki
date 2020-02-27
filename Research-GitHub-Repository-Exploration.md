@@ -3,9 +3,6 @@ Here, you can find the repositories that we find useful and the brief descriptio
 
 ## [**VS Code**](https://github.com/microsoft/vscode)
 
-* "These pages are primarily intended for those who wish to contribute to the VS Code project by submitting bug reports, suggesting new features, building extensions, commenting on new ideas, or even by submitting pull requests."
-
-* It is very easy to use and learn. Also VS Code contains thousands of extensions so one can customize the text editor to make it suitable for him/her.
 
 * In the `README` file of this repository, there is a part named _Contributing_ that explains how a user can contribute the project by submitting bugs and requests. It is the part that we like about the `README` file.
 
@@ -25,10 +22,7 @@ I chose this repository for two reasons. Firstly, it is a simple and nice readme
 Here you can find details about [Next.js](https://github.com/zeit/next.js/) - Ahmet Dadak.
 
 ## [Coding Interview University](https://github.com/jwasham/coding-interview-university)
-* It is very useful to see what is a code interview and how it works.
 * It is a self-taught repo.
-* This repo is not a place to learn from scratch, it requires some computer science knowledge.
-* There are three different programming options so that everyone can benefit from it.
 ## [Public APIs](https://github.com/public-apis/public-apis)
 * In order to use external and free information, one can use API that this repo provides.
 * It is free, wide, and up-to-date.
