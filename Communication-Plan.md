@@ -6,7 +6,7 @@
 | All Team Members | For urgent issues | Slack | Web Platform | When necessary | Any Team Member |
 | All Team Members | Giving feedbacks | Slack, Skype, Piazza | Web Platform | Anytime | Any Team Member |
 | All Team Members | Tracking issues and tasks | GitHub | Web Platform | Anytime | Any Team Member |
-| Available Team Members and Customer | Discussing the project and asking questions about confusing parts of the project | Face-to-face | Available place decided by customer | Once a month | Communicator |
+| Available Team Members and Customer | Discussing the project and asking questions about confusing parts of the project | Face-to-face | Available place decided by customer | When necessary | Communicator |
 
 # Team Members
 * [***Öykü Yılmaz***](https://github.com/bounswe/bounswe2020group7/wiki/%C3%96yk%C3%BC-Y%C4%B1lmaz) (Communicator)
