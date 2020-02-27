@@ -19,7 +19,7 @@ The thing I like most with Next.js is that under the pages folder in the root di
 
 I chose this repository for two reasons. Firstly, it is a simple and nice readme.md page and easily direct you to part, that is desired, you can easily find what you want. Secondly, it has a nice and growing community, and in the issue part, you can easily find the discussion or solution that you are looking for.
 
-Here you can find details about [Next.js](https://github.com/zeit/next.js/) - Ahmet Dadak.
+Here you can find details about [Next.js](https://github.com/zeit/next.js/)
 
 
 ## [Flutter](https://github.com/flutter/flutter)
@@ -49,18 +49,18 @@ Here you can find details about [Next.js](https://github.com/zeit/next.js/) - Ah
 ## [**Fish**](https://github.com/fish-shell/fish-shell)
 * It has a FAQ page which is interesting to me.
 * It has very good documentation on https://fishshell.com/ and issuing system of it works well.
-* It uses gitter and/or irc to take other user's questions which is very interesting. -Burak Ömür
+* It uses gitter and/or irc to take other user's questions which is very interesting.
 
 ## [**FastAPI**](https://github.com/tiangolo/fastapi)
 * It has many tutorials, and examples of usage of it.
 * It uses a different documentation place that is rather than github wiki, it uses https://fastapi.tiangolo.com/ to document itself.
-* Main reason i like it that, It has "Opinions" section on wiki&readme that shows some people's opinions about api. -Burak Ömür
+* Main reason i like it that, It has "Opinions" section on wiki&readme that shows some people's opinions about api.
 
 ## [**ReactNative**](https://github.com/facebook/react-native)
 * It is from a huge company as Facebook which took my interest.
 * It has very well documentation on https://facebook.github.io/react-native/ and resource.
 * It has a showcase page which is very good for an app to show its importance.
-* Main reason i pick this, it has very wide community that contributes to its development which is interesting to see for an open-source. -Burak Ömür
+* Main reason i pick this, it has very wide community that contributes to its development which is interesting to see for an open-source.
 
 
 ## [**Bootstrap**](https://github.com/twbs/bootstrap)
@@ -86,19 +86,10 @@ Machine Learning platform of Google.
 * I began to study machine learning with Tensorflow. It was easy to understand the documentation, so it is a good framework for new ML programmers.
 * The installation guideline is explanatory.
 
-
-## [gecko-dev](https://github.com/mozilla/gecko-dev)
-* It is the current official git mirror of the Firefox code base.
-* As I prefer Firefox over other web browsers, being able to see the source code of my favorite browser is exciting!
-* "What I find interesting about this repository is that although it's used by Mozilla, it's open to the contributions of other people not from Mozilla!" - Alperen Divriklioğlu
-
 ## [localstack](https://github.com/localstack/localstack) 
-* LocalStack provides the same functionality and APIs as the real AWS cloud environment on your local machine, and therefore it allows apps using AWS for free.
-* "The "Readme" of the repository is well written and explanatory enough" - Alperen Divriklioğlu.
+LocalStack provides the same functionality and APIs as the real AWS cloud environment on your local machine, and therefore it allows apps using AWS for free.
+* "The "Readme" of the repository is well written and explanatory enough"
 
-## [linux](https://github.com/torvalds/linux)
-* The repository stores the Linux kernel source code.
-* "The repository had 24,065 contributors so far! (Probably the GitHub repository with the highest number of contributors!)" - Alperen Divriklioğlu
 
 ### **References**
 
@@ -108,7 +99,6 @@ Machine Learning platform of Google.
 * [https://www.freecodecamp.org/](https://www.freecodecamp.org/news/the-10-github-repos-people-mention-the-most-in-freecodecamps-main-chat-room-189750600fa4/)
 * [https://hackernoon.com/](https://hackernoon.com/githubs-top-100-most-valuable-repositories-out-of-96-million-bb48caa9eb0b)
 * [https://github.com/public-apis/public-apis](https://github.com/public-apis/public-apis)
-* [https://github.com/jwasham/coding-interview-university](https://github.com/jwasham/coding-interview-university)
 * [https://github.com/Microsoft/vscode](https://github.com/Microsoft/vscode)
 * [https://github.com/nodejs/node](https://github.com/nodejs/node)
 * [https://github.com/dotnet/runtime](https://github.com/dotnet/runtime)
@@ -120,7 +110,5 @@ Machine Learning platform of Google.
 * <https://github.com/tensorflow/tensorflow>
 * <https://github.com/opencv/opencv>
 * <https://www.geeksforgeeks.org/python-data-analysis-using-pandas/>
-* <https://github.com/mozilla/gecko-dev>
 * <https://github.com/localstack/localstack>
-* <https://github.com/torvalds/linux>
 * <https://github.com/twbs/bootstrap>
