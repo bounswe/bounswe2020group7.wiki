@@ -66,7 +66,9 @@
 
 3. Can users follow each other? Can they block someone?
 
-4. What are your performance criteria? For example, what is the time limit for any function?
+## Performance
 
-5. In which versions of Android or browsers is the product used?
+1. What are your performance criteria? For example, what is the time limit for any function?
+
+2. In which versions of Android or browsers is the product used?
 
