@@ -32,8 +32,6 @@ Here you can find details about [Next.js](https://github.com/zeit/next.js/) - Ah
 ## [Public APIs](https://github.com/public-apis/public-apis)
 * In order to use external and free information, one can use API that this repo provides.
 * It is free, wide, and up-to-date.
-## [Nodejs](https://github.com/nodejs/node)
-* It is open sourse, cross-platform, and JavaScript runtime environment. Because of these features nodejs is widely used by many software engineer.
 ## [.NET Runtime](https://github.com/dotnet/runtime)
 * Because of Razor page system my favorite web app development framework is .NET Core. 
 * It has too many users and it is supported by Microsoft; therefore, one can find many resource for .NET.
