@@ -21,14 +21,6 @@ I chose this repository for two reasons. Firstly, it is a simple and nice readme
 
 Here you can find details about [Next.js](https://github.com/zeit/next.js/) - Ahmet Dadak.
 
-## [Coding Interview University](https://github.com/jwasham/coding-interview-university)
-* It is a self-taught repo.
-## [Public APIs](https://github.com/public-apis/public-apis)
-* In order to use external and free information, one can use API that this repo provides.
-* It is free, wide, and up-to-date.
-## [.NET Runtime](https://github.com/dotnet/runtime)
-* Because of Razor page system my favorite web app development framework is .NET Core. 
-* It has too many users and it is supported by Microsoft; therefore, one can find many resource for .NET.
 
 ## [Flutter](https://github.com/flutter/flutter)
 
@@ -48,7 +40,7 @@ Here you can find details about [Next.js](https://github.com/zeit/next.js/) - Ah
 
 ## [OpenCV](https://github.com/opencv/opencv)
 
-* It is an open-source compıter vision library.
+* It is an open-source computer vision library.
 
 * They have labels like `effort: few days`, `effort: few hours`, `effort: few weeks` which define the difficulty of the issue. It can be good to categorize issues. With these tags, members with easier work can help another member.
 
@@ -70,17 +62,11 @@ Here you can find details about [Next.js](https://github.com/zeit/next.js/) - Ah
 * It has a showcase page which is very good for an app to show its importance.
 * Main reason i pick this, it has very wide community that contributes to its development which is interesting to see for an open-source. -Burak Ömür
 
-## [**FreeCodeCamp**](https://github.com/freeCodeCamp/freeCodeCamp)
-
-* Widely used non-profit repository for learning to code and help others to do so.
-* It's an open-source community with thousands of members.
-* freeCodeCamp (also referred to as “Free Code Camp”) is a non-profit organization that consists of an interactive learning web platform, an online community forum, chat rooms, online publications and local organizations that intend to make learning web development accessible to anyone. Beginning with tutorials that introduce students to HTML, CSS and JavaScript, students progress to project assignments that they must complete either alone or in pairs. Upon completion of all project tasks, students are partnered with other nonprofits to build web applications, giving the students practical development experience.
 
 ## [**Bootstrap**](https://github.com/twbs/bootstrap)
 
-* The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.
+The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.
 * Informative `README` file that guides the user from installation to tutorials.
-* A convenient list of features that are included in the latest version.
 * Easily accessible bugs and feature requests that can be filtered via useful tag labels from `issues` according to different types of questions and solutions.
 * Useful external links in the `README` file that redirects to previous releases of the Bootstrap library in case one needs to access a specific version.(Bootstrap is a constantly updated library and when one re-designs or edits a pre-existing website they will be needing a specific old version of it)
 
@@ -93,17 +79,10 @@ Here you can find details about [Next.js](https://github.com/zeit/next.js/) - Ah
 * There is a table of contents in README file. There is a list that is very useful because you can easily reach what you want to find thanks to the links on the list elements. 
 * You can see some pictures about how to use this repository.
 
-## [**ASP.NET Core**](https://github.com/dotnet/aspnetcore)
-
-* ASP.NET Core is an open-source and cross-platform framework for building modern cloud based internet connected applications, such as web apps, IoT apps and mobile backends. ASP.NET Core apps run on .NET Core, a free, cross-platform and open-source application runtime. It was architected to provide an optimized development framework for apps that are deployed to the cloud or run on-premises. It consists of modular components with minimal overhead, so you retain flexibility while constructing your solutions. You can develop and run your ASP.NET Core apps cross-platform on Windows, Mac and Linux.
-
-## [**Fastlane**](https://github.com/fastlane/fastlane)
-
-* Fastlane is a tool for iOS and Android developers to automate tedious tasks like generating screenshots, dealing with provisioning profiles, and releasing your application.
 
 ## [**Tensorflow**](https://github.com/tensorflow/tensorflow)
 
-* Machine Learning platform of Google.
+Machine Learning platform of Google.
 * I began to study machine learning with Tensorflow. It was easy to understand the documentation, so it is a good framework for new ML programmers.
 * The installation guideline is explanatory.
 
