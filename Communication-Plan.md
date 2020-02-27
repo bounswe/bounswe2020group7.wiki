@@ -3,8 +3,8 @@
 | Audience | Purpose | Delivery Method | Where | Delivery Frequency | Communicator |
 |---|---|---|---|---|---|
 | All Team Members | Making a general discussion about the project, distributing tasks and evaluating status | Face-to-face | BM B3 | Every Thursday | Any Team Member |
-| All Team Members | For urgent issues | Phone Call, Slack | Web Platform | When necessary | Any Team Member |
-| All Team Members | Giving feedbacks | Slack, Skype, Piazza | Web Platform | Anytime | Any Team Member |
+| All Team Members | For urgent issues | Phone Call, Slack | Mobile & Web Platform | When necessary | Any Team Member |
+| All Team Members | Giving feedback | Slack, Skype | Web Platform | Anytime | Any Team Member |
 | All Team Members | Tracking issues and tasks | GitHub | Web Platform | Anytime | Any Team Member |
 | Available Team Members and Customer | Discussing the project and asking questions about confusing parts of the project | Face-to-face | Available place decided by customer | When necessary | Communicator |
 
