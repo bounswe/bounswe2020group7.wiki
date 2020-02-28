@@ -10,7 +10,7 @@ ___
   * [**Q&A with Customer**](https://github.com/bounswe/bounswe2020group7/wiki/Questions-and-Answers)
 * [**User Scenario #1**]()
   * [**Mockup #1**]()
-* [**User Scenario #2**]()
+* [**User Scenario #2**](https://github.com/bounswe/bounswe2020group7/wiki/User-Scenario-%232)
   * [**Mockup #2**]()
 * [**User Scenario #3**]()
   * [**Mockup #3**]()
