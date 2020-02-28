@@ -36,7 +36,9 @@
 
 # 3. Meeting Notes
 
-* Q/A with customer reviewed and answers were disgussed with other members.
+* Q&A with customer reviewed and answers were disgussed with other members.
+
+* Hardcopy of Q&A made softcopy. 
 
 * Feedback of requirements are reviewed.
 
