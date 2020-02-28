@@ -35,53 +35,53 @@ _This is for you to decide._
 ### 4. How the project\issue management and documentation will be done? Will it be like GitHub?
 _There can be an issue management system like a simpler version of Github. and a timeline like milestones. For project management, there will be tags which indicate the states(e.g application of collaborators, published paper or projects)._
 
-5. Do every collaborator have the same permissions to manage a project or do they have different privileges?
+### 5. Do every collaborator have the same permissions to manage a project or do they have different privileges?
 _Yes, no one has different privileges in the team. It is optional for you to create a poll to kick a member out._
 
-6. Is a version management system like git needed?
+### 6. Is a version management system like git needed?
 _No need to do that._
 
-7. Is there a rating and comment system for projects?
+### 7. Is there a rating and comment system for projects?
 _No there is not._
 
 ## Permissions
 
-1. Can guests see the profile and past publishing of registered users?
+### 1. Can guests see the profile and past publishing of registered users?
 _This is for you to decide._
 
-2. Who creates the conferences, only academicians or are there other users? Or do we retrieve info from other websites? Are they only for general info, or will the summary or videos be published in that page?
+### 2. Who creates the conferences, only academicians or are there other users? Or do we retrieve info from other websites? Are they only for general info, or will the summary or videos be published in that page?
 _No user creates a conference, we use an API to extract the venues and dates of the conferences._
-3. Can registered users see which users looked to their profile, open and closed projects?
+### 3. Can registered users see which users looked to their profile, open and closed projects?
 __
 ## Contents of Profile Pages
 
-1. What will the profile page include?(Current issues of user, previous work, comments and ratings, etc.)
+### 1. What will the profile page include?(Current issues of user, previous work, comments and ratings, etc.)
 _Any information given while registering and papers and projects currently and previously worked on, comments and ratings, following and follower accounts (if the user is public, everyone can see who they follow but if it is private only the followers can reach this information._
-2. Who can evaluate the academicians? Guests/ (if any) students. Can any comment be deleted by the profile owner?
+### 2. Who can evaluate the academicians? Guests/ (if any) students. Can any comment be deleted by the profile owner?
 _Guests cannot. Only users who have collaborated before can comment and rate each other._
-3. Will there be private profile / public profile like in LinkedIn?
+### 3. Will there be private profile / public profile like in LinkedIn?
 _Yes and this can be selected while registering._
 ## Search and Recommendation System
 
-1. Are there filters in the semantic search or in any search? Which labels\tags (like start time, end time, topic, research area etc.) does the advanced search mechanism include?
+### 1. Are there filters in the semantic search or in any search? Which labels\tags (like start time, end time, topic, research area etc.) does the advanced search mechanism include?
 _Yes there will be filters and you can add any filter you think is useful._
-2. Is there a way to search academician accounts in the search engine?
+### 2. Is there a way to search academician accounts in the search engine?
 _Yes, you can filter your search as people/project etc._
-3. How does the recommendation system work? Do we tell the users why we matched them?
+### 3. How does the recommendation system work? Do we tell the users why we matched them?
 _You do not need to do a learning level of recommendation system. For example if someone has 10 projects you should not recommend him/her just because he has a high rating._
-4. Should recommendation system work for the guests?
+### 4. Should recommendation system work for the guests?
 _No._
 ## Additional Features
 
-1. Will our app connect to external sites/apps (Slack, Trello, etc.) for easy contribution to the research?
+### 1. Will our app connect to external sites/apps (Slack, Trello, etc.) for easy contribution to the research?
 _No._
-2. Do we create an in-app communication system for registered users? (chat, calls, etc.)
+### 2. Do we create an in-app communication system for registered users? (chat, calls, etc.)
 _Not necessary for now._
-3. Can users follow each other? Can they block someone?
+### 3. Can users follow each other? Can they block someone?
 _Yes they can follow each other but no they cannot block anyone. They can report inappropriate activities._
 ## Performance
 
-1. What are your performance criteria? For example, what is the time limit for any function?
+### 1. What are your performance criteria? For example, what is the time limit for any function?
 _You can add some features you think of._
-2. In which versions of Android or browsers is the product used?
+### 2. In which versions of Android or browsers is the product used?
 _After you specify, you can use any, but make it realistic(like do not say it will work for all android versions)._
