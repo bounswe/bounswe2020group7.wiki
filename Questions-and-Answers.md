@@ -1,6 +1,6 @@
 ## User Types
 
-** 1. Is there admin user type in the system? If so, what are the capabilities of such users?**
+** 1. Is there admin user type in the system? If so, what are the capabilities of such users? **
 
 _No, there is not. There is an admin panel but the admin is not a user but the founders of this site._
 
