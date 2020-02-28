@@ -1,14 +1,14 @@
 ## User Types
 
-** 1. Is there admin user type in the system? If so, what are the capabilities of such users? **
+**1. Is there admin user type in the system? If so, what are the capabilities of such users?**
 
 _No, there is not. There is an admin panel but the admin is not a user but the founders of this site._
 
-** 2. Should there be bots to make adjustment in the platform? **
+**2. Should there be bots to make adjustment in the platform?**
 
 _Not necessary but if you like, you can add it._
 
-** 3. Is there any other group of users(like students) which have different capabilities or permissions in the system?**
+**3. Is there any other group of users(like students) which have different capabilities or permissions in the system?**
 
 _No, everyone has the same permissions. Registered users only specify their jobs while registering and it can be seen on the profile._
 
@@ -22,21 +22,21 @@ _Users can only register with their Google Accounts, and if they do their Google
 
 _Name, Surname, profile photo(optional), e-mail address, research interest, affiliates. Do not take too much information(since it can be a problem for KVKK._
 
- **3. If there is admin user type, how can they registered? Also how can they login the system?**
+**3. If there is admin user type, how can they registered? Also how can they login the system?**
 
 _There is no admin type._
 
-** 4. Which information (e-mail, username etc.) is used for login?**
+**4. Which information (e-mail, username etc.) is used for login?**
 
 _There is no user name, it looks unprofessional. Users use their e-mail to register._
 
 ## Projects and Paper Proposals
 
-** 1. Should the editing system be detailed? Is a system like GitHub's is enough? Can the plots or the codes etc. can be created in the platform or is it like moodle, only submission?**
+**1. Should the editing system be detailed? Is a system like GitHub's is enough? Can the plots or the codes etc. can be created in the platform or is it like moodle, only submission?**
 
 _It can be a simple text editor._
 
- **2. What are the topics/events that a user able to create? Conference/journal/project etc? and who can create what type of event, and join/apply them.**
+**2. What are the topics/events that a user able to create? Conference/journal/project etc? and who can create what type of event, and join/apply them.**
 
 _Users can create project/paper proposals. Conferences will be added using the API system. If a paper will be proposed to a conference, it will be indicated. Everyone can create these events since there are no difference between a student or a professor. If the proposal is private, users can only join them with invitation. Otherwise everyone can request to join the team._
 
@@ -44,7 +44,7 @@ _Users can create project/paper proposals. Conferences will be added using the A
 
 _This is for you to decide._
 
- **4. How the project\issue management and documentation will be done? Will it be like GitHub?**
+**4. How the project\issue management and documentation will be done? Will it be like GitHub?**
 
 _There can be an issue management system like a simpler version of Github. and a timeline like milestones. For project management, there will be tags which indicate the states(e.g application of collaborators, published paper or projects)._
 
@@ -70,7 +70,7 @@ _This is for you to decide._
 
 _No user creates a conference, we use an API to extract the venues and dates of the conferences._
 
- **3. Can registered users see which users looked to their profile, open and closed projects?**
+**3. Can registered users see which users looked to their profile, open and closed projects?**
 __
 ## Contents of Profile Pages
 
