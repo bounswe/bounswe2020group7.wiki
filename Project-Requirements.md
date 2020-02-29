@@ -26,57 +26,57 @@
 
 **13. Registered User:** A user who is registered to system.
 
-**14. Login Page:** 
+**14. Login Page:** A page a user gains access to the platform by identifying and authenticating themselves.
 
-**15. Registration Page:**
+**15. Registration Page:** A page that an individual signs up by using his/her credentials.
 
-**16. Project Header:**
+**16. Project Header:** A text that describes the project shortly.
 
-**17. Search Result:**
+**17. Search Result:** A list created by search engines in response to a user query.
 
-**18. Project Offer:**
+**18. Project Offer:** A recommendation system that offering related project to given user.
 
-**19. Accept/Reject Project:**
+**19. Accept/Reject Project:** A mechanism gives the project owner permission to accept or reject another project.
 
-**20. Password:**
+**20. Password:** A secret word or phrase that must be used to gain admission to a place.
 
-**21. Comment:**
+**21. Comment:** A verbal or written remark expressing an opinion or reaction about a project.
 
-**22. Rate:**
+**22. Rate:** A mechanism enables user to assign a standard or value to another user who worked with.
 
-**23. Follow:**
+**23. Follow:** A mechanism enables user to track other users.
 
-**24. Report:**
+**24. Report:** A complaint system between users.
 
-**25. Project:**
+**25. Project:** An academic work with one or more people working on it in the platform.
 
-**26. Follow Request:**
+**26. Follow Request:** A request to follow a project or a user.
 
-**27. Deadline:**
+**27. Deadline:** The latest time or date by which job should be completed.
 
-**28. Title:**
+**28. Title:** Title of the project.
 
-**29. Label:**
+**29. Label:** A classifying phrase or name applied to a project or a job, especially one that is inaccurate or restrictive.
 
-**30. Long Description:**
+**30. Long Description:** Detailed explanation of project or a job in workspace.
 
-**31. Short Description:**
+**31. Short Description:** Short explanation of project or a job in workspace.
 
-**32. Collaborator:**
+**32. Collaborator:** Another user working on the project.
 
-**33. Issue:**
+**33. Issue:** A subject or problem that project workers are thinking or doing.
 
-**34. Milestone:**
+**34. Milestone:** A significant stage or event in the development of the project.
 
-**35. Calendar:**
+**35. Calendar:** A chart or series of pages showing the days, weeks, and months of a particular year to give information about events.
 
 **36. Upcoming Event:** Upcoming Conferences, Journal Special Issues, Submission Deadlines and CFP (call for papers) documents.
 
-**37. Project Timeline:**
+**37. Project Timeline:** A timed road map of the project.
 
-**38. Account Information:**
+**38. Account Information:** Personal information received from the user.
 
-**39. Keyword:**
+**39. Keyword:** A word which acts as the key to search mechanism. Tags of the projects.
 
 **40. Filter(Search):** Founder of the Project, Starting Date, Submission Deadline, Research Area/Topic and State of the Project are filters in the advanced search of the platform. 
 
