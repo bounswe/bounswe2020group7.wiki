@@ -79,7 +79,7 @@
 
 * 1.2.3.1 The platform shall support a search engine which can use a set of basic keywords.
 * 1.2.3.2 Search engine shall search content concerning the research area, topic, scope, and difficulty.
-* 1.2.3.5 Search engine shall provide the recent searches of a registered user.
+* 1.2.3.3 Search engine shall provide the recent searches of a registered user.
 
 #### 1.2.4. Recommendation
 
@@ -93,12 +93,10 @@
 #### 1.2.6. Project/Issue Management System
 
 * 1.2.6.1 The platform shall provide a deadline and milestone mechanism for project management.
-* 1.2.6.3 A public research paper can be seen by all users and guests.
-* 1.2.6.4 A private research paper can be seen by only the owner of the research paper and people who have the permission given by the owner of the research paper.
-* 1.2.6.5 A project's milestones throughout the collaboration should exist, be shared and monitored.
-* 1.2.6.6 A project's submission document should exist, be shared and monitored.
-* 1.2.6.7 A project's codes should exist, be shared and monitored.
-* 1.2.6.8 A project's related materials should be shared and monitored.
+* 1.2.6.2 A project's milestones throughout the collaboration should exist, be shared and monitored.
+* 1.2.6.3 A project's submission document should exist, be shared and monitored.
+* 1.2.6.4 A project's codes should exist, be shared and monitored.
+* 1.2.6.5 A project's related materials should be shared and monitored.
 
 ### 1.2.7. Profile Page
 
