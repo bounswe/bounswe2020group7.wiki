@@ -24,6 +24,64 @@
 
 **12. Deadline and Milestone Mechanism:** A mechanism to add deadlines for some tasks of the projects on a timeline.
 
+**13. Registered User:** A user who is registered to system.
+
+**14. Login Page:** 
+
+**15. Registration Page:**
+
+**16. Project Header:**
+
+**17. Search Result:**
+
+**18. Project Offer:**
+
+**19. Accept/Reject Project:**
+
+**20. Password:**
+
+**21. Comment:**
+
+**22. Rate:**
+
+**23. Follow:**
+
+**24. Report:**
+
+**25. Project:**
+
+**26. Follow Request:**
+
+**27. Deadline:**
+
+**28. Title:**
+
+**29. Label:**
+
+**30. Long Description:**
+
+**31. Short Description:**
+
+**32. Collaborator:**
+
+**33. Issue:**
+
+**34. Milestone:**
+
+**35. Calendar:**
+
+**36. Upcoming Events:**
+
+**37. Project Timeline:**
+
+**38. Account Information:**
+
+**39. Keyword:**
+
+**40. Filter ( search ):**
+
+
+
 
 * **
 
