@@ -255,23 +255,16 @@
 ### 2.4. Ethical Issues and Legal Constraints
 
 * 2.4.1 In this application "personal information", "contact information", "copyrighted contents", etc. shall be used according to the rules of [GDPR](https://github.com/bounswe/bounswe2020group7/wiki/GDPR-Research) and [KVKK](https://github.com/bounswe/bounswe2020group7/wiki/GDPR-Research).
-
 * 2.4.2 In this project, ethical constraints shall be complied according to [ACM Code of Ethics and Professional Conduct](< https://ethics.acm.org/>) document.
-
 * 2.4.3 New users should accept the "Terms of Use" and "Privacy Policy" of the platform which are prepared according to relevant regulations.
 
 ### 2.5. Implementation
 
 * 2.5.1 The application shall be deployable on a remote and manually configurable remote server.
-
 * 2.5.2 The application should be dockerized.
-
 * 2.5.2 The application shall include necessary API implementations.
-
 * 2.5.3 Both web platform and Android application should be user-friendly.
-
 * 2.5.4 There shall be a web platform and a native Android application that supports the same functionalities.
-
 * 2.5.5 The implementation of the system should follow [W3C standards](https://www.w3.org/standards/) and [W3C Activity Streams Protocol](https://www.w3.org/TR/activitystreams-core/).
 
 ## References :
