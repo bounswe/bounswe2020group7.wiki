@@ -234,10 +234,11 @@
 
 ## 2. Non-Functional Requirements
 
-### 2.1. Performance
+### 2.1. Performance & Reliability
 
 * 2.1.1 System shall respond in at most 3 seconds.
 * 2.1.2 Search shall give result in at most 5 seconds.
+* 2.1.3 The system should work 7/24 with no more than 1% downtime.
 
 ### 2.2. Security
 
@@ -267,8 +268,10 @@
 * 2.5.2 The application should be dockerized.
 * 2.5.2 The application shall include necessary API implementations.
 * 2.5.3 Both web platform and Android application should be user-friendly.
-* 2.5.4 There shall be a web platform and a native Android application that supports the same functionalities.
-* 2.5.5 The implementation of the system should follow [W3C standards](https://www.w3.org/standards/) and [W3C Activity Streams Protocol](https://www.w3.org/TR/activitystreams-core/).
+* 2.5.4 The color designs of the platform will be made to improve the experience of color-blind people.
+* 2.5.5 There shall be a web platform and a native Android application that supports the same functionalities.
+* 2.5.6 The implementation of the system should follow [W3C standards](https://www.w3.org/standards/) and [W3C Activity Streams Protocol](https://www.w3.org/TR/activitystreams-core/).
+
 
 ## References :
 * https://en.wikipedia.org/wiki/Privacy_policy
