@@ -76,13 +76,9 @@
 #### 1.2.2. Home Page
 
 * 1.2.2.1 The home page shall have a navigation bar to aid the users.
-
 * 1.2.2.2 The home page shall have an activity stream that shows what the user's followers have been doing.
-
 * 1.2.2.3 The home page shall have a calendar like bar which has information about upcoming events.
-
 * 1.2.2.4 The home page shall have a bar which users can use to search.
-
 * 1.2.2.5 The home page shall have a bar which shows recommendations for new people to follow for the user.
 
 #### 1.2.3. Search Engine
@@ -90,15 +86,22 @@
 * 1.2.3.1 The platform shall support a search engine which can use a set of basic keywords.
 * 1.2.3.2 Search engine shall search content concerning the research area, topic, scope, and difficulty.
 * 1.2.3.3 Search engine shall provide recent search history of the registered user.
+* 1.2.3.3 Search engine shall have filters which can narrow down the search for the user.
 
 #### 1.2.4. Recommendation
 
 * 1.2.4.1 The platform shall provide a history section to keep user activity.
 * 1.2.4.2 The platform shall provide labels according to the user's skills.
 * 1.2.4.3 The platform shall support a recommendation system.
-* 1.2.4.4 The recommendation system shall work according to the old project or paper preferences of the user.
+* 1.2.4.4 The recommendation system shall work according to the old projects or paper preferences of the user.
 
 #### 1.2.5. Notification
+* 1.2.5.1 The system should send notifications to registered users when new conferences have been added.
+* 1.2.5.2 The system should send notifications when the registered user have new followers or follow requests.
+* 1.2.5.3 The system should send notifications when a user gets a new comment or rating.
+* 1.2.5.4 The system should send notifications to the user when he/she gets accepted from a project.
+* 1.2.5.5 The system should send notifications according to the user's preferences, notifications shall be mutable.
+* 1.2.5.3 The system shall send notifications via e-mail or the website or the application according to the user's preferences.
 
 #### 1.2.6. Project/Issue Management System
 
