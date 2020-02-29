@@ -1,104 +1,104 @@
 ## Glossary
 
-**1. User:** A person who uses the application
+**1. Accept/Reject Project:** A mechanism gives the project owner permission to accept or reject another project.
 
-**2. Guest:** An unregistered person who uses the application
+**2. Account Information:** Personal information received from the user.
 
 **3. Admin:** A user who is capable of managing the whole application.
 
-**4. Research Paper:** A document which contains information about user's research
+**4. Advanced Search:** A search mechanism which can be done using filters of the system.
 
-**5. Tags of contents:** A label attached to someone or something for the identification or to give other information.
+**5. API:** A set of routines, protocols, and tools for building software applications.
 
-**6. Recommendation System:** A subclass of an information filtering system that seeks to predict the preferences and interests of a person.
+**6. Application to the Project:** For public projects which are at Search for Collaborators State, Registered Users can apply to collaborate in the project.
 
-**7. Search Engine:** A tool that enables users to locate information in the application or web.
+**7. Calendar:** A chart or series of pages showing the days, weeks, and months of a particular year to give information about events.
 
-**8. API:** A set of routines, protocols, and tools for building software applications.
+**8. Collaborator:** Another user working on the project.
 
-**9. Terms of Use:** The legal agreements between a service provider and a person who wants to use that service.
+**9. Comment:** A verbal or written remark expressing an opinion or reaction about a project.
 
-**10. Privacy Policy:** A statement or a legal document (in privacy law) that discloses some or all of the ways a party gathers, uses, discloses, and manages a customer or client's data.
+**10. Deadline:** The latest time or date by which job should be completed.
 
-**11. Workspace:** A storage area for a group of users to develop their project/paper proposal collaboratively.
+**11. Deadline and Milestone Mechanism:** A mechanism to add deadlines for some tasks of the projects on a timeline.
 
-**12. Deadline and Milestone Mechanism:** A mechanism to add deadlines for some tasks of the projects on a timeline.
+**12. Filter(Search):** Founder of the Project, Starting Date, Submission Deadline, Research Area/Topic and State of the Project are filters in the advanced search of the platform.
 
-**13. Registered User:** A user who is registered to the system.
+**13. Follow:** A mechanism enables a user to track other users.
 
-**14. Login Page:** A page a user gains access to the platform by identifying and authenticating themselves.
+**14. Follow Request:** A request to follow a project or a user.
 
-**15. Registration Page:** A page that an individual signs up by using his/her credentials.
+**15. Guest:** An unregistered person who uses the application.
 
 **16. Header:** A text that describes the project/paper/profile shortly.
 
-**17. Search Result:** Header list of projects/papers/profiles in response to a query.
+**17. Invisible:** Any registered user (excluding the team of the workspace) doesn't see the contents of the workspace.
 
-**18. Project Offer:** A recommendation system that offering a related project to a given user.
+**18. Issue:** A subject or problem that project workers are thinking or doing.
 
-**19. Accept/Reject Project:** A mechanism gives the project owner permission to accept or reject another project.
+**19. Keyword:** A word which acts as the key to search mechanism. Tags of the projects.
 
-**20. Password:** A secret word or phrase that must be used to gain admission to a place.
+**20. Label:** A classifying phrase or name applied to a project or a job, especially one that is inaccurate or restrictive.
 
-**21. Comment:** A verbal or written remark expressing an opinion or reaction about a project.
+**21. Login Page:** A page a user gains access to the platform by identifying and authenticating themselves.
 
-**22. Rate:** A mechanism enables a user to assign a standard or value to another user who worked with.
+**22. Long Description:** Detailed explanation of project or a job in a workspace.
 
-**23. Follow:** A mechanism enables a user to track other users.
+**23. Milestone:** A significant stage or event in the development of the project.
 
-**24. Report:** A complaint system between users.
+**24. Ongoing State:** It is the second of the three states of a project. This is the development phase of the project. After finding enough collaborators, the project will go to the second state which is the Ongoing State.
 
-**25. Project:** An academic work with one or more people working on it on the platform.
+**25. Password:** A secret word or phrase that must be used to gain admission to a place.
 
-**26. Follow Request:** A request to follow a project or a user.
+**26. Privacy Policy:** A statement or a legal document (in privacy law) that discloses some or all of the ways a party gathers, uses, discloses, and manages a customer or client's data.
 
-**27. Deadline:** The latest time or date by which job should be completed.
+**27. Project:** An academic work with one or more people working on it on the platform.
 
-**28. Title:** Title of the project.
+**28. Project Offer:** A recommendation system that offering a related project to a given user.
 
-**29. Label:** A classifying phrase or name applied to a project or a job, especially one that is inaccurate or restrictive.
+**29. Project Related Materials:** Codes, editable documents(.txt files, Markdown files, etc.), plots, PDF files.
 
-**30. Long Description:** Detailed explanation of project or a job in a workspace.
+**30. Project Timeline:** A timed road map of the project.
 
-**31. Short Description:** Short explanation of project or a job in a workspace.
+**31. Published State:** It is the last stage of a project. After milestones are completed with the request of owners of the project, the project will go to Published State.
 
-**32. Collaborator:** Another user working on the project.
+**32. Rate:** A mechanism enables a user to assign a standard or value to another user who worked with.
 
-**33. Issue:** A subject or problem that project workers are thinking or doing.
+**33. Recommendation System:** A subclass of an information filtering system that seeks to predict the preferences and interests of a person.
 
-**34. Milestone:** A significant stage or event in the development of the project.
+**34. Registered User:** A user who is registered to the system.
 
-**35. Calendar:** A chart or series of pages showing the days, weeks, and months of a particular year to give information about events.
+**35. Registration Page:** A page that an individual signs up by using his/her credentials.
 
-**36. Upcoming Event:** Upcoming Conferences, Journal Special Issues, Submission Deadlines and CFP (call for papers) documents.
+**36. Report:** A complaint system between users.
 
-**37. Project Timeline:** A timed road map of the project.
+**37. Research Paper:** A document which contains information about user's research.
 
-**38. Account Information:** Personal information received from the user.
+**38. Search Engine:** A tool that enables users to locate information in the application or web.
 
-**39. Keyword:** A word which acts as the key to search mechanism. Tags of the projects.
+**39. Search for Collaborators State:**  It is the first of the three states of a project. In this state, the founder of the project waits for requests from other Registered Users and sends invitations to Registered Users.
 
-**40. Filter(Search):** Founder of the Project, Starting Date, Submission Deadline, Research Area/Topic and State of the Project are filters in the advanced search of the platform. 
+**40. Search Result:** Header list of projects/papers/profiles in response to a query.
 
-**41. Search for Collaborators State:**  It is the first of the three states of a project. In this state, the founder of the project waits for requests from other Registered Users and sends invitations to Registered Users.
+**41. Semantic Search:** Semantic search is a data searching technique in which a search query aims to not only find keywords but to determine the intent and contextual meaning of the words a person is using for search.
 
-**42. Ongoing State:** It is the second of the three states of a project. This is the development phase of the project. After finding enough collaborators, the project will go to the second state which is the Ongoing State.
+**42. Short Description:** Short explanation of project or a job in a workspace.
 
-**43. Published State:** It is the last stage of a project. After milestones are completed with the request of owners of the project, the project will go to Published State.
+**43. Tags of contents:** A label attached to someone or something for the identification or to give other information.
 
-**44. Semantic Search:** Semantic search is a data searching technique in which a search query aims to not only find keywords but to determine the intent and contextual meaning of the words a person is using for search.
+**44. Team of a Workspace/Project:** Group of registered users who works together for the workspace/project.
 
-**45. Advanced Search:** A search mechanism which can be done using filters of the system.
+**45. Terms of Use:** The legal agreements between a service provider and a person who wants to use that service.
 
-**46. Application to the Project:** For public projects which are at Search for Collaborators State, Registered Users can apply to collaborate in the project.
+**46. Title:** Title of the project.
 
-**47. Team of a Workspace/Project:** Group of registered users who works together for the workspace/project.
+**47. Upcoming Event:** Upcoming Conferences, Journal Special Issues, Submission Deadlines and CFP (call for papers) documents.
 
-**48. Visible:** Any registered user sees the contents of the workspace.
+**48. User:** A person who uses the application.
 
-**49. Invisible:** Any registered user (excluding the team of the workspace) doesn't see the contents of the workspace.
+**49. Visible:** Any registered user sees the contents of the workspace.
 
-**50. Project Related Materials:** Codes, editable documents(.txt files, Markdown files, etc.), plots, PDF files.
+**50. Workspace:** A storage area for a group of users to develop their project/paper proposal collaboratively.
 
 
 * **
