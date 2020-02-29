@@ -200,9 +200,24 @@
 
 ### 2.1. Performance
 
+* 2.1.1 System shall respond in at most 3 seconds.
+* 2.1.2 Search shall give result in at most 5 seconds.
+
 ### 2.2. Security
 
+* 2.2.1 Passwords shall be encrypted with SHA-256.
+* 2.2.2 System shall use HTTPS Protocol.
+* 2.2.3 System objects shall be encrypted with MD5.
+* 2.2.4 System shall be backed up to AWS at the end of each day.
+
 ### 2.3. Portability
+
+* 2.3.1 Mobile Application shall support Android version 7.1.2 or later.
+* 2.3.2 Web Application shall support Chrome version 79.0.3945.130 or later.
+* 2.3.3 Web Application shall support Firefox version 73.0.1 or later.
+* 2.3.4 Web Application shall support Safari version 13.0.5 or later.
+* 2.3.5 Web Application shall support Opera version 66.0.3515.115 or later.
+* 2.3.6 Mobile Browsers shall redirect to mobile application.
 
 ### 2.4. Ethical Issues and Legal Constraints
 
