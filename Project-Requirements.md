@@ -70,7 +70,7 @@
 
 **35. Calendar:**
 
-**36. Upcoming Events:**
+**36. Upcoming Event:** Upcoming Conferences, Journal Special Issues, Submission Deadlines and CFP (call for papers) documents.
 
 **37. Project Timeline:**
 
@@ -78,9 +78,27 @@
 
 **39. Keyword:**
 
-**40. Filter ( search ):**
+**40. Filter(Search):** Founder of the Project, Starting Date, Submission Deadline, Research Area/Topic and State of the Project are filters in the advanced search of the platform. 
 
+**41. Search for Collaborators State:**  It is the first of the three states of a project. In this state, the founder of the project waits for requests from other Registered Users and sends invitations to Registered Users.
 
+**42. Ongoing State:** It is the second of the three states of a project. This is the development phase of the project. After finding enough collaborators, the project will go to the second state which is the Ongoing State.
+
+**43. Published State:** It is the last stage of a project. After milestones are completed with the request of owners of the project, the project will go to Published State.
+
+**44. Semantic Search:** Semantic search is a data searching technique in which a search query aims to not only find keywords but to determine the intent and contextual meaning of the words a person is using for search.
+
+**45. Advanced Search:** A search mechanism which can be done using filters of the system.
+
+**46. Application to the Project:** For public projects which are at Search for Collaborators State, Registered Users can apply to collaborate in the project.
+
+**47. Team of a Workspace/Project:** Group of registered users who works together for the workspace/project.
+
+**48. Visible:** Any registered user sees the contents of the workspace.
+
+**49. Invisible:** Any registered user (excluding the team of the workspace) doesn't see the contents of the workspace.
+
+**50. Project Related Materials:** Codes, editable documents(.txt files, Markdown files, etc.), plots, PDF files.
 
 
 * **
@@ -90,7 +108,7 @@
 ### 1.1 User Requirements
 
 #### 1.1.1 Guests
-* 1.1.1.1 Guests shall be able to enter login&registration page.
+* 1.1.1.1 Guests shall be able to enter the login&registration page.
 * 1.1.1.2 Guests shall be able to do basic&advanced search.
 * 1.1.1.3 Guests shall only be able to see headers of search results.
 * 1.1.1.4 Guests shall be able to see upcoming events and calendar. 
@@ -112,7 +130,7 @@
 * 1.1.3.1 Registered users shall be able to follow Registered Users with public accounts.
 * 1.1.3.2 Registered users shall be able to comment & rate Registered users if they worked together with.
 * 1.1.3.3 Registered Users shall be able to report Registered Users.
-* 1.1.3.4 Registered Users shall be able to send follow request to Registered Users with private accounts.
+* 1.1.3.4 Registered Users shall be able to send follow requests to Registered Users with private accounts.
 * 1.1.3.5 Registered Users with private accounts shall be able to accept/reject follow requests.
 
 #### 1.1.4. Permissions in Projects
@@ -120,16 +138,19 @@
 * 1.1.4.1 Registered users shall be able to create public/private project/paper workspace.
 * 1.1.4.2 Registered users shall be able to invite Registered Users and create a team.
 * 1.1.4.3 Registered users shall set short&long description, title, deadline, labels and the field of studies for the creation of a workspace.
-* 1.1.4.4 Registered users shall be able to upload the codes, documents, plots and images about project/paper to workspace.
+* 1.1.4.4 Registered users shall be able to upload the codes, documents, plots and images about project/paper to a workspace.
 * 1.1.4.5 Registered Users shall be able to see the contents of the public workspaces when the project is in the published state.
 * 1.1.4.6 Registered users and his/her team for a project shall be able to see the contents of this private workspace.
 * 1.1.4.7 Collaborators shall be able to abandon project/paper intentionally.
-* 1.1.4.8 Collaborators shall be able to create issues.
-* 1.1.4.9 Collaborators shall be able to create milestones and add it to project timeline.
+* 1.1.4.8 Collaborators shall be able to create issues and assign any member of the team of the project to issues.
+* 1.1.4.9 Collaborators shall be able to create milestones and add them to the project timeline in the deadline and milestones mechanism.
+* 1.1.4.10 Collaborators shall be able to close and reopen issues.
+* 1.1.4.11For public workspaces at Search for Collaborators State, the team of the workspace shall be able to invite registered users and registered users shall be able to apple to the project.
+* 1.1.4.12 For private workspaces at Search for Collaborators State, the team of the workspace shall be able to invite registered users.
 
 #### 1.1.5. Profile Management
-* 1.1.5.1 Registered Users shall be able to edit profile photo, password, institutions and expertise. 
-* 1.1.5.2 Registered Users shall be able to choose privacy of his/her profile.
+* 1.1.5.1 Registered Users shall be able to edit profile photo, password, institutions, and expertise. 
+* 1.1.5.2 Registered Users shall be able to choose the privacy of his/her profile.
 * 1.1.5.3 Registered users shall be able to link his/her Google Scholar & ResearchGate.
 * 1.1.5.4 Users shall be able to see public profile pages.
 * 1.1.5.5 Registered Users shall be able to see private profiles that they are following.
@@ -137,7 +158,7 @@
 
 #### 1.1.6. Search
 * 1.1.6.1 Users shall be able to search projects/papers/profiles using keywords.
-* 1.1.6.2 Users shall be able to do extended search on projects/papers/profiles by specifying filters.
+* 1.1.6.2 Users shall be able to do an advanced search on projects/papers/profiles by specifying filters.
 * 1.1.6.3 Users shall be able to sort search results according to date, collaborator number and alphabetical order.
 
 ### 1.2. System Requirements
@@ -145,24 +166,27 @@
 #### 1.2.1. Upcoming Events
 
 * 1.2.1.1 The system shall provide a calendar that shows upcoming events.
-* 1.2.1.1 There shall be additional information about that event in a tab or a page.
+* 1.2.1.2 There shall be additional information about upcoming events.
 
 #### 1.2.2. Home Page
 
 * 1.2.2.1 The home page shall have a navigation bar to aid the users.
 * 1.2.2.2 The home page shall have an activity stream that shows what the user's followers have been doing.
-* 1.2.2.3 The home page shall have a calendar like bar which has information about upcoming events.
-* 1.2.2.4 The home page shall have a bar which users can use to search.
-* 1.2.2.5 The home page shall have a bar which shows recommendations for new people to follow for the user.
+* 1.2.2.3 The home page shall have information about upcoming events.
+* 1.2.2.4 The home page shall provide a mechanism that users can use to search.
+* 1.2.2.5 The home page shall provide recommendations for new people to follow for Registered Users.
+* 1.2.2.6 The home page shall provide recommendations for some projects which are at Search for Collaborators State according to the requirements explained in 1.2.4.
 
 #### 1.2.3. Search Engine
 
 * 1.2.3.1 The platform shall support a search engine which can use a set of basic keywords.
 * 1.2.3.2 Search engine shall search content concerning the research area, topic, scope, and difficulty.
 * 1.2.3.3 Search engine shall provide recent search history of the registered user.
-* 1.2.3.4 Search engine shall have filters which can narrow down the search for the user.
+* 1.2.3.4 Advanced Search part of the search engine shall have filters that can narrow down the search for the user.
 * 1.2.3.5 Search engine shall support semantic search.
-* 1.2.3.6 Search engine shall be able to list the findings according to the match rate, most recent added etc. with the choice of the user.
+* 1.2.3.6 Search engine shall be able to list the findings according to the match rate, most recently added with the choice of the user.
+* 1.2.3.7 Search engine shall list the finding in the following order if user has no choice: Exact Matches(Decreasing match rate), Semantic Search Matches(Decreasing match rate)
+* 1.2.3.8 Search engine shall provide a searching mechanism that can search for workspaces and registered users.
 
 #### 1.2.4. Recommendation
 
@@ -170,22 +194,30 @@
 * 1.2.4.2 The platform shall provide labels according to the user's skills.
 * 1.2.4.3 The platform shall support a recommendation system.
 * 1.2.4.4 The recommendation system shall work according to the old projects or paper preferences of the user.
+* 1.2.4.5 Recommendation system shall recommend appropriate projects for the interests and technical suitability to Registered Users.
+* 1.2.4.6 Recommendation system shall recommend appropriate Registered Users for the projects which are at the Search for Collaborators State.
 
 #### 1.2.5. Notification
 * 1.2.5.1 The system should send notifications to registered users when new conferences have been added.
-* 1.2.5.2 The system should send notifications when the registered user have new followers or follow requests.
+* 1.2.5.2 The system should send notifications when the registered user has new followers or follow requests.
 * 1.2.5.3 The system should send notifications when a user gets a new comment or rating.
 * 1.2.5.4 The system should send notifications to the user when he/she gets accepted from a project.
 * 1.2.5.5 The system should send notifications according to the user's preferences, notifications shall be mutable.
-* 1.2.5.3 The system shall send notifications via e-mail or the website or the application according to the user's preferences.
+* 1.2.5.6 The system shall send notifications via e-mail or the website or the application according to the user's preferences.
+* 1.2.5.7 The system should send notifications to the team of the project for any application to the project.
+* 1.2.5.8 The system should send notifications to the team of the project when a deadline of any assigned issue is close.
 
 #### 1.2.6. Project/Issue Management System
 
-* 1.2.6.1 The platform shall provide a deadline and milestone mechanism for project management.
-* 1.2.6.2 A project's milestones throughout the collaboration should exist, be shared and monitored.
-* 1.2.6.3 A project's submission document should exist, be shared and monitored.
-* 1.2.6.4 A project's codes should exist, be shared and monitored.
-* 1.2.6.5 Any project related materials should be shared and monitored.
+* 1.2.6.1 The system shall provide a public or private workspace for any project or paper proposal.
+* 1.2.6.2 For any workspace there shall be three states which are Search for Collaborators State, Ongoing State and Published State.
+* 1.2.6.3 For public workspace at Ongoing State, the system shall provide an invisible area in the workspace for any related material for the project.
+* 1.2.6.4 For public workspaces at Search for Collaborators State or Published State, the workspace shall be visible.
+* 1.2.6.5 For private workspace at any state, the workspace shall be invisible.
+* 1.2.6.6 The platform shall provide a deadline and milestone mechanism for the issue management system.
+* 1.2.6.7 The platform shall provide a text editor to edit documents and codes.
+* 1.2.6.8 Any project related material should be shared and monitored at any workspace.
+* 1.2.6.9 The system shall provide a mechanism for applications to the public projects at Search for Collaborators State.
 
 ### 1.2.7. Profile Page
 
@@ -195,6 +227,8 @@
 * 1.2.7.4 The profile page shall provide information about affiliation.
 * 1.2.7.5 The profile page should be fetched from the users' accounts of other related sites.
 * 1.2.7.6 The profile page should have a comments and rating section.
+* 1.2.7.7 The profile page shall provide the follower information which is the number of followers, the number of followed users and links to profile pages followers and followed users.
+
 
 ## 2. Non-Functional Requirements
 
@@ -217,7 +251,7 @@
 * 2.3.3 Web Application shall support Firefox version 73.0.1 or later.
 * 2.3.4 Web Application shall support Safari version 13.0.5 or later.
 * 2.3.5 Web Application shall support Opera version 66.0.3515.115 or later.
-* 2.3.6 Mobile Browsers shall redirect to mobile application.
+* 2.3.6 Mobile Browsers shall redirect to the mobile application.
 
 ### 2.4. Ethical Issues and Legal Constraints
 
@@ -238,6 +272,8 @@
 * 2.5.3 Both web platform and Android application should be user-friendly.
 
 * 2.5.4 There shall be a web platform and a native Android application that supports the same functionalities.
+
+* 2.5.5 The implementation of the system should follow [W3C standards](https://www.w3.org/standards/) and [W3C Activity Streams Protocol](https://www.w3.org/TR/activitystreams-core/).
 
 ## References :
 * https://en.wikipedia.org/wiki/Privacy_policy
