@@ -72,6 +72,7 @@
 #### 1.2.1. Upcoming Events
 
 * 1.2.1.1 The system shall provide a calendar that shows upcoming events.
+* 1.2.1.1 There shall be additional information about that event in a tab or a page.
 
 #### 1.2.2. Home Page
 
@@ -86,7 +87,9 @@
 * 1.2.3.1 The platform shall support a search engine which can use a set of basic keywords.
 * 1.2.3.2 Search engine shall search content concerning the research area, topic, scope, and difficulty.
 * 1.2.3.3 Search engine shall provide recent search history of the registered user.
-* 1.2.3.3 Search engine shall have filters which can narrow down the search for the user.
+* 1.2.3.4 Search engine shall have filters which can narrow down the search for the user.
+* 1.2.3.5 Search engine shall support semantic search.
+* 1.2.3.6 Search engine shall be able to list the findings according to the match rate, most recent added etc. with the choice of the user.
 
 #### 1.2.4. Recommendation
 
