@@ -34,36 +34,36 @@
 #### 1.1.1 Guests
 
 #### 1.1.2. Registration & Login
-* 1.1.2.1 A user shall provide his/her full name while registering.
-* 1.1.2.2 A user shall provide a unique email address while registering.
-* 1.1.2.3 A user shall provide a password while registering.
-* 1.1.2.4 A user shall provide his/her institutions while registering.
-* 1.1.2.6 A user should provide his/her expertise while registering.
-* 1.1.2.7 A registered user shall be able to login by providing his/her e-mail and password.
-* 1.1.2.8 A user shall be able to register by using his/her Google account.
+* 1.1.2.1 Users shall provide his/her full name while registering.
+* 1.1.2.2 Users shall provide a unique email address while registering.
+* 1.1.2.3 Users shall provide a password while registering.
+* 1.1.2.4 Users shall provide his/her institutions while registering.
+* 1.1.2.6 Users should provide his/her expertise while registering.
+* 1.1.2.7 Registered users shall be able to login by providing his/her e-mail and password.
+* 1.1.2.8 Users shall be able to register by using his/her Google account.
 
 #### 1.1.3. User Follow System
 
-* 1.1.3.1 A registered user shall be able to follow other registered users.
+* 1.1.3.1 Registered users shall be able to follow other registered users.
 
-* 1.1.3.2 A registered user shall be able to comment on other users if they worked together with.
+* 1.1.3.2 Registered users shall be able to comment on other users if they worked together with.
 
 #### 1.1.4. Permissions in Projects
 
-* 1.1.4.1 A registered user shall be able to create a project/paper proposal workspace.
-* 1.1.4.2 A registered user shall be able to invite other users and create a team.
-* 1.1.4.3 A registered user shall be able to create public and private projects/paper proposals.
-* 1.1.4.5 A registered user shall be able to set a deadline for the submission of a task.
-* 1.1.4.6 A registered user shall be able to specify the requirements of his/her project.
-* 1.1.4.7 A registered user shall be able to upload the codes, documents, plots, images about his/her project or paper proposal workspace.
-* 1.1.4.8 A user shall be able to see the contents of the public workspaces when the project is in the published state.
-* 1.1.4.9 A registered user and his/her team for a project shall be able to see the contents of this private workspace.
+* 1.1.4.1 Registered users shall be able to create a project/paper proposal workspace.
+* 1.1.4.2 Registered users shall be able to invite other users and create a team.
+* 1.1.4.3 Registered users shall be able to create public and private projects/paper proposals.
+* 1.1.4.5 Registered users shall be able to set a deadline for the submission of a task.
+* 1.1.4.6 Registered users shall be able to specify the requirements of his/her project.
+* 1.1.4.7 Registered users shall be able to upload the codes, documents, plots, images about his/her project or paper proposal workspace.
+* 1.1.4.8 Users shall be able to see the contents of the public workspaces when the project is in the published state.
+* 1.1.4.9 Registered users and his/her team for a project shall be able to see the contents of this private workspace.
 
 
 
 #### 1.1.5. Profile Page
 
-* 1.1.5.1 A registered user shall be able to link his/her other related accounts.
+* 1.1.5.1 Registered users shall be able to link his/her other related accounts.
 
 #### 1.1.6. Search
 
@@ -79,7 +79,7 @@
 
 * 1.2.3.1 The platform shall support a search engine which can use a set of basic keywords.
 * 1.2.3.2 Search engine shall search content concerning the research area, topic, scope, and difficulty.
-* 1.2.3.3 Search engine shall provide the recent searches of a registered user.
+* 1.2.3.3 Search engine shall provide recent search history of the registered user.
 
 #### 1.2.4. Recommendation
 
@@ -96,7 +96,7 @@
 * 1.2.6.2 A project's milestones throughout the collaboration should exist, be shared and monitored.
 * 1.2.6.3 A project's submission document should exist, be shared and monitored.
 * 1.2.6.4 A project's codes should exist, be shared and monitored.
-* 1.2.6.5 A project's related materials should be shared and monitored.
+* 1.2.6.5 Any project related materials should be shared and monitored.
 
 ### 1.2.7. Profile Page
 
