@@ -1,12 +1,12 @@
 ## Glossary
 
-**1. User:** a registered person who uses the application
+**1. User:** A person who uses the application
 
-**2. Guest:** an unregistered person who uses the application
+**2. Guest:** An unregistered person who uses the application
 
-**3. Admin:** a user who is capable of managing the whole application.
+**3. Admin:** A user who is capable of managing the whole application.
 
-**4. Research Paper:** a document which contains information about user's research
+**4. Research Paper:** A document which contains information about user's research
 
 **5. Tags of contents:** A label attached to someone or something for the identification or to give other information.
 
@@ -34,13 +34,13 @@
 #### 1.1.1 Guests
 
 #### 1.1.2. Registration & Login
-* 1.1.2.1uA user shall provide his/her full name while registering.
+* 1.1.2.1 A user shall provide his/her full name while registering.
 * 1.1.2.2 A user shall provide a unique email address while registering.
 * 1.1.2.3 A user shall provide a password while registering.
 * 1.1.2.4 A user shall provide his/her institutions while registering.
 * 1.1.2.6 A user should provide his/her expertise while registering.
 * 1.1.2.7 A registered user shall be able to login by providing his/her e-mail and password.
-* 1.1.2.8 A User shall be able to register by using his/her Google account.
+* 1.1.2.8 A user shall be able to register by using his/her Google account.
 
 #### 1.1.3. User Follow System
 
