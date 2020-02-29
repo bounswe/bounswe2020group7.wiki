@@ -59,6 +59,6 @@
 |   | Person | Action | Deadline |
 |:-:|:------:|:------:|:--------:|
 | 1 | Halil Umut özdemir | Collect and summarize question about customer meeting. | 27.02.2020 @23:00 |
-| 2 | Everyone | Prepare question about customer meeting | 20.02.2020 @23:59 |
+| 2 | Everyone | Prepare question about customer meeting | 27.02.2020 @23:00 |
 
 
