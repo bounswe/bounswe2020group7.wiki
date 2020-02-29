@@ -5,8 +5,8 @@ ___
 ___
 
 :construction: **Project: AC Platform**
-* [**Requirements**](https://github.com/bounswe/bounswe2020group7/wiki/Project-Requirements)
-  * [**Partial Works (1-2-3)**](https://github.com/bounswe/bounswe2020group7/wiki/Partial-Requirements)
+* [**Requirements v0.7**](https://github.com/bounswe/bounswe2020group7/wiki/Project-Requirements)
+  * [**Partial Drafts (1-2-3)**](https://github.com/bounswe/bounswe2020group7/wiki/Partial-Requirements)
   * [**Q&A with Customer**](https://github.com/bounswe/bounswe2020group7/wiki/Questions-and-Answers)
 * [**User Scenario #1**]()
   * [**Mockup #1**]()
