@@ -1,35 +1,35 @@
 ___
-[:house: **Home**](https://github.com/bounswe/bounswe2020group7/wiki)
+### [:house: **Home**](https://github.com/bounswe/bounswe2020group7/wiki)
 
-
+### [:clock4: **Communication Plan**](https://github.com/bounswe/bounswe2020group7/wiki/Communication-Plan)
 ___
 
-:construction: **Project: AC Platform**
+### :construction: **Project: AC Platform**
 * [**Requirements v0.8**](https://github.com/bounswe/bounswe2020group7/wiki/Project-Requirements)
-  * [**Partial Drafts (1-2-3)**](https://github.com/bounswe/bounswe2020group7/wiki/Partial-Requirements)
+  * [Partial Drafts (1-2-3)](https://github.com/bounswe/bounswe2020group7/wiki/Partial-Requirements)
 * [**User Scenario #1**](https://github.com/bounswe/bounswe2020group7/wiki/User-Scenario-%231)
-  * [**Mockup #1**]()
+  * [Mockup #1]()
 * [**User Scenario #2**](https://github.com/bounswe/bounswe2020group7/wiki/User-Scenario-%232)
-  * [**Mockup #2**]()
+  * [Mockup #2]()
 * [**User Scenario #3**](https://github.com/bounswe/bounswe2020group7/wiki/User-Scenario-%233)
-  * [**Mockup #3**]()
+  * [Mockup #3]()
 ___
 
 
-:family: **Team Members**
-* [***Burak Ömür***](https://github.com/bounswe/bounswe2020group7/wiki/Burak-%C3%96m%C3%BCr)
-* [***Meltem Arslan***](https://github.com/bounswe/bounswe2020group7/wiki/Meltem-Arslan)
-* [***Halil Umut Özdemir***](https://github.com/bounswe/bounswe2020group7/wiki/Halil-Umut-%C3%96zdemir)
-* [***Hasan Ramazan Yurt***](https://github.com/bounswe/bounswe2020group7/wiki/Hasan-Ramazan-Yurt)
-* [***Öykü Yılmaz(Communicator)***](https://github.com/bounswe/bounswe2020group7/wiki/%C3%96yk%C3%BC-Y%C4%B1lmaz)
-* [***Ahmet Dadak***](https://github.com/bounswe/bounswe2020group7/wiki/Ahmet-Dadak)
-* [***Kerem Uslular***](https://github.com/bounswe/bounswe2020group7/wiki/Kerem-Uslular)
-* [***Mehmet Temizel***](https://github.com/bounswe/bounswe2020group7/wiki/Mehmet-Temizel)
-* [***Ertuğrul Bülbül***](https://github.com/bounswe/bounswe2020group7/wiki/Ertu%C4%9Frul-B%C3%BClb%C3%BCl)
-* [***Alperen Divriklioğlu***](https://github.com/bounswe/bounswe2020group7/wiki/Alperen-Divriklio%C4%9Flu)
+### :family: **Team Members**
+* [**Burak Ömür**](https://github.com/bounswe/bounswe2020group7/wiki/Burak-%C3%96m%C3%BCr)
+* [**Meltem Arslan**](https://github.com/bounswe/bounswe2020group7/wiki/Meltem-Arslan)
+* [**Halil Umut Özdemir**](https://github.com/bounswe/bounswe2020group7/wiki/Halil-Umut-%C3%96zdemir)
+* [**Hasan Ramazan Yurt**](https://github.com/bounswe/bounswe2020group7/wiki/Hasan-Ramazan-Yurt)
+* [**Öykü Yılmaz(Communicator)**](https://github.com/bounswe/bounswe2020group7/wiki/%C3%96yk%C3%BC-Y%C4%B1lmaz)
+* [**Ahmet Dadak**](https://github.com/bounswe/bounswe2020group7/wiki/Ahmet-Dadak)
+* [**Kerem Uslular**](https://github.com/bounswe/bounswe2020group7/wiki/Kerem-Uslular)
+* [**Mehmet Temizel**](https://github.com/bounswe/bounswe2020group7/wiki/Mehmet-Temizel)
+* [**Ertuğrul Bülbül**](https://github.com/bounswe/bounswe2020group7/wiki/Ertu%C4%9Frul-B%C3%BClb%C3%BCl)
+* [**Alperen Divriklioğlu**](https://github.com/bounswe/bounswe2020group7/wiki/Alperen-Divriklio%C4%9Flu)
 
 ___
-:ledger: **Meeting Notes**
+### :ledger: **Meeting Notes**
 
 
 * [**Meeting #4 (28.02.2020)**](https://github.com/bounswe/bounswe2020group7/wiki/Meeting-%234-(28.02.2020))
@@ -42,11 +42,11 @@ ___
 * [**Meeting Notes Template**](https://github.com/bounswe/bounswe2020group7/wiki/Meeting-Notes-Template)
 ___
 
-:mag: **Research**
+### :mag: **Researchs**
 * [**GitHub Repository Exploration**](https://github.com/bounswe/bounswe2020group7/wiki/Research-GitHub-Repository-Exploration)
 * [**Git as a version management system**](https://github.com/bounswe/bounswe2020group7/wiki/Git-Research)
 
 
 ___
 
-[:clock4: **Communication Plan**](https://github.com/bounswe/bounswe2020group7/wiki/Communication-Plan)
+
