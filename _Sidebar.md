@@ -1,7 +1,7 @@
 ___
-### [:house: **Home**](https://github.com/bounswe/bounswe2020group7/wiki)
+[:house: **Home**](https://github.com/bounswe/bounswe2020group7/wiki)
 
-### [:clock4: **Communication Plan**](https://github.com/bounswe/bounswe2020group7/wiki/Communication-Plan)
+[:clock4: **Communication Plan**](https://github.com/bounswe/bounswe2020group7/wiki/Communication-Plan)
 ___
 
 ### :construction: **Project: AC Platform**
