@@ -32,40 +32,55 @@
 ### 1.1 User Requirements
 
 #### 1.1.1 Guests
+* 1.1.1.1 Guests shall be able to enter login&registration page.
+* 1.1.1.2 Guests shall be able to do basic&advanced search.
+* 1.1.1.3 Guests shall only be able to see headers of search results.
+* 1.1.1.4 Guests shall be able to see upcoming events and calendar. 
+* 1.1.1.5 Guests shall be see recommended project/paper offers.
+
+
 
 #### 1.1.2. Registration & Login
-* 1.1.2.1 Users shall provide his/her full name while registering.
-* 1.1.2.2 Users shall provide a unique email address while registering.
-* 1.1.2.3 Users shall provide a password while registering.
-* 1.1.2.4 Users shall provide his/her institutions while registering.
-* 1.1.2.6 Users should provide his/her expertise while registering.
-* 1.1.2.7 Registered users shall be able to login by providing his/her e-mail and password.
-* 1.1.2.8 Users shall be able to register by using his/her Google account.
+* 1.1.2.1 Users shall be able to switch between Registration and Login pages.
+* 1.1.2.2 Guests shall provide his/her name, surname, email, and password while registering.
+* 1.1.2.3 Guests shall provide his/her institutions while registering.
+* 1.1.2.4 Guests should provide his/her expertise while registering.
+* 1.1.2.5 Registered Users shall be able to login by providing his/her e-mail and password.
+* 1.1.2.6 Users shall be able to register/login by using his/her Google account.
+* 1.1.2.7 Guests shall accept the Terms of Use and Privacy Policy in order to register. 
 
-#### 1.1.3. User Follow System
+#### 1.1.3. User Follow & Rating System
 
-* 1.1.3.1 Registered users shall be able to follow other registered users.
-
-* 1.1.3.2 Registered users shall be able to comment on other users if they worked together with.
+* 1.1.3.1 Registered users shall be able to follow Registered Users with public accounts.
+* 1.1.3.2 Registered users shall be able to comment & rate Registered users if they worked together with.
+* 1.1.3.3 Registered Users shall be able to report Registered Users.
+* 1.1.3.4 Registered Users shall be able to send follow request to Registered Users with private accounts.
+* 1.1.3.5 Registered Users with private accounts shall be able to accept/reject follow requests.
 
 #### 1.1.4. Permissions in Projects
 
-* 1.1.4.1 Registered users shall be able to create a project/paper proposal workspace.
-* 1.1.4.2 Registered users shall be able to invite other users and create a team.
-* 1.1.4.3 Registered users shall be able to create public and private projects/paper proposals.
-* 1.1.4.5 Registered users shall be able to set a deadline for the submission of a task.
-* 1.1.4.6 Registered users shall be able to specify the requirements of his/her project.
-* 1.1.4.7 Registered users shall be able to upload the codes, documents, plots, images about his/her project or paper proposal workspace.
-* 1.1.4.8 Users shall be able to see the contents of the public workspaces when the project is in the published state.
-* 1.1.4.9 Registered users and his/her team for a project shall be able to see the contents of this private workspace.
+* 1.1.4.1 Registered users shall be able to create public/private project/paper workspace.
+* 1.1.4.2 Registered users shall be able to invite Registered Users and create a team.
+* 1.1.4.3 Registered users shall set short&long description, title, deadline, labels and the field of studies for the creation of a workspace.
+* 1.1.4.4 Registered users shall be able to upload the codes, documents, plots and images about project/paper to workspace.
+* 1.1.4.5 Registered Users shall be able to see the contents of the public workspaces when the project is in the published state.
+* 1.1.4.6 Registered users and his/her team for a project shall be able to see the contents of this private workspace.
+* 1.1.4.7 Collaborators shall be able to abandon project/paper intentionally.
+* 1.1.4.8 Collaborators shall be able to create issues.
+* 1.1.4.9 Collaborators shall be able to create milestones and add it to project timeline.
 
-
-
-#### 1.1.5. Profile Page
-
-* 1.1.5.1 Registered users shall be able to link his/her other related accounts.
+#### 1.1.5. Profile Management
+* 1.1.5.1 Registered Users shall be able to edit profile photo, password, institutions and expertise. 
+* 1.1.5.2 Registered Users shall be able to choose privacy of his/her profile.
+* 1.1.5.3 Registered users shall be able to link his/her Google Scholar & ResearchGate.
+* 1.1.5.4 Users shall be able to see public profile pages.
+* 1.1.5.5 Registered Users shall be able to see private profiles that they are following.
+* 1.1.5.6 Registered Users shall be able to access account information of his/her followings.
 
 #### 1.1.6. Search
+* 1.1.6.1 Users shall be able to search projects/papers/profiles using keywords.
+* 1.1.6.2 Users shall be able to do extended search on projects/papers/profiles by specifying filters.
+* 1.1.6.3 Users shall be able to sort search results according to date, collaborator number and alphabetical order.
 
 ### 1.2. System Requirements
 
