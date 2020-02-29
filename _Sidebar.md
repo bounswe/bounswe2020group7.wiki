@@ -4,7 +4,10 @@ ___
 [:clock4: **Communication Plan**](https://github.com/bounswe/bounswe2020group7/wiki/Communication-Plan)
 ___
 
-### :construction: **Project: AC Platform**
+<img src="https://github.com/bounswe/bounswe2020group7/blob/master/non_project/ac_cool.png?raw=true"  width="332" height="40" />
+
+___
+
 * [**Requirements v0.8**](https://github.com/bounswe/bounswe2020group7/wiki/Project-Requirements)
   * [Partial Drafts (1-2-3)](https://github.com/bounswe/bounswe2020group7/wiki/Partial-Requirements)
 * [**User Scenario #1**](https://github.com/bounswe/bounswe2020group7/wiki/User-Scenario-%231)
@@ -15,8 +18,10 @@ ___
   * [Mockup #3]()
 ___
 
+<img src="https://github.com/bounswe/bounswe2020group7/blob/master/non_project/team_cooltext.png?raw=true"  width="200" height="40" />
 
-### :family: **Team Members**
+___
+
 * [**Burak Ömür**](https://github.com/bounswe/bounswe2020group7/wiki/Burak-%C3%96m%C3%BCr)
 * [**Meltem Arslan**](https://github.com/bounswe/bounswe2020group7/wiki/Meltem-Arslan)
 * [**Halil Umut Özdemir**](https://github.com/bounswe/bounswe2020group7/wiki/Halil-Umut-%C3%96zdemir)
@@ -29,24 +34,25 @@ ___
 * [**Alperen Divriklioğlu**](https://github.com/bounswe/bounswe2020group7/wiki/Alperen-Divriklio%C4%9Flu)
 
 ___
-### :ledger: **Meeting Notes**
 
+<img src="https://github.com/bounswe/bounswe2020group7/blob/master/non_project/meeting_cooltext.png?raw=true"  width="180" height="40" />
+
+___
 
 * [**Meeting #4 (28.02.2020)**](https://github.com/bounswe/bounswe2020group7/wiki/Meeting-%234-(28.02.2020))
 * [**Customer Meeting #1 (28.02.2020)**](https://github.com/bounswe/bounswe2020group7/wiki/Customer-Meeting-%231-(28.02.2020))
 * [**Meeting #3 (27.02.2020)**](https://github.com/bounswe/bounswe2020group7/wiki/Meeting-%233-(27.02.2020))
 * [**Meeting #2 (20.02.2020)**](https://github.com/bounswe/bounswe2020group7/wiki/Meeting-%232-(20.02.2020))
 * [**Meeting #1 (13.02.2020)**](https://github.com/bounswe/bounswe2020group7/wiki/Meeting-%231-(13.02.2020))
-
-
 * [**Meeting Notes Template**](https://github.com/bounswe/bounswe2020group7/wiki/Meeting-Notes-Template)
 ___
 
-### :mag: **Researchs**
+<img src="https://github.com/bounswe/bounswe2020group7/blob/master/non_project/research_cooltext.png?raw=true"  width="140" height="40" />
+
+___
+
 * [**GitHub Repository Exploration**](https://github.com/bounswe/bounswe2020group7/wiki/Research-GitHub-Repository-Exploration)
 * [**Git as a version management system**](https://github.com/bounswe/bounswe2020group7/wiki/Git-Research)
-
-
 ___
 
 
