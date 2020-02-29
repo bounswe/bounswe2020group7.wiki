@@ -4,7 +4,7 @@ ___
 [:clock4: **Communication Plan**](https://github.com/bounswe/bounswe2020group7/wiki/Communication-Plan)
 ___
 
-<img src="https://github.com/bounswe/bounswe2020group7/blob/master/non_project/ac_cool.png?raw=true"  width="332" height="40" />
+<img src="https://github.com/bounswe/bounswe2020group7/blob/master/non_project/proj_cool.png?raw=true"  width="110" height="40" />
 
 ___
 
