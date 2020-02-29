@@ -75,6 +75,16 @@
 
 #### 1.2.2. Home Page
 
+* 1.2.2.1 The home page shall have a navigation bar to aid the users.
+
+* 1.2.2.2 The home page shall have an activity stream that shows what the user's followers have been doing.
+
+* 1.2.2.3 The home page shall have a calendar like bar which has information about upcoming events.
+
+* 1.2.2.4 The home page shall have a bar which users can use to search.
+
+* 1.2.2.5 The home page shall have a bar which shows recommendations for new people to follow for the user.
+
 #### 1.2.3. Search Engine
 
 * 1.2.3.1 The platform shall support a search engine which can use a set of basic keywords.
