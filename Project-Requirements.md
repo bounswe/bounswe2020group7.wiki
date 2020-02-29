@@ -168,22 +168,22 @@
 #### 1.2.1. Upcoming Events
 
 * 1.2.1.1 The system shall provide a calendar that shows upcoming events.
-* 1.2.1.2 There shall be additional information about upcoming events.
+* 1.2.1.2 There shall be additional information about upcoming events which can be reachable from calendar also.
 
 #### 1.2.2. Home Page
 
 * 1.2.2.1 The home page shall have a navigation bar to aid the users.
 * 1.2.2.2 The home page shall have an activity stream that shows what the user's followers have been doing.
-* 1.2.2.3 The home page shall have information about upcoming events.
+* 1.2.2.3 The home page shall have information about upcoming events and also show a calendar.
 * 1.2.2.4 The home page shall provide a mechanism that users can use to search.
-* 1.2.2.5 The home page shall provide recommendations for new people to follow for Registered Users.
-* 1.2.2.6 The home page shall provide recommendations for some projects which are at Search for Collaborators State according to the requirements explained in 1.2.4.
+* 1.2.2.5 The home page shall provide profile recommendations for new people to follow.
+* 1.2.2.6 The home page shall provide recommendations for Users which are at Search for Collaborators State according to the requirements explained in 1.2.4.
 
 #### 1.2.3. Search Engine
 
 * 1.2.3.1 The platform shall support a search engine which can use a set of basic keywords.
 * 1.2.3.2 Search engine shall search content concerning the research area, topic, scope, and difficulty.
-* 1.2.3.3 Search engine shall provide recent search history of the registered user.
+* 1.2.3.3 Search engine shall provide recent search history for the registered users.
 * 1.2.3.4 Advanced Search part of the search engine shall have filters that can narrow down the search for the user.
 * 1.2.3.5 Search engine shall support semantic search.
 * 1.2.3.6 Search engine shall be able to list the findings according to the match rate, most recently added with the choice of the user.
