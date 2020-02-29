@@ -24,7 +24,7 @@
 
 **12. Deadline and Milestone Mechanism:** A mechanism to add deadlines for some tasks of the projects on a timeline.
 
-**13. Registered User:** A user who is registered to system.
+**13. Registered User:** A user who is registered to the system.
 
 **14. Login Page:** A page a user gains access to the platform by identifying and authenticating themselves.
 
@@ -34,7 +34,7 @@
 
 **17. Search Result:** Header list of projects/papers/profiles in response to a query.
 
-**18. Project Offer:** A recommendation system that offering related project to given user.
+**18. Project Offer:** A recommendation system that offering a related project to a given user.
 
 **19. Accept/Reject Project:** A mechanism gives the project owner permission to accept or reject another project.
 
@@ -42,13 +42,13 @@
 
 **21. Comment:** A verbal or written remark expressing an opinion or reaction about a project.
 
-**22. Rate:** A mechanism enables user to assign a standard or value to another user who worked with.
+**22. Rate:** A mechanism enables a user to assign a standard or value to another user who worked with.
 
-**23. Follow:** A mechanism enables user to track other users.
+**23. Follow:** A mechanism enables a user to track other users.
 
 **24. Report:** A complaint system between users.
 
-**25. Project:** An academic work with one or more people working on it in the platform.
+**25. Project:** An academic work with one or more people working on it on the platform.
 
 **26. Follow Request:** A request to follow a project or a user.
 
@@ -58,9 +58,9 @@
 
 **29. Label:** A classifying phrase or name applied to a project or a job, especially one that is inaccurate or restrictive.
 
-**30. Long Description:** Detailed explanation of project or a job in workspace.
+**30. Long Description:** Detailed explanation of project or a job in a workspace.
 
-**31. Short Description:** Short explanation of project or a job in workspace.
+**31. Short Description:** Short explanation of project or a job in a workspace.
 
 **32. Collaborator:** Another user working on the project.
 
@@ -140,8 +140,8 @@
 * 1.1.4.3 Registered users shall be able to apply to the public workspaced projects at Search for Collaborators State.
 * 1.1.4.4 Registered users shall be able to accept/reject project/paper invitations.
 * 1.1.4.5 Registered users shall be able to accept/reject project/paper requests to their projects/papers.
-* 1.1.4.6 Registered users shall set short & long description, title, deadline, labels and the field of studies for the creation of a workspace.
-* 1.1.4.7 Registered users shall be able to upload the codes, documents, plots and images about project/paper to a workspace.
+* 1.1.4.6 Registered users shall set short & long descriptions, title, deadline, labels and the field of studies for the creation of a workspace.
+* 1.1.4.7 Registered users shall be able to upload the codes, documents, plots, and images about project/paper to a workspace.
 * 1.1.4.8 Registered Users shall be able to see the contents of the public workspaces when the project is in the published state.
 * 1.1.4.9 Registered users and his/her team for a project shall be able to see the contents of this private workspace.
 * 1.1.4.10 Collaborators shall be able to abandon project/paper intentionally.
@@ -151,7 +151,7 @@
 
 
 #### 1.1.5. Profile Management
-* 1.1.5.1 Registered Users shall be able to edit profile photo, password, institutions, and expertise. 
+* 1.1.5.1 Registered Users shall be able to edit profile photos, his/her password, institutions, and expertise. 
 * 1.1.5.2 Registered Users shall be able to choose the privacy of his/her profile.
 * 1.1.5.3 Registered users shall be able to link his/her Google Scholar & ResearchGate.
 * 1.1.5.4 Users shall be able to see public profile pages.
@@ -187,7 +187,7 @@
 * 1.2.3.4 Advanced Search part of the search engine shall have filters that can narrow down the search for the user.
 * 1.2.3.5 Search engine shall support semantic search.
 * 1.2.3.6 Search engine shall be able to list the findings according to the match rate, most recently added with the choice of the user.
-* 1.2.3.7 Search engine shall list the finding in the following order if user has no choice: Exact Matches(Decreasing match rate), Semantic Search Matches(Decreasing match rate)
+* 1.2.3.7 Search engine shall list the finding in the following order if the user has no choice: Exact Matches(Decreasing match rate), Semantic Search Matches(Decreasing match rate)
 * 1.2.3.8 Search engine shall provide a searching mechanism that can search for workspaces and registered users.
 
 #### 1.2.4. Recommendation
@@ -221,7 +221,7 @@
 * 1.2.6.8 Any project related material should be shared and monitored at any workspace.
 * 1.2.6.9 The system shall provide a mechanism for applications to the public projects at Search for Collaborators State.
 
-### 1.2.7. Profile Page
+#### 1.2.7. Profile Page
 
 * 1.2.7.1 The system shall provide a profile page for all registered users.
 * 1.2.7.2 The profile page shall provide information about the research area.
