@@ -136,9 +136,9 @@
 #### 1.1.4. Permissions in Projects
 
 * 1.1.4.1 Registered users shall be able to create public/private project/paper workspace.
-* 1.1.4.2 At Search for Collaborators State, Registered users shall be able to invite registered users.
-* 1.1.4.3 For the public workspaces at Search for Collaborators State, registered users shall be able to apply to the project.
-* 1.1.4.4 Registered users shall set short&long description, title, deadline, labels and the field of studies for the creation of a workspace.
+* 1.1.4.2 Registered users shall be able to invite registered users to the project at Search for Collaborators State.
+* 1.1.4.3 Registered users shall be able to apply to the public workspaced projects at Search for Collaborators State.
+* 1.1.4.4 Registered users shall set short & long description, title, deadline, labels and the field of studies for the creation of a workspace.
 * 1.1.4.5 Registered users shall be able to upload the codes, documents, plots and images about project/paper to a workspace.
 * 1.1.4.6 Registered Users shall be able to see the contents of the public workspaces when the project is in the published state.
 * 1.1.4.7 Registered users and his/her team for a project shall be able to see the contents of this private workspace.
