@@ -136,17 +136,16 @@
 #### 1.1.4. Permissions in Projects
 
 * 1.1.4.1 Registered users shall be able to create public/private project/paper workspace.
-* 1.1.4.2 Registered users shall be able to invite Registered Users and create a team.
-* 1.1.4.3 Registered users shall set short&long description, title, deadline, labels and the field of studies for the creation of a workspace.
-* 1.1.4.4 Registered users shall be able to upload the codes, documents, plots and images about project/paper to a workspace.
-* 1.1.4.5 Registered Users shall be able to see the contents of the public workspaces when the project is in the published state.
-* 1.1.4.6 Registered users and his/her team for a project shall be able to see the contents of this private workspace.
-* 1.1.4.7 Collaborators shall be able to abandon project/paper intentionally.
-* 1.1.4.8 Collaborators shall be able to create issues and assign any member of the team of the project to issues.
-* 1.1.4.9 Collaborators shall be able to create milestones and add them to the project timeline in the deadline and milestones mechanism.
-* 1.1.4.10 Collaborators shall be able to close and reopen issues.
-* 1.1.4.11For public workspaces at Search for Collaborators State, the team of the workspace shall be able to invite registered users and registered users shall be able to apple to the project.
-* 1.1.4.12 For private workspaces at Search for Collaborators State, the team of the workspace shall be able to invite registered users.
+* 1.1.4.2 At Search for Collaborators State, Registered users shall be able to invite registered users.
+* 1.1.4.3 For the public workspaces at Search for Collaborators State, registered users shall be able to apply to the project.
+* 1.1.4.4 Registered users shall set short&long description, title, deadline, labels and the field of studies for the creation of a workspace.
+* 1.1.4.5 Registered users shall be able to upload the codes, documents, plots and images about project/paper to a workspace.
+* 1.1.4.6 Registered Users shall be able to see the contents of the public workspaces when the project is in the published state.
+* 1.1.4.7 Registered users and his/her team for a project shall be able to see the contents of this private workspace.
+* 1.1.4.8 Collaborators shall be able to abandon project/paper intentionally.
+* 1.1.4.9 Collaborators shall be able to create issues and assign any member of the team of the project to issues.
+* 1.1.4.10 Collaborators shall be able to create milestones and add them to the project timeline in the deadline and milestones mechanism.
+* 1.1.4.11 Collaborators shall be able to close and reopen issues.
 
 #### 1.1.5. Profile Management
 * 1.1.5.1 Registered Users shall be able to edit profile photo, password, institutions, and expertise. 
