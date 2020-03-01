@@ -169,6 +169,9 @@
 #### 1.2.1. Upcoming Events
 
 * 1.2.1.1 The system shall provide information about upcoming events. 
+* 1.2.1.2 The system shall get the upcoming conferences and journals using an API.
+* 1.2.1.3 The system shall allow admins to add upcoming events.
+* 1.2.1.4 The system shall provide a graphical interface for upcoming events to Users.
 
 #### 1.2.2. Home Page
 
