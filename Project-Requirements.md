@@ -111,7 +111,7 @@
 * 1.1.1.1 Guests shall be able to enter the login & registration page.
 * 1.1.1.2 Guests shall be able to do basic & advanced search.
 * 1.1.1.3 Guests shall only be able to see search results.
-* 1.1.1.4 Guests shall be able to see upcoming events and calendar. 
+* 1.1.1.4 Guests shall be able to see upcoming events and their details. 
 * 1.1.1.5 Guests shall see recommended project/paper offers which are not customized for the guest.
 * 1.1.1.6 Guests shall need to login to see activity stream which is only for Registered Users.
 
