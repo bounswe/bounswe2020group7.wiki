@@ -174,7 +174,7 @@
 
 * 1.2.2.1 The home page shall have a navigation bar to aid the users.
 * 1.2.2.2 The home page shall have an activity stream that shows what the user's followers have been doing.
-* 1.2.2.3 The home page shall have information about upcoming events and also show a calendar.
+* 1.2.2.3 The home page shall have information about upcoming events and also their details.
 * 1.2.2.4 The home page shall provide a mechanism that users can use to search.
 * 1.2.2.5 The home page shall provide profile recommendations for new people to follow.
 * 1.2.2.6 The home page shall provide recommendations for Users which are at Search for Collaborators State according to the requirements explained in 1.2.4.
