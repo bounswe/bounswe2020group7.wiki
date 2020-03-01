@@ -2,7 +2,7 @@
 
 ## Who am I?
 
-A junior CmpE student in Bogazici University. Loves to learn new things, swimming, and also doing nothing.
+A CmpE student in Bogazici University. Loves to learn new things, swimming, and also doing nothing.
 
 ## Research
 
