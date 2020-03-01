@@ -12,8 +12,8 @@ _Image 1. Germonie Hranger with the antenna she produced_
 
 ### Goals
 
-* 
-* 
+* Seeks projects about radiowaves and inter-satellite communication
+* Seeks people she wants to do her Ph.D. under their supervision
 * 
 
 ### User Story
