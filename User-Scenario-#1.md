@@ -1,23 +1,31 @@
-### _**Photo Here**_
+### ![](https://web.uniroma2.it/image/action/getImg/3761)
 
 ### Persona
 
-* 
-* 
-* 
-* 
+* Ayşin Özker
+* 50 years old
+* Woman professor
+* Her research area is general relativity and mathematical physics.
+* She loves to make research so much that sometimes she does not realize how the time flies and forgets to go home.
+* Even when she is not working, she likes to stay on campus and hang out with her students.
+* She chooses her assistants so meticulously that sometimes it takes months for her to decide on who will work for her.
+
+### Preconditions
+* She registered to the site two years ago to search for a PhD assistant and she found one three months after.
+* Since she could link her Google Scholar and ResearchGate accounts, instead of checking the updates separately, she decided to continue using the site.
+* She has a private account and gets a lot of follow requests. She generally ignores them. However, because of the Corona threat, her assistants had to quit the search.
+* The last project they have been working on for the last three months is now on hold.
 
 ### Goals
 
-* 
-* 
-* 
+* In order to complete the project, she now needs people to help her project.
+* She does not want to find just random people but who can really help her.
+* Also, because of the Corona virus, she wants to work online.
 
 ### User Story
 
-
-### Scenario
-
-
+Three months ago, there have been a new finding about the black holes and Aysin was selected as the head of the project. Last week, all of her assistants went to a conference which was in China. The city they were staying was quarantined and because of that they had to quit the research. Aysin has to continue the research and also keep up immediately. To do that, she decides to open a private project. After that, she checks her follower requests and inspect their profile pages. She sends offer to some but she does not get enough support from them. So she uses the recommendation mechanism to find her more assistants. By using the project management mechanism, she sets the deadlines for everyone, uploads the past research, and edits the other's work. In addition to manage the project, she gets information about the conferences and encourages her students to attend those.
 
 ### Acceptance Criteria
+
+
