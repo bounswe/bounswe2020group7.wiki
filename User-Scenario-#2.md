@@ -10,7 +10,8 @@
 
 ### Goals
 
-* Creating his "dream project" on AC platform as public. 
+* Looking for that if his dream project has been done before by other people.
+* Creating his dream project using application and making it public.
 * Finding teammates that has expertise on special fields by Searching, inviting, and evaluating requests,
 
 ### User Story
@@ -18,8 +19,8 @@
 Atakan.... böyle böyle bir kişidir.
 
 ### Pre-Conditions
-* Atakan has an account on system.
-* He uses mobile application of AC platform.
+* Atakan has an account on system because he also had some "dream projects" before.
+* He uses mobile application of AC platform and he uses android tablet with android version 7.1.2.
 
 ### Scenario
 
