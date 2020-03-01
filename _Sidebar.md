@@ -4,7 +4,7 @@ ___
 [:clock4: **Communication Plan**](https://github.com/bounswe/bounswe2020group7/wiki/Communication-Plan)
 ___
 
-<img src="https://github.com/bounswe/bounswe2020group7/blob/master/non_project/proj_cool.png?raw=true"  width="110" height="40" />
+<img src="https://github.com/bounswe/bounswe2020group7/blob/master/non_project/proj_cool2.png?raw=true"  width="157" height="40" />
 
 ___
 
@@ -18,7 +18,7 @@ ___
   * [Mockup #3]()
 ___
 
-<img src="https://github.com/bounswe/bounswe2020group7/blob/master/non_project/team_cool.png?raw=true"  width="200" height="40" />
+<img src="https://github.com/bounswe/bounswe2020group7/blob/master/non_project/team_cool2.png?raw=true"  width="280" height="40" />
 
 ___
 
@@ -35,7 +35,7 @@ ___
 
 ___
 
-<img src="https://github.com/bounswe/bounswe2020group7/blob/master/non_project/meet_cool.png?raw=true"  width="180" height="40" />
+<img src="https://github.com/bounswe/bounswe2020group7/blob/master/non_project/meet_cool2.png?raw=true"  width="280" height="38" />
 
 ___
 
@@ -47,7 +47,7 @@ ___
 * [**Meeting Notes Template**](https://github.com/bounswe/bounswe2020group7/wiki/Meeting-Notes-Template)
 ___
 
-<img src="https://github.com/bounswe/bounswe2020group7/blob/master/non_project/res_cool.png?raw=true"  width="140" height="40" />
+<img src="https://github.com/bounswe/bounswe2020group7/blob/master/non_project/res_cool2.png?raw=true"  width="180" height="40" />
 
 ___
 
