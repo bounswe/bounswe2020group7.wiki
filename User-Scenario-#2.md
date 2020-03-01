@@ -10,14 +10,14 @@
 
 ### Goals
 
-* Creating his dream project as public. 
-* Finding/searching teammates to realize his dream .
-* 
-* 
+* Creating his "dream project" on AC platform as public. 
+* Finding teammates that has expertise on special fields by Searching, inviting, and evaluating requests,
 
 ### User Story
 
 Atakan.... böyle böyle bir kişidir.
+
+### Conditions
 
 ### Scenario
 
