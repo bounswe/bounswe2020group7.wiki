@@ -2,10 +2,10 @@
 
 ### Persona
 
-* Atakan Profesöroğlu ( Male )
+* Atakan Profesöroğlu
 * 10 Years Old
-* Pursuing Bachelor Science Degree
-* Height / Weight =  1.45 meter / 45 kg
+* Primary School Student
+* Wants to be president
 * Loves to talk about nihilism
 
 ### Goals
