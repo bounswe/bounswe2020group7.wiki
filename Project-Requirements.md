@@ -121,7 +121,7 @@
 * 1.1.2.1 Users shall be able to switch between Registration and Login pages.
 * 1.1.2.2 Guests shall provide his/her name, surname, email, and password while registering.
 * 1.1.2.3 Guests shall provide his/her institutions while registering.
-* 1.1.2.4 Guests should provide his/her expertise while registering.
+* 1.1.2.4 Guests shall provide his/her expertise while registering.
 * 1.1.2.5 Registered Users shall be able to login by providing his/her e-mail and password.
 * 1.1.2.6 Users shall be able to register/login by using his/her Google account.
 * 1.1.2.7 Guests shall accept the Terms of Use and Privacy Policy in order to register. 
