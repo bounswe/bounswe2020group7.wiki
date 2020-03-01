@@ -108,11 +108,12 @@
 ### 1.1 User Requirements
 
 #### 1.1.1 Guests
-* 1.1.1.1 Guests shall be able to enter the login&registration page.
-* 1.1.1.2 Guests shall be able to do basic&advanced search.
-* 1.1.1.3 Guests shall only be able to see headers of search results.
+* 1.1.1.1 Guests shall be able to enter the login & registration page.
+* 1.1.1.2 Guests shall be able to do basic & advanced search.
+* 1.1.1.3 Guests shall only be able to see search results.
 * 1.1.1.4 Guests shall be able to see upcoming events and calendar. 
-* 1.1.1.5 Guests shall be see recommended project/paper offers.
+* 1.1.1.5 Guests shall see recommended project/paper offers which are not customized for the guest.
+* 1.1.1.6 Guests shall need to login to see activity stream which is only for Registered Users.
 
 
 
@@ -125,11 +126,11 @@
 * 1.1.2.6 Users shall be able to register/login by using his/her Google account.
 * 1.1.2.7 Guests shall accept the Terms of Use and Privacy Policy in order to register. 
 
-#### 1.1.3. User Follow & Rating System
+#### 1.1.3. User Follow & Rating
 
 * 1.1.3.1 Registered users shall be able to follow Registered Users with public accounts.
 * 1.1.3.2 Registered users shall be able to comment & rate Registered users if they worked together with.
-* 1.1.3.3 Registered Users shall be able to report Registered Users.
+* 1.1.3.3 Registered Users shall be able to report Registered Users, which can be taken care of by Admins.
 * 1.1.3.4 Registered Users shall be able to send follow requests to Registered Users with private accounts.
 * 1.1.3.5 Registered Users with private accounts shall be able to accept/reject follow requests.
 
@@ -141,7 +142,7 @@
 * 1.1.4.4 Registered users shall be able to accept/reject project/paper invitations.
 * 1.1.4.5 Registered users shall be able to accept/reject project/paper requests to their projects/papers.
 * 1.1.4.6 Registered users shall set short & long descriptions, title, deadline, labels and the field of studies for the creation of a workspace.
-* 1.1.4.7 Registered users shall be able to upload the codes, documents, plots, and images about project/paper to a workspace.
+* 1.1.4.7 Registered users who are the members of a workspace shall be able to upload the codes, documents, plots, and images about project/paper to that workspace.
 * 1.1.4.8 Registered Users shall be able to see the contents of the public workspaces when the project is in the published state.
 * 1.1.4.9 Registered users and his/her team for a project shall be able to see the contents of this private workspace.
 * 1.1.4.10 Collaborators shall be able to abandon project/paper intentionally.
