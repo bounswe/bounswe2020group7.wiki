@@ -44,4 +44,14 @@ Atakan.... böyle böyle bir kişidir.
 
 ### Acceptance Criteria
 
-Şu requirementleri kullanır.
+* (2.3.1) Mobile Application shall support Android version 7.1.2 or later.
+* (1.1.1.1) Guests shall be able to enter the login & registration page.
+* (1.1.1.2) Guests shall be able to do basic & advanced search.
+* (1.1.6.1) Users shall be able to search projects/papers/profiles using keywords.
+* (1.1.1.3) Guests shall only be able to see search results.
+* (1.1.2.5) Registered Users shall be able to login by providing his/her e-mail and password.
+* (1.1.4.1) Registered users shall be able to create public/private project/paper workspace.
+* (1.1.4.6) Registered users shall set short & long descriptions, title, deadline, labels and the field of studies for the creation of a workspace.
+* (1.1.6.2) Users shall be able to do an advanced search on projects/papers/profiles by specifying filters.
+* (1.1.4.2) Registered users shall be able to invite registered users to the project at Search for Collaborators State.
+* (1.2.5.7) The system should send notifications to the team of the project for any application to the project.
