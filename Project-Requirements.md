@@ -220,7 +220,7 @@
 * 1.2.6.7 The platform shall provide a text editor to edit documents and codes.
 * 1.2.6.8 Any project related material should be shared and monitored at any workspace.
 * 1.2.6.9 The system shall provide a mechanism for applications to the public projects at Search for Collaborators State.
-* 1.2.6.10 A project can be linked to an upcoming event in the system, and then the project's deadline will automatically be set as the deadline of that particular upcoming event. 
+* 1.2.6.10 A workspace shall be able to be linked to an upcoming event in the system, and then the project's deadline shall automatically be set as the deadline of that particular upcoming event. 
 
 #### 1.2.7. Profile Page
 
