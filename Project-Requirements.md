@@ -168,8 +168,7 @@
 
 #### 1.2.1. Upcoming Events
 
-* 1.2.1.1 The system shall provide a calendar that shows upcoming events.
-* 1.2.1.2 There shall be additional information about upcoming events which can be reachable from calendar also.
+* 1.2.1.1 The system shall provide information about upcoming events. 
 
 #### 1.2.2. Home Page
 
