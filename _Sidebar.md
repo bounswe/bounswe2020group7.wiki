@@ -1,12 +1,12 @@
 ___
-[:house: **Home**](https://github.com/bounswe/bounswe2020group7/wiki)
+* [:house: **Home**](https://github.com/bounswe/bounswe2020group7/wiki)
 
-[:clock4: **Communication Plan**](https://github.com/bounswe/bounswe2020group7/wiki/Communication-Plan)
-___
-
-<img src="https://github.com/bounswe/bounswe2020group7/blob/master/non_project/proj_cool2.png?raw=true"  width="111" height="30" />
+* [:clock4: **Communication Plan**](https://github.com/bounswe/bounswe2020group7/wiki/Communication-Plan)
 
 ___
+
+## <img src="https://github.com/bounswe/bounswe2020group7/blob/master/non_project/proj_cool2.png?raw=true"  width="111" height="30" />
+
 
 * [**Requirements v0.8**](https://github.com/bounswe/bounswe2020group7/wiki/Project-Requirements)
   * [Partial Drafts (1-2-3)](https://github.com/bounswe/bounswe2020group7/wiki/Partial-Requirements)
@@ -18,9 +18,7 @@ ___
   * [Mockup #3]()
 ___
 
-<img src="https://github.com/bounswe/bounswe2020group7/blob/master/non_project/team_cool2.png?raw=true"  width="207" height="30" />
-
-___
+## <img src="https://github.com/bounswe/bounswe2020group7/blob/master/non_project/team_cool2.png?raw=true"  width="207" height="30" />
 
 * [**Burak Ömür**](https://github.com/bounswe/bounswe2020group7/wiki/Burak-%C3%96m%C3%BCr)
 * [**Meltem Arslan**](https://github.com/bounswe/bounswe2020group7/wiki/Meltem-Arslan)
@@ -35,9 +33,7 @@ ___
 
 ___
 
-<img src="https://github.com/bounswe/bounswe2020group7/blob/master/non_project/meet_cool2.png?raw=true"  width="207" height="30" />
-
-___
+## <img src="https://github.com/bounswe/bounswe2020group7/blob/master/non_project/meet_cool2.png?raw=true"  width="207" height="30" />
 
 * [**Meeting #4 (28.02.2020)**](https://github.com/bounswe/bounswe2020group7/wiki/Meeting-%234-(28.02.2020))
 * [**Customer Meeting #1 (28.02.2020)**](https://github.com/bounswe/bounswe2020group7/wiki/Customer-Meeting-%231-(28.02.2020))
@@ -47,9 +43,8 @@ ___
 * [**Meeting Notes Template**](https://github.com/bounswe/bounswe2020group7/wiki/Meeting-Notes-Template)
 ___
 
-<img src="https://github.com/bounswe/bounswe2020group7/blob/master/non_project/res_cool2.png?raw=true"  width="132" height="30" />
+## <img src="https://github.com/bounswe/bounswe2020group7/blob/master/non_project/res_cool2.png?raw=true"  width="132" height="30" />
 
-___
 
 * [**GitHub Repository Exploration**](https://github.com/bounswe/bounswe2020group7/wiki/Research-GitHub-Repository-Exploration)
 * [**Git as a version management system**](https://github.com/bounswe/bounswe2020group7/wiki/Git-Research)
