@@ -1,17 +1,35 @@
 1. Atakan installs and opens the Android application.
+2. He is welcomed with "login or signup" popup message.
 
-![Atakan installs and opens the Android application.](https://raw.githubusercontent.com/bounswe/bounswe2020group7/master/non_project/Mockup_2/1.png)
+![](https://raw.githubusercontent.com/bounswe/bounswe2020group7/master/non_project/Mockup_2/1.png)
 
-1. He is welcomed with "login or signup" popup message.
-1. He clicks to "close popup" button and continues with home page.
-1. He sees the calendar and also upcoming event list, so he is encouraged for the project.
-1. He clicks to search button and enters his dream project's keywords.
-1. He sees that there are some projects that are matched.
-1. He tries to inspect the projects but app will not let him enter projects.
-1. He clicks to login button and using his credentials logins to system.
-1. He goes to the same project using search and inspects that project.
-1. After realizing that it is not the same with his dream project, he decides to create his own project.
-1. He clicks to create project/paper button, and fills the necessary fields according to his dream project.
+3. He clicks to "close popup" button and continues with home page.
+
+![](https://raw.githubusercontent.com/bounswe/bounswe2020group7/master/non_project/Mockup_2/2.png)
+
+4. He sees the calendar and also upcoming event list, so he is encouraged for the project.
+5. He clicks to search button and enters his dream project's keywords.
+
+![](https://raw.githubusercontent.com/bounswe/bounswe2020group7/master/non_project/Mockup_2/3.png)
+
+6. He sees that there are some projects that are matched.
+
+![](https://raw.githubusercontent.com/bounswe/bounswe2020group7/master/non_project/Mockup_2/4.png)
+
+7. He tries to inspect the projects but app will not let him enter projects.
+
+![](https://raw.githubusercontent.com/bounswe/bounswe2020group7/master/non_project/Mockup_2/5.png)
+
+8. He clicks to login button and using his credentials logins to system.
+
+![](https://raw.githubusercontent.com/bounswe/bounswe2020group7/master/non_project/Mockup_2/6.png)
+
+9. He goes to the same project using search and inspects that project.
+
+![](https://raw.githubusercontent.com/bounswe/bounswe2020group7/master/non_project/Mockup_2/7.png)
+
+10. After realizing that it is not the same with his dream project, he decides to create his own project.
+11. He clicks to create project/paper button, and fills the necessary fields according to his dream project.
 1. He opens up workspace as public because he has no network due to his early age.
 1. He sees that project is in Search for Collaborators State.
 1. Then, he takes a look at the people recommended by the system.
