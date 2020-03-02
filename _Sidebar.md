@@ -11,7 +11,7 @@ ___
 * [**Requirements**](https://github.com/bounswe/bounswe2020group7/wiki/Project-Requirements)
   * [Partial Drafts (1-2-3)](https://github.com/bounswe/bounswe2020group7/wiki/Partial-Requirements)
 * [**User Scenario #1**](https://github.com/bounswe/bounswe2020group7/wiki/User-Scenario-%231)
-  * [Mockup #1]()
+  * [Mockup #1](https://github.com/bounswe/bounswe2020group7/wiki/Mock-Up-of-Scenerio-1)
 * [**User Scenario #2**](https://github.com/bounswe/bounswe2020group7/wiki/User-Scenario-%232)
   * [Mockup #2]()
 * [**User Scenario #3**](https://github.com/bounswe/bounswe2020group7/wiki/User-Scenario-%233)
