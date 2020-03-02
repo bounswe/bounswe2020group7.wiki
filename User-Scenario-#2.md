@@ -17,7 +17,7 @@
 ### User Story
 
 * Atakan Profesöroğlu, who are only 10 years old, are someone who has read books ever since he was born. Atakan, who is very interested in art, science and philosophy, is also seen as a transcendent person by his mother. He is very unhappy with his school and his teachers, thinks that the school is not useful for him because he knows everything 
-they could teach. After reading and finishing almost all books in the libraries, he enjoys spending time on the magnificent academic platform that he finds as a new source of information. After opening the application, Atakan explores projects that may resemble the dream project in his head. He saw a project of the famous philosopher Calih San Özçelik and clicked on it to look at the content of the project, he is not satisfied with the content of the project and finds 
+they could teach. He wants to change the education system too. After reading and finishing almost all books in the libraries, he enjoys spending time on the magnificent academic platform that he finds as a new source of information. After opening the application, Atakan explores projects that may resemble the dream project in his head. He saw a project of the learning scientist Aleyna Tilki and clicked on it to look at the content of the project, he is not satisfied with the content of the project and finds 
 it very mediocre. And now it is time for Atakan to realize the project that is in his mind.
 
 ### Pre-Conditions
