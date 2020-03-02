@@ -43,9 +43,7 @@ it very mediocre. And now it is time for Atakan to realize the project that is i
 1. He invites some of the recommended people to contribute to the project.
 1. He leaves the app.
 1. After some time, he gets a notification from app and reviews the requests that have been sent to his project.
-1. He is very happy because he found some people to collaborate.
-1. Then, he looks for upcoming events because he plans to apply to a conference with this project.
-
+1. He is very happy because he found some people who wants to collaborate with him.
 
 
 
