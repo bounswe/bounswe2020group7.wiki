@@ -44,7 +44,7 @@
 
 **22. Workspace Related Materials:** Codes, editable documents(.txt files, Markdown files, etc.), plots, PDF files.
 
-## 1. Functional Requirements
+## 1 Functional Requirements
 
 ### 1.1 User Requirements
 
@@ -99,69 +99,65 @@
 * 1.1.6.3 Users shall be able to sort search results according to the sorting criteria.
 * 1.1.6.4 Registered Users shall be able to inspect only the public projects in any state that they searched.
 
-### 1.2. System Requirements
+### 1.2 System Requirements
 
-#### 1.2.1. Upcoming Events
+#### 1.2.1 Home Page
 
-* 1.2.1.1 The system shall provide detailed information about upcoming events. 
+* 1.2.1.1 The home page shall have a site map to navigate the users.
+* 1.2.1.2 The home page shall have an activity stream for registered users.
+* 1.2.1.3 The home page shall have date information about upcoming events.
+* 1.2.1.4 The home page shall provide a mechanism that users can use to search.
+* 1.2.1.5 The home page shall provide profile recommendations for new people to follow.
+* 1.2.1.6 The home page shall provide recommendations for Registered Users which are at Search for Collaborators State according to the requirements explained in 1.2.4.
 
-#### 1.2.2. Home Page
+#### 1.2.2 Search Engine
 
-* 1.2.2.1 The home page shall have a site map to navigate the users.
-* 1.2.2.2 The home page shall have an activity stream for registered users.
-* 1.2.2.3 The home page shall have date information about upcoming events.
-* 1.2.2.4 The home page shall provide a mechanism that users can use to search.
-* 1.2.2.5 The home page shall provide profile recommendations for new people to follow.
-* 1.2.2.6 The home page shall provide recommendations for Registered Users which are at Search for Collaborators State according to the requirements explained in 1.2.4.
+* 1.2.2.1 The platform shall support a search engine which can use a set of basic keywords.
+* 1.2.2.2 Search engine shall search content concerning the research area, topic, and scope.
+* 1.2.2.3 Search engine shall provide recent search history for the registered users.
+* 1.2.2.4 Advanced Search part of the search engine shall have filters that can narrow down the search for the user.
+* 1.2.2.5 Search engine shall support semantic search.
+* 1.2.2.6 Search engine shall list the finding in the following order if the user has no choice: Exact Matches(Decreasing match rate), Semantic Search Matches(Decreasing match rate)
+* 1.2.2.7 Search engine shall provide a searching mechanism that can search for workspaces and registered users.
 
-#### 1.2.3. Search Engine
+#### 1.2.3 Recommendation
 
-* 1.2.3.1 The platform shall support a search engine which can use a set of basic keywords.
-* 1.2.3.2 Search engine shall search content concerning the research area, topic, and scope.
-* 1.2.3.3 Search engine shall provide recent search history for the registered users.
-* 1.2.3.4 Advanced Search part of the search engine shall have filters that can narrow down the search for the user.
-* 1.2.3.5 Search engine shall support semantic search.
-* 1.2.3.6 Search engine shall list the finding in the following order if the user has no choice: Exact Matches(Decreasing match rate), Semantic Search Matches(Decreasing match rate)
-* 1.2.3.7 Search engine shall provide a searching mechanism that can search for workspaces and registered users.
-
-#### 1.2.4. Recommendation
-
-* 1.2.4.1 The platform shall support a recommendation system.
-* 1.2.4.2 The platform shall provide labels according to the user's skills.
-* 1.2.4.3 Recommendation system shall recommend appropriate projects for the interests and technical suitability to Registered Users.
-* 1.2.4.4 Recommendation system shall recommend appropriate Registered Users for the projects which are at the Search for Collaborators State.
+* 1.2.3.1 The platform shall support a recommendation system.
+* 1.2.3.2 The platform shall provide labels according to the user's skills.
+* 1.2.3.3 Recommendation system shall recommend appropriate projects for the interests and technical suitability to Registered Users.
+* 1.2.3.4 Recommendation system shall recommend appropriate Registered Users for the projects which are at the Search for Collaborators State.
 
 
-#### 1.2.5. Notification
-* 1.2.5.1 The system should send notifications to registered users when new conferences have been added.
-* 1.2.5.2 The system should send notifications when the registered user has new followers or follow requests.
-* 1.2.5.3 The system should send notifications when a user gets a new comment or rating.
-* 1.2.5.4 The system should send notifications to the user when he/she gets accepted from a project.
-* 1.2.5.5 The system should send notifications according to the user's preferences, notifications shall be mutable.
-* 1.2.5.6 The system shall send notifications via e-mail or the website or the application according to the user's preferences.
-* 1.2.5.7 The system should send notifications to the collaborators of the workspace for any application to the project.
-* 1.2.5.8 The system should send notifications to the collaborators of the workspace when a deadline of any assigned issue is close.
+#### 1.2.4 Notification
+* 1.2.4.1 The system should send notifications to registered users when new conferences have been added.
+* 1.2.4.2 The system should send notifications when the registered user has new followers or follow requests.
+* 1.2.4.3 The system should send notifications when a user gets a new comment or rating.
+* 1.2.4.4 The system should send notifications to the user when he/she gets accepted from a project.
+* 1.2.4.5 The system should send notifications according to the user's preferences, notifications shall be mutable.
+* 1.2.4.6 The system shall send notifications via e-mail or the website or the application according to the user's preferences.
+* 1.2.4.7 The system should send notifications to the collaborators of the workspace for any application to the project.
+* 1.2.4.8 The system should send notifications to the collaborators of the workspace when a deadline of any assigned issue is close.
 
-#### 1.2.6. Project/Issue Management System
+#### 1.2.5 Project/Issue Management System
 
-* 1.2.6.1 The system shall provide a public or private workspace for any project or paper proposal.
-* 1.2.6.2 For any workspace there shall be three states which are Search for Collaborators State, Ongoing State and Published State.
-* 1.2.6.3 For public workspace at Ongoing State, the system shall provide an invisible area in the workspace for any related material for the project.
-* 1.2.6.4 For public workspaces at Search for Collaborators State or Published State, the workspace shall be visible.
-* 1.2.6.5 For private workspace at any state, the workspace shall be invisible.
-* 1.2.6.6 The platform shall provide a deadline and milestone mechanism for the issue management system.
-* 1.2.6.7 The platform shall provide a text editor to edit documents and codes.
-* 1.2.6.8 Any project related material should be shared and monitored at any workspace.
-* 1.2.6.9 The system shall provide a mechanism for applications to the public projects at Search for Collaborators State.
-* 1.2.6.10 A workspace shall be able to be linked to an upcoming event in the system, and then the project's deadline shall automatically be set as the deadline of that particular upcoming event. 
+* 1.2.5.1 The system shall provide a public or private workspace for any project or paper proposal.
+* 1.2.5.2 For any workspace there shall be three states which are Search for Collaborators State, Ongoing State and Published State.
+* 1.2.5.3 For public workspace at Ongoing State, the system shall provide an invisible area in the workspace for any related material for the project.
+* 1.2.5.4 For public workspaces at Search for Collaborators State or Published State, the workspace shall be visible.
+* 1.2.5.5 For private workspace at any state, the workspace shall be invisible.
+* 1.2.5.6 The platform shall provide a deadline and milestone mechanism for the issue management system.
+* 1.2.5.7 The platform shall provide a text editor to edit documents and codes.
+* 1.2.5.8 Any project related material should be shared and monitored at any workspace.
+* 1.2.5.9 The system shall provide a mechanism for applications to the public projects at Search for Collaborators State.
+* 1.2.5.10 A workspace shall be able to be linked to an upcoming event in the system, and then the project's deadline shall automatically be set as the deadline of that particular upcoming event. 
 
-#### 1.2.7. Profile Page
+#### 1.2.6 Profile Page
 
-* 1.2.7.1 The system shall provide a profile page for all registered users.
-* 1.2.7.2 The profile page shall provide account information.
-* 1.2.7.3 The profile page should be fetched from the users' Google Scholar and ResearchGate accounts.
-* 1.2.7.4 The profile page shall provide a comments and rating section.
-* 1.2.7.5 The profile page shall provide the follower information which is the number of followers, the number of followed users and links to profile pages followers and followed users.
+* 1.2.6.1 The system shall provide a profile page for all registered users.
+* 1.2.6.2 The profile page shall provide account information.
+* 1.2.6.3 The profile page should be fetched from the users' Google Scholar and ResearchGate accounts.
+* 1.2.6.4 The profile page shall provide a comments and rating section.
+* 1.2.6.5 The profile page shall provide the follower information which is the number of followers, the number of followed users and links to profile pages followers and followed users.
 
 
 ## 2. Non-Functional Requirements
