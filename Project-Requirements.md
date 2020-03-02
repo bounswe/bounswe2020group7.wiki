@@ -136,15 +136,15 @@
 
 #### 1.1.4. Permissions in Projects
 
-* 1.1.4.1 Registered users shall be able to create public/private project/paper workspace.
-* 1.1.4.2 Registered users shall be able to invite registered users to the project at Search for Collaborators State.
-* 1.1.4.3 Registered users shall be able to apply to the public workspaced projects at Search for Collaborators State.
-* 1.1.4.4 Registered users shall be able to accept/reject project/paper invitations.
-* 1.1.4.5 Registered users shall be able to accept/reject project/paper requests to their projects/papers.
-* 1.1.4.6 Registered users shall set short & long descriptions, title, deadline, labels and the field of studies for the creation of a workspace.
-* 1.1.4.7 Registered users who are the members of a workspace shall be able to upload the codes, documents, plots, and images about project/paper to that workspace.
-* 1.1.4.8 Registered Users shall be able to see the contents of the public workspaces when the project is in the published state.
-* 1.1.4.9 Registered users and his/her team for a project shall be able to see the contents of this private workspace.
+* 1.1.4.1 Only the registered users shall be able to create public/private project/paper workspace.
+* 1.1.4.2 Only the registered users shall be able to invite registered users to the project at Search for Collaborators State.
+* 1.1.4.3 Only the registered users shall be able to apply to the public projects at Search for Collaborators State.
+* 1.1.4.4 Only the registered users shall be able to accept/reject project/paper invitations.
+* 1.1.4.5 Only the registered users shall be able to accept/reject project/paper requests to their projects/papers.
+* 1.1.4.6 Only the registered users shall set short & long descriptions, title, deadline, labels and the field of studies while creating the workspace.
+* 1.1.4.7 Only the registered users who are the members of a workspace shall be able to upload the codes, documents, plots, and images about project/paper to that workspace.
+* 1.1.4.8 Only the registered users shall be able to see the contents of the public workspaces when a project is in the published state.
+* 1.1.4.9 Only a registered user and their team for a project shall be able to see the contents of their private workspace.
 * 1.1.4.10 Collaborators shall be able to abandon project/paper intentionally.
 * 1.1.4.11 Collaborators shall be able to create issues and assign any member of the team of the project to issues.
 * 1.1.4.12 Collaborators shall be able to create milestones and add them to the project timeline in the deadline and milestones mechanism.
