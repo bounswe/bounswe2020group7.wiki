@@ -13,7 +13,7 @@ ___
 * [**User Scenario #1**](https://github.com/bounswe/bounswe2020group7/wiki/User-Scenario-%231)
   * [Mockup #1](https://github.com/bounswe/bounswe2020group7/wiki/Mock-Up-of-Scenerio-1)
 * [**User Scenario #2**](https://github.com/bounswe/bounswe2020group7/wiki/User-Scenario-%232)
-  * [Mockup #2]()
+  * [Mockup #2](https://github.com/bounswe/bounswe2020group7/wiki/Mockup-%232)
 * [**User Scenario #3**](https://github.com/bounswe/bounswe2020group7/wiki/User-Scenario-%233)
   * [Mockup #3](https://github.com/bounswe/bounswe2020group7/wiki/Mockup-%233)
 ___
