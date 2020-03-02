@@ -8,7 +8,7 @@ ___
 ## <img src="https://github.com/bounswe/bounswe2020group7/blob/master/non_project/proj_cool2.png?raw=true"  width="111" height="30" />
 
 
-* [**Requirements v0.95**](https://github.com/bounswe/bounswe2020group7/wiki/Project-Requirements)
+* [**Requirements**](https://github.com/bounswe/bounswe2020group7/wiki/Project-Requirements)
   * [Partial Drafts (1-2-3)](https://github.com/bounswe/bounswe2020group7/wiki/Partial-Requirements)
 * [**User Scenario #1**](https://github.com/bounswe/bounswe2020group7/wiki/User-Scenario-%231)
   * [Mockup #1]()
