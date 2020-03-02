@@ -1,11 +1,25 @@
-Germione decides to continue her life in academics and she wants to apply for a few universities to start her Ph.D. degree. To decide the universities for which she applies, she makes a google search so that she can find academicians with whom she can work together in her research field. She writes the search bar the following: "how to find academicians in telecommunications". And she is faced with our website top of the search result. "WEBSITE NAME"- "Find your collaborator". She clicks the website. She encounters with guest home page. She reads the project's posts and upcoming events section on her screen. Then, she writes the search bar "wave". She sees the search results. She interests with the first result which is a project proposal titled "Dementor* detection using antenna integrating into the soldier helmet". She clicks the title to see the description. She reads the description and she looks who is the conductor of the project. She clicks the name "Parry Hotter". The profile page of Parry Hotter is opened, she looks for his university "Dryffindor University", she keeps it in her mind to apply later her Ph.D. in that university. To follow him, she decides to open an account, she clicks the register button. The registration page is opened and she provides her information. After she registers, she returns back to the home page. Then she writes "Parry Hotter" to the search box she sends a follow request to him. She returns back and looks for other collaborators for the project and sees the name "Won Reasley" she clicks his profile but since his profile is private, she unable to see his profile page.
+She reads the description and she looks who is the conductor of the project. She clicks the name "Parry Hotter". The profile page of Parry Hotter is opened, she looks for his university "Dryffindor University", she keeps it in her mind to apply later her Ph.D. in that university. To follow him, she decides to open an account, she clicks the register button. . After she registers, she returns back to the home page. 
 
-[[https://github.com/bounswe2020group7/repository/tree/master/non_project/3/1.jpg]]
-[[https://github.com/bounswe2020group7/repository/tree/master/non_project/3/2.jpg]]
-[[https://github.com/bounswe2020group7/repository/tree/master/non_project/3/3.jpg]]
-[[https://github.com/bounswe2020group7/repository/tree/master/non_project/3/4.jpg]]
-[[https://github.com/bounswe2020group7/repository/tree/master/non_project/3/5.jpg]]
-[[https://github.com/bounswe2020group7/repository/tree/master/non_project/3/6.jpg]]
-[[https://github.com/bounswe2020group7/repository/tree/master/non_project/3/7.jpg]]
-[[https://github.com/bounswe2020group7/repository/tree/master/non_project/3/4.jpg]]
-[[https://github.com/bounswe2020group7/repository/tree/master/non_project/3/8.jpg]]
+She encounters with guest home page
+[[https://github.com/bounswe/bounswe2020group7/blob/master/non_project/3/1.jpg]]
+
+She writes the search bar "wave"
+[[https://github.com/bounswe/bounswe2020group7/blob/master/non_project/3/2.jpg]]
+
+She sees the search results
+[[https://github.com/bounswe/bounswe2020group7/blob/master/non_project/3/3.jpg]]
+
+She clicks the title to see the description
+[[https://github.com/bounswe/bounswe2020group7/blob/master/non_project/3/4.jpg]]
+
+[[https://github.com/bounswe/bounswe2020group7/blob/master/non_project/3/5.jpg]]
+
+The registration page is opened and she provides her information
+[[https://github.com/bounswe/bounswe2020group7/blob/master/non_project/3/6.jpg]]
+
+[[https://github.com/bounswe/bounswe2020group7/blob/master/non_project/3/7.jpg]]
+
+[[https://github.com/bounswe/bounswe2020group7/blob/master/non_project/3/4.jpg]]
+
+She clicks "Won Reasley"s profile but since his profile is private, she unable to see his profile page.
+[[https://github.com/bounswe/bounswe2020group7/blob/master/non_project/3/8.jpg]]
