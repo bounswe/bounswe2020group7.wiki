@@ -22,11 +22,11 @@ it very mediocre. And now it is time for Atakan to realize the project that is i
 
 ### Pre-Conditions
 * Atakan has an account on system because he also had some "dream projects" before.
-* He uses mobile application of AC platform and he uses android tablet with android version 7.1.2.
+* He uses mobile application of AC platform and he uses Android tablet with Android version 9.
 
 ### Scenario
 
-1. Atakan installs and opens the android application.
+1. Atakan installs and opens the Android application.
 1. He is welcomed with "login or signup" popup message.
 1. He clicks to "close popup" button and continues with home page.
 1. He sees the calendar and also upcoming event list, so he is encouraged for the project.
@@ -52,7 +52,7 @@ it very mediocre. And now it is time for Atakan to realize the project that is i
 
 ### Acceptance Criteria
 
-* (2.3.1) Mobile Application shall support Android version 7.1.2 or later.
+* (2.3.1) Mobile Application shall support Android version 9 or later.
 * (1.1.1.1) Guests shall be able to enter the login & registration page.
 * (1.1.1.2) Guests shall be able to do basic & advanced search.
 * (1.1.1.4) Guests shall be able to see upcoming events and calendar.
