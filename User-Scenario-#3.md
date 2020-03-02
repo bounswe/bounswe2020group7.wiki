@@ -24,24 +24,22 @@ Germione decides to continue her life in academics and she wants to apply for a 
 *A type of mine
 ### Acceptance Criteria
 
-* 1.1.1.1 Guests shall be able to enter the login & registration page.
-* 1.1.1.2 Guests shall be able to do basic & advanced search.
-* 1.1.1.3 Guests shall only be able to see search results.
-* 1.1.1.4 Guests shall be able to see upcoming events and their details. 
-* 1.1.1.5 Guests shall see recommended project/paper offers which are not customized for the guest.
-* 1.1.1.6 Guests shall need to login to see activity stream which is only for Registered Users.
-* 1.1.2.1 Users shall be able to switch between Registration and Login pages.
-* 1.1.2.2 Guests shall provide his/her name, surname, email, and password while registering.
-* 1.1.2.3 Guests shall provide his/her institutions while registering.
-* 1.1.2.4 Guests shall provide his/her expertise while registering.
-* 1.1.2.5 Registered Users shall be able to login by providing his/her e-mail and password.
-* 1.1.2.7 Guests shall accept the Terms of Use and Privacy Policy in order to register. 
-* 1.1.3.1 Registered users shall be able to follow Registered Users with public accounts.
-* 1.1.5.4 Users shall be able to see public profile pages.
-* 1.1.6.1 Users shall be able to search projects/papers/profiles using keywords.
-* 1.1.6.2 Users shall be able to do an advanced search on projects/papers/profiles by specifying filters.
-* 1.2.1.1 The system shall provide information about upcoming events.
-* 1.2.2.3 The home page shall have information about upcoming events and also their details.
-* 1.2.2.4 The home page shall provide a mechanism that users can use to search.
-* 1.2.3.1 The platform shall support a search engine which can use a set of basic keywords.
-* 1.2.3.2 Search engine shall search content concerning the research area, topic, scope, and difficulty.
+* 1.1.1.1 Guests shall be able register.
+* 1.1.1.2 Guests shall be able to do basic & advanced search with using filters.
+* 1.1.1.3 Guests shall be able to see upcoming events and their details, and project descriptions. 
+* 1.1.2.1 Registered users shall be able to login by using their e-mail addresses and passwords, or with their Google accounts.
+* 1.1.2.2 Guests shall provide their account information while registering.
+* 1.1.2.3 Guests shall accept the Terms of Use and Privacy Policy in order to register. 
+* 1.1.3.1 Registered users shall be able to follow public accounts without sending requests.
+* 1.1.3.2 Registered users shall be able to send requests to follow private accounts.
+* 1.1.5.4 Any user shall be able to access public profile pages.
+* 1.1.5.5 Registered Users shall be able to access private profiles that they are following.
+* 1.1.6.1 Any user shall be able to search only public workspaces, upcoming events, and any profile using keywords.
+* 1.1.6.2 Users shall be able to do an advanced search on only public workspaces, upcoming events, and any profile by specifying filters.
+* 1.2.1.2 The home page shall have an activity stream for registered users.
+* 1.2.1.4 The home page shall provide a mechanism that users can use to search.
+* 1.2.2.1 The platform shall support a search engine which can use a set of basic keywords.
+* 1.2.2.2 Search engine shall search content concerning the research area, topic, and scope.
+* 1.2.2.7 Search engine shall provide a searching mechanism that can search for workspaces and registered users.
+* 1.2.3.4 Recommendation system shall recommend appropriate Registered Users for the projects which are at the Search for Collaborators State.
+* 1.2.6.1 The system shall provide a profile page for all registered users.
