@@ -39,11 +39,11 @@ it very mediocre. And now it is time for Atakan to realize the project that is i
 1. He clicks to create project/paper button, and fills the necessary fields according to his dream project.
 1. He opens up workspace as public because he has no network due to his early age.
 1. He sees that project is in Search for Collaborators State.
-1. Then, he looks for the for the people recommendations, also he does an advanced search to filter people with expertise.
-1. He invites other people to contribute to the project.
+1. Then, he takes a look at the people recommended by the system.
+1. He invites some of the recommended people to contribute to the project.
 1. He leaves the app.
 1. After some time, he gets a notification from app and reviews the requests that have been sent to his project.
-1. He is very happy because he found some people to colloborate.
+1. He is very happy because he found some people to collaborate.
 1. Then, he looks for upcoming events because he plans to apply to a conference with this project.
 
 
