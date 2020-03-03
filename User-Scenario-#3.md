@@ -4,9 +4,9 @@ _Image 1. Germonie Hranger with the antenna she produced_
 
 ### Persona
 * Germione Hranger
+* 35 years old, female
 * Electrical and Electronics Engineering - Bs - Ogwarts University - 2005
 * Telecommunication Engineering - Ms with thesis - Ogwarts University - 2019 (Thesis Title: Visualization of radio-wave transmission in the ionosphere)
-* 35 years old
 * Working in "Lingardium Waveiosa" (a Telecom Company) in the satellite communication department as a senior manager
 
 ### Goals
