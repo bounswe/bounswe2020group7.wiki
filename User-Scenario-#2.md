@@ -3,7 +3,7 @@
 ### Persona
 
 * Atakan Profesöroğlu
-* 23 Years Old
+* 23 years old, male
 * Pursuing a Bachelor’s Degree
 * Wants to be president
 * Loves to talk about nihilism
