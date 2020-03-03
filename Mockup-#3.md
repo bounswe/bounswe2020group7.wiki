@@ -22,7 +22,7 @@
 
 [[https://github.com/bounswe/bounswe2020group7/blob/master/non_project/3/6.jpg]]
 
-* She returns back and sends follow request to "Parry Hotter"
+* She returns back and begins to follow "Parry Hotter"
 
 [[https://github.com/bounswe/bounswe2020group7/blob/master/non_project/3/7.jpg]]
 
