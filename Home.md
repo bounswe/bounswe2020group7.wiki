@@ -8,6 +8,9 @@ ___
 * Here you can find general documentation about our project, group members, meeting notes, and communication plan.
 
 ![IMG_2192](https://user-images.githubusercontent.com/45578933/75605022-e3938180-5aef-11ea-9ae6-1539c1a79d4f.jpeg)
+_Front line from left to right: Mehmet Temizel, H. Ramazan Yurt, Oyku Yilmaz, Meltem Arslan, Burak Omur._
+
+_Back line from left to right: Ahmet Dadak, Kerem Uslular, H. Umut Ozdemir, Alperen Divriklioglu, Ertugrul Bulbul._
 
 ## Who we are
 * [***Ahmet Dadak***](https://github.com/bounswe/bounswe2020group7/wiki/Ahmet-Dadak)
