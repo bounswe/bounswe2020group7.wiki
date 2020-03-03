@@ -3,8 +3,8 @@
 ### Persona
 
 * Ayşin Özker
-* 50 years old
-* Woman professor
+* 50 years old, female
+* Professor
 * Her research area is general relativity and mathematical physics.
 * She loves to make research so much that sometimes she does not realize how the time flies and forgets to go home.
 * Even when she is not working, she likes to stay on campus and hang out with her students.
