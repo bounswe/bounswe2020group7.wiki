@@ -11,13 +11,12 @@
 ### Goals
 
 * Looking for that if his dream project has been done before by other people.
-* Creating his dream project using application and making it public.
-* Finding teammates that has expertise on special fields by Searching, inviting, and evaluating requests,
+* Creating/contributing his dream project using application.
 
 ### User Story
 
 * Atakan Profesöroğlu, who are only 10 years old, are someone who has read books ever since he was born. Atakan, who is very interested in art, science and philosophy, is also seen as a transcendent person by his mother. He is very unhappy with his school and his teachers, thinks that the school is not useful for him because he knows everything 
-they could teach. He wants to change the education system too. After reading and finishing almost all books in the libraries, he enjoys spending time on the magnificent academic platform that he finds as a new source of information. After opening the application, Atakan explores projects that may resemble the dream project in his head. He saw a project of the learning scientist Aleyna Tilki and clicked on it to look at the content of the project, he is not satisfied with the content of the project and finds it very mediocre. And now it is time for Atakan to realize the project that is in his mind.
+they could teach. He wants to change the education system too. After reading and finishing almost all books in the libraries, he enjoys spending time on the magnificent academic platform that he finds as a new source of information. After opening the application, Atakan explores projects that may resemble the dream project in his head. He saw a project of the learning scientist Aleyna Tilki and clicked on it to look at the content of the project, and he discovered that his dream project is almost the same. Therefore, he wanted to contribute this project.
 
 ### Pre-Conditions
 * Atakan has an account on system because he also had some "dream projects" before.
@@ -28,21 +27,17 @@ they could teach. He wants to change the education system too. After reading and
 1. Atakan installs and opens the Android application.
 1. He is welcomed with "login or signup" popup message.
 1. He clicks to "close popup" button and continues with home page.
-1. He sees the calendar and also upcoming event list, so he is encouraged for the project.
 1. He clicks to search button and enters his dream project's keywords.
 1. He sees that there are some projects that are matched.
 1. He tries to inspect the projects but app will not let him enter projects.
 1. He clicks to login button and using his credentials logins to system.
 1. He goes to the same project using search and inspects that project.
-1. After realizing that it is not the same with his dream project, he decides to create his own project.
-1. He clicks to create project/paper button, and fills the necessary fields according to his dream project.
-1. He opens up workspace as public because he has no network due to his early age.
-1. He sees that project is in Search for Collaborators State.
-1. Then, he takes a look at the people recommended by the system.
-1. He invites some of the recommended people to contribute to the project.
+1. After realizing that there exists a project same as his dream project, he decides to at least contribute to the project.
+1. He sees that workspace is in Search for Collaborators State, then he wants to apply to workspace.
+1. He clicks to apply project/paper button, and fills the necessary fields to be accepted to workspace.
 1. He leaves the app.
-1. After some time, he gets a notification from app and reviews the requests that have been sent to his project.
-1. He is very happy because he found some people who wants to collaborate with him.
+1. After some time, he gets a notification from app and realizes that he is accepted to workspace.
+1. He is very happy because he will a part of his "dream project" this time.
 
 
 
@@ -56,11 +51,7 @@ they could teach. He wants to change the education system too. After reading and
 * (1.1.6.1) Users shall be able to search projects/papers/profiles using keywords.
 * (1.1.1.3) Guests shall only be able to see search results.
 * (1.1.2.5) Registered Users shall be able to login by providing his/her e-mail and password.
-* (1.1.4.1) Registered users shall be able to create public/private project/paper workspace.
-* (1.1.4.2) Registered users shall be able to invite registered users to the project at Search for Collaborators State.
 * (1.1.4.3) Registered users shall be able to apply to the public workspaced projects at Search for Collaborators State.
-* (1.1.4.6) Registered users shall set short & long descriptions, title, deadline, labels and the field of studies for the creation of a workspace.
 * (1.1.6.2) Users shall be able to do an advanced search on projects/papers/profiles by specifying filters.
-* (1.1.4.2) Registered users shall be able to invite registered users to the project at Search for Collaborators State.
 * (1.2.1.1) The system shall provide information about upcoming events.
 * (1.2.5.7) The system should send notifications to the team of the project for any application to the project.
