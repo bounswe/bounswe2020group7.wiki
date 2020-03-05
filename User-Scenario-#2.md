@@ -2,7 +2,7 @@
 
 ### Persona
 
-* Atakan Profesöroğlu
+* Atakan "Kennedy" Profesöroğlu
 * 23 years old, male
 * Pursuing a Bachelor’s Degree
 * Wants to be president
@@ -15,7 +15,7 @@
 
 ### User Story
 
-* Atakan Profesöroğlu, who are only 10 years old, are someone who has read books ever since he was born. Atakan, who is very interested in art, science and philosophy, is also seen as a transcendent person by his mother. He is very unhappy with his school and his teachers, thinks that the school is not useful for him because he knows everything 
+* Atakan "Kennedy" Profesöroğlu, who are only 23 years old, are someone who has read books ever since he was born. Atakan, who is very interested in art, science and philosophy, is also a good at using the programming languages. However, he is very unhappy with his university, thinks that the university is not useful for him because he knows everything 
 they could teach. He wants to change the education system too. After reading and finishing almost all books in the libraries, he enjoys spending time on the magnificent academic platform that he finds as a new source of information. After opening the application, Atakan explores projects that may resemble the dream project in his head. He saw a project of the learning scientist Aleyna Tilki and clicked on it to look at the content of the project, and he discovered that his dream project is almost the same. Therefore, he wanted to contribute this project.
 
 ### Pre-Conditions
