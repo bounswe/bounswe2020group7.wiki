@@ -1,4 +1,4 @@
-![Atakan Profesöroğlu](https://i.medyatava.com/2/1640/900/storage/files/images/2020/02/27/atakan-kayalar-2-AwRv_cover.jpg)
+![Atakan Profesöroğlu](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/atakan.gif?raw=true)
 
 ### Persona
 
