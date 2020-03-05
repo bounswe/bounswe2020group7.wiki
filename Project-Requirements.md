@@ -16,7 +16,7 @@
 
 **8. Invisible:** Any registered user and guest (excluding the collaborators of the workspace) doesn't see the contents of the workspace.
 
-**9. Label:** State of the Project, research field of the project.
+**9. Label:** State of the Project, research field of the project, related keywords about the workspace.
 
 **10. Ongoing State:** It is the second of the three states of a project. This is the development phase of the project. After finding enough collaborators, the project will go to the second state which is the Ongoing State.
 
