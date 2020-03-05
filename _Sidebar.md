@@ -1,12 +1,16 @@
 ___
+
+<img src="https://github.com/bounswe/bounswe2020group7/blob/master/non_project/proj_cool2.png?raw=true"  width="185" height="50" />
+
+___
+
 * [:house: **Home**](https://github.com/bounswe/bounswe2020group7/wiki)
 
 * [:clock4: **Communication Plan**](https://github.com/bounswe/bounswe2020group7/wiki/Communication-Plan)
 
 ___
 
-## <img src="https://github.com/bounswe/bounswe2020group7/blob/master/non_project/proj_cool2.png?raw=true"  width="111" height="30" />
-
+## <img src="https://github.com/bounswe/bounswe2020group7/blob/master/non_project/cooltext351151958871120.gif?raw=true"  width="121" height="35" />
 
 * [**Requirements**](https://github.com/bounswe/bounswe2020group7/wiki/Project-Requirements)
 * [**User Scenario #1**](https://github.com/bounswe/bounswe2020group7/wiki/User-Scenario-%231)
