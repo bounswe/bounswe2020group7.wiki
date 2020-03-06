@@ -108,7 +108,7 @@
 * 1.2.1.3 The home page shall have date information about upcoming events.
 * 1.2.1.4 The home page shall provide a mechanism that users can use to search.
 * 1.2.1.5 The home page shall provide profile recommendations for new people to follow.
-* 1.2.1.6 The home page shall provide recommendations for Registered Users which are at Search for Collaborators State according to the requirements explained in 1.2.4.
+* 1.2.1.6 The home page shall provide workspace recommendations for Registered Users which are at Search for Collaborators State according to the requirements explained in 1.2.4.
 
 #### 1.2.2 Search Engine
 
