@@ -6,7 +6,7 @@
 
 **3. Admin:** A user who is capable of managing the whole application(Owner of the site).
 
-**4. Collaborator:** A user working on the same workspace.
+**4. Collaborator:** Any user working on the same workspace.
 
 **5. Deadline and Milestone Mechanism:** A mechanism to add deadlines for some tasks of the workspace on a timeline.
 
