@@ -1,8 +1,8 @@
 ## Glossary
 
-**1. Account Information:** Name, surname, e-mail, affinities, profile photo, research.
+**1. Account Information:** Name, surname, e-mail, affilities, profile photo, research.
 
-**2. Activity Stream:** All activities of followed users. (State changes of their workspaces, an update in the users' workspaces)
+**2. Activity Stream:** All activities of followed users.(State changes of their workspaces, a update in the users' workspaces)
 
 **3. Admin:** A user who is capable of managing the whole application(Owner of the site).
 
@@ -30,7 +30,7 @@
 
 **15. Semantic Search:** Semantic search is a data searching technique in which a search query aims to not only find keywords but to determine the intent and contextual meaning of the words a person is using for search.
 
-**16. Sorting Criteria:** Date, number of collaborators needed.
+**16. Sorting Criteria:** Date, number of collobarators needed.
 
 **17. Terms of Use:** The legal agreements between a service provider and a person who wants to use that service.
 
@@ -42,7 +42,7 @@
 
 **21. Workspace:** A storage area for a group of users to develop their project/paper proposal collaboratively.
 
-**22. Workspace Information:** Long & short description, title, labels, related upcoming events, number of collaborators needed.
+**22. Workspace Information:** Long & short description, title, labels, related upcoming events, number of collobarotors needed.
 
 **23. Workspace Related Materials:** Editable files, plots, PDF files.
 
@@ -53,7 +53,7 @@
 #### 1.1.1 Guests
 
 * 1.1.1.1 Guests shall be able to register.
-* 1.1.1.2 Guests shall be able to do basic & advanced search using filters.
+* 1.1.1.2 Guests shall be able to do basic & advanced search with using filters.
 * 1.1.1.3 Guests shall be able to see upcoming events and their details, and project descriptions.
 * 1.1.1.4 Guests shall be able to see trending projects.
 
@@ -61,7 +61,8 @@
 
 * 1.1.2.1 Registered users shall be able to login by using their e-mail addresses and passwords, or with their Google accounts.
 * 1.1.2.2 Guests shall provide their account information while registering.
-* 1.1.2.3 Guests shall accept the Terms of Use and Privacy Policy to register.
+* 1.1.2.3 Guests shall accept the Terms of Use and Privacy Policy in order to register.
+* 1.1.2.4 Registered users shall be able to restore their password.
 
 #### 1.1.3 User Follow & Rating
 
@@ -78,7 +79,7 @@
 * 1.1.4.3 Registered users shall be able to apply to the public workspaces at Search for Collaborators State.
 * 1.1.4.4 Registered users shall be able to accept/reject workspace invitations.
 * 1.1.4.5 Collaborators of the workspace shall be able to accept/reject join requests to their workspaces.
-* 1.1.4.6 Registered users shall set the workspace information while creating the workspace.
+* 1.1.4.6 Registered users shall set the workspace information while creation of the workspace.
 * 1.1.4.7 Collaborators of a workspace shall be able to upload the related materials.
 * 1.1.4.8 Collaborators of a workspace shall be able to edit editable files.
 * 1.1.4.9 Registered Users shall be able to monitor the related materials of the public workspaces when the project is in the Published State or the Search for Collaborators State.
@@ -90,7 +91,7 @@
 
 #### 1.1.5 Profile Management
 
-* 1.1.5.1 Registered Users shall be able to edit their account information. 
+* 1.1.5.1 Registered Users shall be able to edit their account information.
 * 1.1.5.2 Registered Users shall be able to choose the privacy of their profile.
 * 1.1.5.3 Registered users shall be able to link their Google Scholar & ResearchGate accounts.
 * 1.1.5.4 A user shall be able to access public profile pages.
@@ -151,7 +152,7 @@
 * 1.2.6.1 The system shall provide a profile page for all registered users.
 * 1.2.6.2 The profile page shall provide account information.
 * 1.2.6.3 The profile page should be fetched from the users' Google Scholar and ResearchGate accounts.
-* 1.2.6.4 The profile page shall provide comments and rating sections.
+* 1.2.6.4 The profile page shall provide a comments and rating section.
 * 1.2.6.5 The profile page shall provide the follower information which is the number of followers, the number of followed users and links to profile pages followers and followed users.
 
 ## 2. Non-Functional Requirements
@@ -193,6 +194,7 @@
 * 2.5.5 There shall be a web platform and a native Android application that supports the same functionalities.
 * 2.5.6 The implementation of the system should follow [W3C standards](https://www.w3.org/standards/) and [W3C Activity Streams Protocol](https://www.w3.org/TR/activitystreams-core/).
 
-## References :
-* https://en.wikipedia.org/wiki/Privacy_policy
-* https://en.wikipedia.org/wiki/Terms_of_service
+## References
+
+* <https://en.wikipedia.org/wiki/Privacy_policy>
+* <https://en.wikipedia.org/wiki/Terms_of_service>
