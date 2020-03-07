@@ -1,6 +1,6 @@
 ## Glossary
 
-**1. Account Information:** Name, surname, e-mail, affilities, profile photo, research.
+**1. Account Information:** Name, surname, e-mail, affilities, profile photo, research, optionally ResearchGate and Google Scholar accounts.
 
 **2. Activity Stream:** All activities of followed users.(State changes of their workspaces, a update in the users' workspaces)
 
@@ -151,7 +151,7 @@
 
 * 1.2.6.1 The system shall provide a profile page for all registered users.
 * 1.2.6.2 The profile page shall provide account information.
-* 1.2.6.3 The profile page should be fetched from the users' Google Scholar and ResearchGate accounts.
+* 1.2.6.3 The profile page should be fetched from the users' Google Scholar or ResearchGate account, if Google Scholar or ResearchGate account is provided to the system.
 * 1.2.6.4 The profile page shall provide a comments and rating section.
 * 1.2.6.5 The profile page shall provide the follower information which is the number of followers, the number of followed users and links to profile pages followers and followed users.
 
