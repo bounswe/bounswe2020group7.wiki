@@ -1,6 +1,6 @@
 # 1. Details
 
-* **Location**: BM B6
+* **Location**: BM B3
 * **Date**: 05.03.2020
 * **Time**: 12.30
 
