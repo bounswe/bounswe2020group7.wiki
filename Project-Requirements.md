@@ -48,8 +48,9 @@
 
 ## 1 Functional Requirements
 
-### 1.1 User Requirements
-
+<ul>
+<details>
+<summary> <strong>1.1 User Requirements</strong> </summary>
 
 #### 1.1.1 Guests
 
@@ -107,7 +108,10 @@
 * 1.1.6.3 Users shall be able to sort search results according to the sorting criteria.
 * 1.1.6.4 Registered Users shall be able to inspect only the public projects in any state that they searched.
 
-### 1.2 System Requirements
+</details>
+<br>
+<details>
+<summary> <strong>1.2 System Requirements </strong> </summary>
 
 #### 1.2.1 Home Page
 
@@ -155,6 +159,9 @@
 * 1.2.6.3 The profile page should be fetched from the users' Google Scholar or ResearchGate account, if Google Scholar or ResearchGate account is provided to the system.
 * 1.2.6.4 The profile page shall provide a comments and rating section.
 * 1.2.6.5 The profile page shall provide the follower information which is the number of followers, the number of followed users and links to profile pages followers and followed users.
+
+</details>
+</ul>
 
 ## 2. Non-Functional Requirements
 
