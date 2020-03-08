@@ -164,7 +164,7 @@
 </details>
 </ul>
 
-\
+
 <ul>
 <details>
 <summary> <strong>1.2 System Requirements </strong> </summary>
@@ -262,7 +262,7 @@
 </details>
 </ul>
 
-\
+
 
 ## 2. Non-Functional Requirements
 
