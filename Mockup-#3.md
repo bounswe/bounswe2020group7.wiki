@@ -10,7 +10,7 @@
 
 [[https://github.com/bounswe/bounswe2020group7/blob/master/non_project/3/new/3.jpg]]
 
-* She clicks the name to see his profile
+* She clicks the profile with the highest rating within the search results
 
 [[https://github.com/bounswe/bounswe2020group7/blob/master/non_project/3/new/4.jpg]]
 
