@@ -64,9 +64,7 @@
 </details>
 <br>
 <details>
-<summary> <strong>1.2 System Requirements </strong> </summary>
-
-#### 1.1.2 Registration & Login
+<summary> <strong>1.1.2 Registration & Login </strong> </summary>
 
 * 1.1.2.1 Registered users shall be able to login by using their e-mail addresses and passwords, or with their Google accounts.
 * 1.1.2.2 Guests shall provide their account information while registering.
@@ -76,9 +74,7 @@
 </details>
 <br>
 <details>
-<summary> <strong>1.2 System Requirements </strong> </summary>
-
-#### 1.1.3 User Follow & Rating
+<summary> <strong>1.1.3 User Follow & Rating</strong> </summary>
 
 * 1.1.3.1 Registered users shall be able to follow public accounts without sending requests.
 * 1.1.3.2 Registered users shall be able to send requests to follow private accounts.
@@ -89,9 +85,7 @@
 </details>
 <br>
 <details>
-<summary> <strong>1.2 System Requirements </strong> </summary>
-
-#### 1.1.4 Permissions in Projects
+<summary> <strong>1.1.4 Permissions in Projects</strong> </summary>
 
 * 1.1.4.1 Registered users shall be able to create public/private workspace.
 * 1.1.4.2 Registered users shall be able to invite registered users to the workspace at Search for Collaborators State.
@@ -111,9 +105,7 @@
 </details>
 <br>
 <details>
-<summary> <strong>1.2 System Requirements </strong> </summary>
-
-#### 1.1.5 Profile Management
+<summary> <strong>1.1.5 Profile Management </strong> </summary>
 
 * 1.1.5.1 Registered Users shall be able to edit their account information.
 * 1.1.5.2 Registered Users shall be able to choose the privacy of their profile.
@@ -126,9 +118,7 @@
 </details>
 <br>
 <details>
-<summary> <strong>1.2 System Requirements </strong> </summary>
-
-#### 1.1.6 Search
+<summary> <strong>1.1.6 Search </strong> </summary>
 
 * 1.1.6.1 A user shall be able to search only public workspaces, upcoming events, and any profile using keywords.
 * 1.1.6.2 Users shall be able to do an advanced search on only public workspaces, upcoming events, and any profile by specifying filters.
