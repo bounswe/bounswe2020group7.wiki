@@ -52,10 +52,12 @@
 <details>
 <summary> <strong>1.1 User Requirements</strong> </summary>
 
-
+<br/>
 <ul>
 <details>
 <summary> <strong>1.1.1 Guests</strong> </summary>
+
+<br/>
 
 **1.1.1.1** Guests shall be able to register.
 
@@ -70,6 +72,8 @@
 <details>
 <summary> <strong>1.1.2 Registration & Login </strong> </summary>
 
+<br/>
+
 **1.1.2.1** Registered users shall be able to login by using their e-mail addresses and passwords, or with their Google accounts.
 
 **1.1.2.2** Guests shall provide their account information while registering.
@@ -82,6 +86,8 @@
 <br>
 <details>
 <summary> <strong>1.1.3 User Follow & Rating</strong> </summary>
+
+<br/>
 
 **1.1.3.1** Registered users shall be able to follow public accounts without sending requests.
 
@@ -97,6 +103,8 @@
 <br>
 <details>
 <summary> <strong>1.1.4 Permissions in Projects</strong> </summary>
+
+<br/>
 
 **1.1.4.1** Registered users shall be able to create public/private workspace.
 
@@ -131,6 +139,8 @@
 <details>
 <summary> <strong>1.1.5 Profile Management </strong> </summary>
 
+<br/>
+
 **1.1.5.1** Registered Users shall be able to edit their account information.
 
 **1.1.5.2** Registered Users shall be able to choose the privacy of their profile.
@@ -150,6 +160,8 @@
 <details>
 <summary> <strong>1.1.6 Search </strong> </summary>
 
+<br/>
+
 **1.1.6.1** A user shall be able to search only public workspaces, upcoming events, and any profile using keywords.
 
 **1.1.6.2** Users shall be able to do an advanced search on only public workspaces, upcoming events, and any profile by specifying filters.
@@ -164,14 +176,18 @@
 </details>
 </ul>
 
-
+<br/>
 <ul>
 <details>
 <summary> <strong>1.2 System Requirements </strong> </summary>
 
+<br/>
+
 <ul>
 <details>
 <summary> <strong>1.2.1 Home Page</strong> </summary>
+
+<br/>
 
 **1.2.1.1** The home page shall have a site map to navigate the users.
 
@@ -190,6 +206,8 @@
 <details>
 <summary> <strong>1.2.2 Search Engine</strong> </summary>
 
+<br/>
+
 **1.2.2.1** Search engine shall search content concerning the research area, topic, and scope.
 
 **1.2.2.2** Search engine shall provide recent search history for the registered users.
@@ -203,6 +221,8 @@
 <details>
 <summary> <strong>1.2.3 Recommendation</strong> </summary>
 
+<br/>
+
 **1.2.3.1** The platform shall support a recommendation system.
 
 **1.2.3.2** The platform shall provide labels according to the registered user's skills.
@@ -215,6 +235,8 @@
 <br>
 <details>
 <summary> <strong>1.2.4 Notification </strong> </summary>
+
+<br/>
 
 **1.2.4.1** The system should send notifications to registered users when new conferences have been added.
 
@@ -233,6 +255,8 @@
 <details>
 <summary> <strong>1.2.5 Project/Issue Management System</strong> </summary>
 
+<br/>
+
 **1.2.5.1** For any workspace there shall be three states which are Search for Collaborators State, Ongoing State and Published State.
 
 **1.2.5.2** For public workspace at Ongoing State, the system shall provide an invisible area in the workspace for any related material for the project.
@@ -245,6 +269,8 @@
 <br>
 <details>
 <summary> <strong>1.2.6 Profile Page</strong> </summary>
+
+<br/>
 
 **1.2.6.1** The system shall provide a profile page for all registered users.
 
@@ -270,6 +296,8 @@
 <details>
 <summary> <strong>2.1 Performance & Reliability</strong> </summary>
 
+<br/>
+
 **2.1.1** System shall respond in at most 3 seconds.
 
 **2.1.2** Search shall give result in at most 5 seconds.
@@ -280,6 +308,8 @@
 <br>
 <details>
 <summary> <strong>2.2 Security</strong> </summary>
+
+<br/>
 
 **2.2.1** Passwords shall be encrypted with SHA-256.
 
@@ -293,6 +323,8 @@
 <br>
 <details>
 <summary> <strong>2.3 Portability </strong> </summary>
+
+<br/>
 
 **2.3.1** Mobile Application shall support Android version 7.1.2 or later.
 
@@ -311,6 +343,8 @@
 <details>
 <summary> <strong>2.4 Ethical Issues and Legal Constraints </strong> </summary>
 
+<br/>
+
 **2.4.1** In this application "personal information", "contact information", "copyrighted contents", etc. shall be used according to the rules of [GDPR](https://github.com/bounswe/bounswe2020group7/wiki/GDPR-Research) and [KVKK](https://github.com/bounswe/bounswe2020group7/wiki/GDPR-Research).
 
 **2.4.2** In this project, ethical constraints shall be complied according to [ACM Code of Ethics and Professional Conduct](< https://ethics.acm.org/>) document.
@@ -321,6 +355,8 @@
 <br>
 <details>
 <summary> <strong>2.5 Implementation </strong> </summary>
+
+<br/>
 
 **2.5.1** The application shall be deployable on a remote and manually configurable remote server.
 
