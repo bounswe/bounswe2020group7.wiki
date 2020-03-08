@@ -34,11 +34,11 @@
 
 # 3. Meeting Notes
 
-* All requirements will be reviewed. The requirements that need to be re-classified will be identified and their classification will be corrected. Duplicate requirements will be deleted. To finalize the requirements, another meeting will be held.    
+1. All requirements will be reviewed. The requirements that need to be re-classified will be identified and their classification will be corrected. Duplicate requirements will be deleted. To finalize the requirements, another meeting will be held.    
 
-* Scenarios (and their corresponding mockups) will be split into atomic scenarios.
+2. Scenarios (and their corresponding mockups) will be split into atomic scenarios.
 
-* The definition of "label" in the requirements will be updated. 
+3. The definition of "label" in the requirements will be updated. 
 
 # 4. Action Items
 
