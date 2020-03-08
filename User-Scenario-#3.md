@@ -30,22 +30,30 @@ Germione decides to continue her life in academics and she wants to apply for a 
 * 1.1.1.4 Guests shall be able to see trending projects.
 * 1.1.2.1 Registered users shall be able to login by using their e-mail addresses and passwords, or with their Google accounts.
 * 1.1.2.2 Guests shall provide their account information while registering.
-* 1.1.2.3 Guests shall accept the Terms of Use and Privacy Policy in order to register. 
+* 1.1.2.3 Guests shall accept the Terms of Use and Privacy Policy in order to register.
 * 1.1.3.1 Registered users shall be able to follow public accounts without sending requests.
-* 1.1.3.2 Registered users shall be able to send requests to follow private accounts.
-* 1.1.3.3 Registered Users with private accounts shall be able to accept/reject follow requests.
-* 1.1.5.2 Registered Users shall be able to choose the privacy of their profile.
-* 1.1.5.4 Any user shall be able to access public profile pages.
-* 1.1.5.5 Registered Users shall be able to access private profiles that they are following.
-* 1.1.6.1 Any user shall be able to search only public workspaces, upcoming events, and any profile using keywords.
+* 1.1.3.4 Registered users shall be able to comment & rate Registered users if they worked together in a workspace.
+* 1.1.5.4 A user shall be able to access public profile pages.
+* 1.1.6.1 A user shall be able to search only public workspaces, upcoming events, and any profile using keywords.
 * 1.1.6.2 Users shall be able to do an advanced search on only public workspaces, upcoming events, and any profile by specifying filters.
+* 1.1.6.3 Users shall be able to sort search results according to the sorting criteria.
+* 1.2.1.1 The home page shall have a site map to navigate the users.
 * 1.2.1.2 The home page shall have an activity stream for registered users.
 * 1.2.1.3 The home page shall have date information about upcoming events.
 * 1.2.1.4 The home page shall provide a mechanism that users can use to search.
-* 1.2.2.1 The platform shall support a search engine which can use a set of basic keywords.
-* 1.2.2.2 Search engine shall search content concerning the research area, topic, and scope.
-* 1.2.2.4 Advanced Search part of the search engine shall have filters that can narrow down the search for the user.
-* 1.2.2.5 Search engine shall support semantic search.
-* 1.2.2.7 Search engine shall provide a searching mechanism that can search for workspaces and registered users.
-* 1.2.3.4 Recommendation system shall recommend appropriate Registered Users for the projects which are at the Search for Collaborators State.
+* 1.2.2.1 Search engine shall search content concerning the research area, topic, and scope.
+* 1.2.2.2 Search engine shall provide recent search history for the registered users.
+* 1.2.2.3 Search engine shall support semantic search.
+* 1.2.2.4 Search engine shall list the finding in the following order if the user has no choice: Exact Matches(Decreasing match rate), Semantic Search Matches(Decreasing match rate)
+* 1.2.3.1 The platform shall support a recommendation system.
+* 1.2.3.2 The platform shall provide labels according to the registered user's skills.
+* 1.2.3.3 Recommendation system shall recommend appropriate projects for the interests and technical suitability to Registered Users.
 * 1.2.6.1 The system shall provide a profile page for all registered users.
+
+* 1.2.6.2 The profile page shall provide account information.
+
+* 1.2.6.3 The profile page should be fetched from the users' Google Scholar or ResearchGate account, if Google Scholar or ResearchGate account is provided to the system.
+
+* 1.2.6.4 The profile page shall provide a comments and rating section.
+
+* 1.2.6.5 The profile page shall provide the follower information which is the number of followers, the number of followed users and links to profile pages followers and followed users.
