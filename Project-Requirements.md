@@ -52,12 +52,17 @@
 <details>
 <summary> <strong>1.1 User Requirements</strong> </summary>
 
-#### 1.1.1 Guests
+<ul>
+<details>
+<summary> <strong>1.1.1 Guests</strong> </summary>
 
 * 1.1.1.1 Guests shall be able to register.
 * 1.1.1.2 Guests shall be able to do basic & advanced search with using filters.
 * 1.1.1.3 Guests shall be able to see upcoming events and their details, and project descriptions.
 * 1.1.1.4 Guests shall be able to see trending projects.
+
+</details>
+</ul>
 
 #### 1.1.2 Registration & Login
 
