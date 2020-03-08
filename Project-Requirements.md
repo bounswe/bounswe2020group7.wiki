@@ -157,7 +157,9 @@
 
 ## 2. Non-Functional Requirements
 
-### 2.1 Performance & Reliability
+<ul>
+<details>
+<summary> <strong>2.1 Performance & Reliability</strong> </summary>
 
 * 2.1.1 System shall respond in at most 3 seconds.
 * 2.1.2 Search shall give result in at most 5 seconds.
