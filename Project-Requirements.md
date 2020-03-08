@@ -165,14 +165,20 @@
 * 2.1.2 Search shall give result in at most 5 seconds.
 * 2.1.3 The system should work 7/24 with no more than 1% downtime.
 
-### 2.2 Security
+</details>
+<br>
+<details>
+<summary> <strong>2.2 Security</strong> </summary>
 
 * 2.2.1 Passwords shall be encrypted with SHA-256.
 * 2.2.2 System shall use HTTPS Protocol.
 * 2.2.3 System objects shall be encrypted with MD5.
 * 2.2.4 System shall be backed up to AWS at the end of each day.
 
-### 2.3 Portability
+</details>
+<br>
+<details>
+<summary> <strong>2.3 Portability </strong> </summary>
 
 * 2.3.1 Mobile Application shall support Android version 7.1.2 or later.
 * 2.3.2 Web Application shall support Chrome version 79.0.3945.130 or later.
@@ -181,13 +187,19 @@
 * 2.3.5 Web Application shall support Opera version 66.0.3515.115 or later.
 * 2.3.6 Mobile Browsers shall redirect to the mobile application.
 
-### 2.4 Ethical Issues and Legal Constraints
+</details>
+<br>
+<details>
+<summary> <strong>2.4 Ethical Issues and Legal Constraints </strong> </summary>
 
 * 2.4.1 In this application "personal information", "contact information", "copyrighted contents", etc. shall be used according to the rules of [GDPR](https://github.com/bounswe/bounswe2020group7/wiki/GDPR-Research) and [KVKK](https://github.com/bounswe/bounswe2020group7/wiki/GDPR-Research).
 * 2.4.2 In this project, ethical constraints shall be complied according to [ACM Code of Ethics and Professional Conduct](< https://ethics.acm.org/>) document.
 * 2.4.3 New users should accept the "Terms of Use" and "Privacy Policy" of the platform which are prepared according to relevant regulations.
 
-### 2.5 Implementation
+</details>
+<br>
+<details>
+<summary> <strong>2.5 Implementation </strong> </summary>
 
 * 2.5.1 The application shall be deployable on a remote and manually configurable remote server.
 * 2.5.2 The application should be dockerized.
@@ -195,6 +207,9 @@
 * 2.5.4 The color designs of the platform will be made to improve the experience of color-blind people.
 * 2.5.5 There shall be a web platform and a native Android application that supports the same functionalities.
 * 2.5.6 The implementation of the system should follow [W3C standards](https://www.w3.org/standards/) and [W3C Activity Streams Protocol](https://www.w3.org/TR/activitystreams-core/).
+
+</details>
+</ul>
 
 ## References
 
