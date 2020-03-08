@@ -62,7 +62,9 @@
 * 1.1.1.4 Guests shall be able to see trending projects.
 
 </details>
-</ul>
+<br>
+<details>
+<summary> <strong>1.2 System Requirements </strong> </summary>
 
 #### 1.1.2 Registration & Login
 
@@ -71,6 +73,11 @@
 * 1.1.2.3 Guests shall accept the Terms of Use and Privacy Policy in order to register.
 * 1.1.2.4 Registered users shall be able to restore their password.
 
+</details>
+<br>
+<details>
+<summary> <strong>1.2 System Requirements </strong> </summary>
+
 #### 1.1.3 User Follow & Rating
 
 * 1.1.3.1 Registered users shall be able to follow public accounts without sending requests.
@@ -78,6 +85,11 @@
 * 1.1.3.3 Registered Users with private accounts shall be able to accept/reject follow requests.
 * 1.1.3.4 Registered users shall be able to comment & rate Registered users if they worked together in a workspace.
 * 1.1.3.5 Registered Users shall be able to report Registered Users to the admins.
+
+</details>
+<br>
+<details>
+<summary> <strong>1.2 System Requirements </strong> </summary>
 
 #### 1.1.4 Permissions in Projects
 
@@ -96,6 +108,11 @@
 * 1.1.4.13 Collaborators shall be able to create milestones and add them to the project timeline in the deadline and milestones mechanism.
 * 1.1.4.14 Collaborators shall be able to change the state of the workspace.
 
+</details>
+<br>
+<details>
+<summary> <strong>1.2 System Requirements </strong> </summary>
+
 #### 1.1.5 Profile Management
 
 * 1.1.5.1 Registered Users shall be able to edit their account information.
@@ -105,6 +122,11 @@
 * 1.1.5.5 Registered Users shall be able to access private profiles that they are following.
 * 1.1.5.6 Registered Users shall be able to choose how to receive notifications(via e-mail or the website).
 * 1.1.5.7 Registered Users shall be able to mute all of the notifications.
+
+</details>
+<br>
+<details>
+<summary> <strong>1.2 System Requirements </strong> </summary>
 
 #### 1.1.6 Search
 
@@ -127,21 +149,30 @@
 * 1.2.1.5 The home page shall provide profile recommendations for new people to follow.
 * 1.2.1.6 The home page shall provide workspace recommendations for Registered Users which are at Search for Collaborators State according to the requirements explained in 1.2.4.
 
-#### 1.2.2 Search Engine
+</details>
+<br>
+<details>
+<summary> <strong>1.2.2 Search Engine</strong> </summary>
 
 * 1.2.2.1 Search engine shall search content concerning the research area, topic, and scope.
 * 1.2.2.2 Search engine shall provide recent search history for the registered users.
 * 1.2.2.3 Search engine shall support semantic search.
 * 1.2.2.4 Search engine shall list the finding in the following order if the user has no choice: Exact Matches(Decreasing match rate), Semantic Search Matches(Decreasing match rate)
 
-#### 1.2.3 Recommendation
+</details>
+<br>
+<details>
+<summary> <strong>1.2.3 Recommendation</strong> </summary>
 
 * 1.2.3.1 The platform shall support a recommendation system.
 * 1.2.3.2 The platform shall provide labels according to the registered user's skills.
 * 1.2.3.3 Recommendation system shall recommend appropriate projects for the interests and technical suitability to Registered Users.
 * 1.2.3.4 Recommendation system shall recommend appropriate Registered Users for the projects which are at the Search for Collaborators State.
 
-#### 1.2.4 Notification
+</details>
+<br>
+<details>
+<summary> <strong>1.2.4 Notification </strong> </summary>
 
 * 1.2.4.1 The system should send notifications to registered users when new conferences have been added.
 * 1.2.4.2 The system should send notifications when the registered user has new followers or follow requests.
@@ -150,20 +181,29 @@
 * 1.2.4.5 The system should send notifications to the collaborators of the workspace for any application to the project.
 * 1.2.4.6 The system should send notifications to the collaborators of the workspace when a deadline of any assigned issue is close.
 
-#### 1.2.5 Project/Issue Management System
+</details>
+<br>
+<details>
+<summary> <strong>1.2.5 Project/Issue Management System</strong> </summary>
 
 * 1.2.5.1 For any workspace there shall be three states which are Search for Collaborators State, Ongoing State and Published State.
 * 1.2.5.2 For public workspace at Ongoing State, the system shall provide an invisible area in the workspace for any related material for the project.
 * 1.2.5.3 For private workspace at any state, the workspace shall be invisible.
 * 1.2.5.4 A workspace shall be able to be linked to an upcoming event in the system, and then the project's deadline shall automatically be set as the deadline of that particular upcoming event.
 
-#### 1.2.6 Profile Page
+</details>
+<br>
+<details>
+<summary> <strong>1.2.6 Profile Page</strong> </summary>
 
 * 1.2.6.1 The system shall provide a profile page for all registered users.
 * 1.2.6.2 The profile page shall provide account information.
 * 1.2.6.3 The profile page should be fetched from the users' Google Scholar or ResearchGate account, if Google Scholar or ResearchGate account is provided to the system.
 * 1.2.6.4 The profile page shall provide a comments and rating section.
 * 1.2.6.5 The profile page shall provide the follower information which is the number of followers, the number of followed users and links to profile pages followers and followed users.
+
+</details>
+</ul>
 
 </details>
 </ul>
