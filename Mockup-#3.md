@@ -1,31 +1,28 @@
 * Germonie visits the page and encounters with guest home page
 
-[[https://github.com/bounswe/bounswe2020group7/blob/master/non_project/3/1.jpg]]
+[[https://github.com/bounswe/bounswe2020group7/blob/master/non_project/3/new/1.jpg]]
 
-* She writes the search bar "wave"
+* She writes to the search bar "Telecommunication"
 
-[[https://github.com/bounswe/bounswe2020group7/blob/master/non_project/3/2.jpg]]
+[[https://github.com/bounswe/bounswe2020group7/blob/master/non_project/3/new/2.jpg]]
 
 *  She sees the search results 
 
-[[https://github.com/bounswe/bounswe2020group7/blob/master/non_project/3/3.jpg]]
+[[https://github.com/bounswe/bounswe2020group7/blob/master/non_project/3/new/3.jpg]]
 
-* She clicks the title to see the description 
+* She clicks the name to see his profile
 
-[[https://github.com/bounswe/bounswe2020group7/blob/master/non_project/3/4.jpg]]
+[[https://github.com/bounswe/bounswe2020group7/blob/master/non_project/3/new/4.jpg]]
 
-* The profile page of Parry Hotter is opened 
+* When she clicks the follow button the registration page opens
 
-[[https://github.com/bounswe/bounswe2020group7/blob/master/non_project/3/5.jpg]]
+[[https://github.com/bounswe/bounswe2020group7/blob/master/non_project/3/new/55.jpg]]
 
-* The registration page is opened and she provides her information
+* She provides her information
 
-[[https://github.com/bounswe/bounswe2020group7/blob/master/non_project/3/6.jpg]]
+[[https://github.com/bounswe/bounswe2020group7/blob/master/non_project/3/new/6.jpg]]
 
 * She returns back and begins to follow "Parry Hotter"
 
-[[https://github.com/bounswe/bounswe2020group7/blob/master/non_project/3/7.jpg]]
+[[https://github.com/bounswe/bounswe2020group7/blob/master/non_project/3/new/7.jpg]]
 
-* She clicks "Won Reasley"s profile but since his profile is private, she unable to see his profile page.
-
-[[https://github.com/bounswe/bounswe2020group7/blob/master/non_project/3/8.jpg]]
