@@ -1,4 +1,4 @@
-1. She clicks the profile "Parry Hotter" in search results
+1. She opens the profile page of "Parry Hotter"
 
 [[https://github.com/bounswe/bounswe2020group7/blob/master/non_project/3/new/4.jpg]]
 
