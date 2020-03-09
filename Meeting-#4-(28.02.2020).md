@@ -24,7 +24,7 @@
 
 # 2. Agenda
 
-1. Disgussion will be done about customer meeting that has been done.
+1. Discussion will be done about customer meeting that has been done.
 
 2. Review and title changes in requirements will be done.
 
@@ -32,13 +32,13 @@
 
 4. 3 subgroup for scenarios and mockups will be constructed, and scenarios will be distributed among 3.
 
-5. Mockup preparation style and platform will be disgussed.
+5. Mockup preparation style and platform will be discussed.
 
 # 3. Meeting Notes
 
-* Q&A with customer reviewed and answers were disgussed with other members.
+* Q&A with customer reviewed and answers were disgcussed with other members.
 
-* Hardcopy of Q&A made softcopy. 
+* Hard copy of Q&A made soft copy. 
 
 * Feedback of requirements are reviewed.
 
