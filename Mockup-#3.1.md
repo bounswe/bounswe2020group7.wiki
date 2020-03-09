@@ -1,3 +1,5 @@
+This mockup shows how a user makes an advanced search
+
 1. Germonie visits the page and encounters with guest home page
 
 [[https://github.com/bounswe/bounswe2020group7/blob/master/non_project/3/new/1.jpg]]
