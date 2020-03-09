@@ -18,7 +18,8 @@ ___
 * [**User Scenario #2**](https://github.com/bounswe/bounswe2020group7/wiki/User-Scenario-%232)
   * [Mockup #2](https://github.com/bounswe/bounswe2020group7/wiki/Mockup-%232)
 * [**User Scenario #3**](https://github.com/bounswe/bounswe2020group7/wiki/User-Scenario-%233)
-  * [Mockup #3](https://github.com/bounswe/bounswe2020group7/wiki/Mockup-%233)
+  * [Mockup #3.1](https://github.com/bounswe/bounswe2020group7/wiki/Mockup-%233)
+  * [Mockup #3.2](https://github.com/bounswe/bounswe2020group7/wiki/Mockup-%233.2)
 ___
 
 ## <img src="https://github.com/bounswe/bounswe2020group7/blob/master/non_project/team_cool2.png?raw=true"  width="207" height="30" />
