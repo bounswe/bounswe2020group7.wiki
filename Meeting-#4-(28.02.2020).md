@@ -36,7 +36,7 @@
 
 # 3. Meeting Notes
 
-* Q&A with customer reviewed and answers were disgcussed with other members.
+* Q&A with customer reviewed and answers were discussed with other members.
 
 * Hard copy of Q&A made soft copy. 
 
