@@ -2,7 +2,7 @@
 
 [[https://github.com/bounswe/bounswe2020group7/blob/master/non_project/3/new/4.jpg]]
 
-2. The registration page is opened and she provides her information
+2. To follow him, she decides to open an account. The registration page is opened and she provides her information
 
 [[https://github.com/bounswe/bounswe2020group7/blob/master/non_project/3/new/6.jpg]]
 
