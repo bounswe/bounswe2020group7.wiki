@@ -44,9 +44,7 @@ Three months ago, there have been a new finding about the black holes and Aysin 
 
 1. Then she reviews and uploads her last research about her project to the workspace.
 
-1. She creates issues and assigns others to those issues.
-
-1. She sees who made changes in the project and edits some of them.
+1. She sees the commits in the workspace and edits some of them.
 
 ### Acceptance Criteria
 
