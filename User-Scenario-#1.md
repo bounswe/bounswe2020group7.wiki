@@ -51,16 +51,29 @@ Three months ago, there have been a new finding about the black holes and Aysin 
 ### Acceptance Criteria
 
 1.1.2.1 Registered users shall be able to login by using their e-mail addresses and passwords, or with their Google accounts.
+
 1.1.4.1 Registered users shall be able to create public/private workspace.
+
 1.1.4.2 Registered users shall be able to invite registered users to the workspace at Search for Collaborators State.
+
 1.1.4.6 Registered users shall set the workspace information while creation of the workspace.
+
 1.1.4.7 Collaborators of a workspace shall be able to upload the related materials.
+
 1.1.4.8 Collaborators of a workspace shall be able to edit editable files.
+
 1.1.4.12 Collaborators shall be able to create, close and reopen issues and assign any collaborator.
+
 1.2.1.1 The home page shall have a site map to navigate the users.
+
 1.2.1.2 The home page shall have an activity stream for registered users.
+
 1.2.1.3 The home page shall have date information about upcoming events.
+
 1.2.1.4 The home page shall provide a mechanism that users can use to search.
+
 1.2.1.5 The home page shall provide profile recommendations for new people to follow.
+
 1.2.3.4 Recommendation system shall recommend appropriate Registered Users for the projects which are at the Search for Collaborators State.
+
 1.2.5.4 A workspace shall be able to be linked to an upcoming event in the system, and then the project's deadline shall automatically be set as the deadline of that particular upcoming event.
