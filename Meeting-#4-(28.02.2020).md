@@ -28,7 +28,7 @@
 
 2. Review and title changes in requirements will be done.
 
-3. Disgussion about user scenarios and three short summary will be prepared.
+3. Discussion about user scenarios and three short summary will be prepared.
 
 4. 3 subgroup for scenarios and mockups will be constructed, and scenarios will be distributed among 3.
 
