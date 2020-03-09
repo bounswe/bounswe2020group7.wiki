@@ -18,7 +18,7 @@ ___
 * [**User Scenario #2**](https://github.com/bounswe/bounswe2020group7/wiki/User-Scenario-%232)
   * [Mockup #2](https://github.com/bounswe/bounswe2020group7/wiki/Mockup-%232)
 * [**User Scenario #3**](https://github.com/bounswe/bounswe2020group7/wiki/User-Scenario-%233)
-  * [Mockup #3.1](https://github.com/bounswe/bounswe2020group7/wiki/Mockup-%233)
+  * [Mockup #3.1](https://github.com/bounswe/bounswe2020group7/wiki/Mockup-%233.1)
   * [Mockup #3.2](https://github.com/bounswe/bounswe2020group7/wiki/Mockup-%233.2)
 ___
 
@@ -28,7 +28,7 @@ ___
 * [**Meltem Arslan**](https://github.com/bounswe/bounswe2020group7/wiki/Meltem-Arslan)
 * [**Halil Umut Özdemir**](https://github.com/bounswe/bounswe2020group7/wiki/Halil-Umut-%C3%96zdemir)
 * [**Hasan Ramazan Yurt**](https://github.com/bounswe/bounswe2020group7/wiki/Hasan-Ramazan-Yurt)
-* [**Öykü Yılmaz(Communicator)**](https://github.com/bounswe/bounswe2020group7/wiki/%C3%96yk%C3%BC-Y%C4%B1lmaz)
+* [**Öykü Yılmaz (Communicator)**](https://github.com/bounswe/bounswe2020group7/wiki/%C3%96yk%C3%BC-Y%C4%B1lmaz)
 * [**Ahmet Dadak**](https://github.com/bounswe/bounswe2020group7/wiki/Ahmet-Dadak)
 * [**Kerem Uslular**](https://github.com/bounswe/bounswe2020group7/wiki/Kerem-Uslular)
 * [**Mehmet Temizel**](https://github.com/bounswe/bounswe2020group7/wiki/Mehmet-Temizel)
