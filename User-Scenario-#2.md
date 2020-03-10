@@ -47,13 +47,10 @@
 
 ### Acceptance Criteria
 * (2.3.1) Mobile Application shall support Android version 9 or later.
-* (1.1.1.4) Guests shall be able to see upcoming events and calendar.
 * (1.1.1.2) Guests shall be able to do basic & advanced search.
 * (1.1.6.1) Users shall be able to search projects/papers/profiles using keywords.
 * (1.1.1.3) Guests shall only be able to see search results.
 * (1.1.1.1) Guests shall be able to enter the login & registration page.
 * (1.1.2.5) Registered Users shall be able to login by providing his/her e-mail and password.
-* (1.1.4.3) Registered users shall be able to apply to the public workspaced projects at Search for Collaborators State.
-* (1.1.6.2) Users shall be able to do an advanced search on projects/papers/profiles by specifying filters.
-* (1.2.1.1) The system shall provide information about upcoming events.
+* (1.1.4.3) Registered users shall be able to apply to the public projects that are in Search for Collaborators State.
 * (1.2.5.7) The system should send notifications to the team of the project for any application to the project.
