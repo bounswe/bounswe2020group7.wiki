@@ -36,7 +36,7 @@
 
 7. Having read the details of the project, he feels excited that there exists a project same as his dream project, he decides to contribute to the project.
 8. He sees that workspace is in Search for Collaborators State, so he is able to apply to workspace.
-9. He clicks to apply project/paper button, and fills the necessary fields to be accepted to workspace.
+9. He clicks the "Send Collaboration Request" button, and fills the necessary fields to be accepted to project.
 10. He leaves the app.
 
 ##### Scenario 3
