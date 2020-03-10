@@ -21,34 +21,33 @@
 * Atakan has an account on system because he also had some "dream projects" before.
 * He uses mobile application of AC platform and he uses Android tablet with Android version 9.
 
-### Scenario
+### Scenarios
 
-1. Atakan installs and opens the Android application.
-1. He is welcomed with "login or signup" popup message.
-1. He clicks to "close popup" button and continues with home page.
-1. He clicks to search button and enters his dream project's keywords.
+##### Scenario 1
+1. Atakan opens the Android application.
+1. He clicks on the search bar and enters his dream project's keywords and clicks on the search button.
 1. He sees that there are some projects that are matched.
-1. He tries to inspect the projects but app will not let him enter projects.
+1. He tries to inspect the first project but app will not let him see the details of that project because he is not logged in yet.
 1. He clicks to login button and using his credentials logins to system.
-1. He goes to the same project using search and inspects that project.
-1. After realizing that there exists a project same as his dream project, he decides to at least contribute to the project.
-1. He sees that workspace is in Search for Collaborators State, then he wants to apply to workspace.
+1. He gets redirected to that project and inspects it.
+
+##### Scenario 2
+1. Having read the details of the project, he feels excited that there exists a project same as his dream project, he decides to contribute to the project.
+1. He sees that workspace is in Search for Collaborators State, so he is able to apply to workspace.
 1. He clicks to apply project/paper button, and fills the necessary fields to be accepted to workspace.
 1. He leaves the app.
+
+##### Scenario 3
 1. After some time, he gets a notification from app and realizes that he is accepted to workspace.
 1. He is very happy because he will a part of his "dream project" this time.
 
-
-
-
 ### Acceptance Criteria
-
 * (2.3.1) Mobile Application shall support Android version 9 or later.
-* (1.1.1.1) Guests shall be able to enter the login & registration page.
-* (1.1.1.2) Guests shall be able to do basic & advanced search.
 * (1.1.1.4) Guests shall be able to see upcoming events and calendar.
+* (1.1.1.2) Guests shall be able to do basic & advanced search.
 * (1.1.6.1) Users shall be able to search projects/papers/profiles using keywords.
 * (1.1.1.3) Guests shall only be able to see search results.
+* (1.1.1.1) Guests shall be able to enter the login & registration page.
 * (1.1.2.5) Registered Users shall be able to login by providing his/her e-mail and password.
 * (1.1.4.3) Registered users shall be able to apply to the public workspaced projects at Search for Collaborators State.
 * (1.1.6.2) Users shall be able to do an advanced search on projects/papers/profiles by specifying filters.
