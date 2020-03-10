@@ -25,21 +25,21 @@
 
 ##### Scenario 1
 1. Atakan opens the Android application.
-1. He clicks on the search bar and enters his dream project's keywords and clicks on the search button.
-1. He sees that there are some projects that are matched.
-1. He tries to inspect the first project but app will not let him see the details of that project because he is not logged in yet.
-1. He clicks to login button and using his credentials logins to system.
-1. He gets redirected to that project and inspects it.
+2. He clicks on the search bar and enters his dream project's keywords and clicks on the search button.
+3. He sees that there are some projects that are matched.
+4. He tries to inspect the first project but app will not let him see the details of that project because he is not logged in yet.
+5. He clicks to login button and using his credentials logins to system.
+6. He gets redirected to that project and inspects it.
 
 ##### Scenario 2
-1. Having read the details of the project, he feels excited that there exists a project same as his dream project, he decides to contribute to the project.
-1. He sees that workspace is in Search for Collaborators State, so he is able to apply to workspace.
-1. He clicks to apply project/paper button, and fills the necessary fields to be accepted to workspace.
-1. He leaves the app.
+7. Having read the details of the project, he feels excited that there exists a project same as his dream project, he decides to contribute to the project.
+8. He sees that workspace is in Search for Collaborators State, so he is able to apply to workspace.
+9. He clicks to apply project/paper button, and fills the necessary fields to be accepted to workspace.
+10. He leaves the app.
 
 ##### Scenario 3
-1. After some time, he gets a notification from app and realizes that he is accepted to workspace.
-1. He is very happy because he will a part of his "dream project" this time.
+11. After some time, he gets a notification from app and realizes that he is accepted to workspace.
+12. He is very happy because he will a part of his "dream project" this time.
 
 ### Acceptance Criteria
 * (2.3.1) Mobile Application shall support Android version 9 or later.
