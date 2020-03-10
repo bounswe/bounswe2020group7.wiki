@@ -1,4 +1,4 @@
-(Continuation of Scenario 2, namely has sent a collaboration request to a project they are interested in)
+(Continuation of Scenario 2.2, namely has sent a collaboration request to a project they are interested in)
 
 11. After some time, he gets a notification from app and realizes that he is accepted to workspace.
 
