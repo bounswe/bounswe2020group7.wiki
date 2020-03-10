@@ -53,7 +53,4 @@
 * (1.1.6.3) Users shall be able to sort search results according to the sorting criteria.
 * (1.1.2.1) Registered users shall be able to login by using their e-mail addresses and passwords, or with their Google accounts.
 * (1.1.4.3) Registered users shall be able to apply to the public workspaces at Search for Collaborators State.
-* (1.1.6.1) Users shall be able to search projects/papers/profiles using keywords.
-* (1.1.1.1) Guests shall be able to enter the login & registration page.
-* (1.1.4.3) Registered users shall be able to apply to the public projects that are in Search for Collaborators State.
 * (1.2.4.4) The system should send notifications to the registered user when he/she gets accepted from a project.
