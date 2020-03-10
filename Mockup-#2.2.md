@@ -1,4 +1,4 @@
-(Continuation of Scenario 1, namely the user is already logged in and inspecting the page of a project)
+(Continuation of Scenario 2.1, namely the user is already logged in and inspecting the page of a project)
 
 7. Having read the details of the project, he feels excited that there exists a project same as his dream project, he decides to contribute to the project.
 8. He sees that workspace is in Search for Collaborators State, so he is able to apply to workspace.
