@@ -21,3 +21,11 @@
 6. He gets redirected to that project and inspects it.
 
 ![](https://raw.githubusercontent.com/bounswe/bounswe2020group7/master/non_project/Mockup_2/6.png)
+
+### Acceptance Criteria
+* (2.3.1) Mobile Application shall support Android version 7.1.2 or later.
+* (1.1.1.2) Guests shall be able to do basic & advanced search with using filters.
+* (1.1.6.1) A user shall be able to search only public workspaces, upcoming events, and any profile using keywords.
+* (1.1.1.3) Guests shall be able to see upcoming events and their details, and project descriptions.
+* (1.1.6.3) Users shall be able to sort search results according to the sorting criteria.
+* (1.1.2.1) Registered users shall be able to login by using their e-mail addresses and passwords, or with their Google accounts.
