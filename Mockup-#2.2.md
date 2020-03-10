@@ -10,3 +10,6 @@
 ![](https://raw.githubusercontent.com/bounswe/bounswe2020group7/master/non_project/Mockup_2/7.png)
 
 10. He leaves the app.
+
+### Acceptance Criteria
+* (1.1.4.3) Registered users shall be able to apply to the public workspaces at Search for Collaborators State.
