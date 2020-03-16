@@ -23,6 +23,9 @@ ___
   * [Mockup #3.1](https://github.com/bounswe/bounswe2020group7/wiki/Mockup-%233.1)
   * [Mockup #3.2](https://github.com/bounswe/bounswe2020group7/wiki/Mockup-%233.2)
   * [Mockup #3.3](https://github.com/bounswe/bounswe2020group7/wiki/Mockup-%233.3)
+* [**Use Case Diagrams**](https://github.com/bounswe/bounswe2020group7/wiki/Use-Case-Diagrams)
+* [**Class Diagrams**](https://github.com/bounswe/bounswe2020group7/wiki/Class-Diagrams)
+* [**Sequence Diagrams**](https://github.com/bounswe/bounswe2020group7/wiki/Sequence-Diagrams)
 ___
 
 ## <img src="https://github.com/bounswe/bounswe2020group7/blob/master/non_project/team_cool2.png?raw=true"  width="207" height="30" />
@@ -41,6 +44,7 @@ ___
 ___
 
 ## <img src="https://github.com/bounswe/bounswe2020group7/blob/master/non_project/meet_cool2.png?raw=true"  width="207" height="30" />
+* [**Meeting #6 (12.03.2020)**](https://github.com/bounswe/bounswe2020group7/wiki/Meeting-%236-(12.03.2020))
 * [**Meeting #5 (05.03.2020)**](https://github.com/bounswe/bounswe2020group7/wiki/Meeting-%235-(05.03.2020))
 * [**Meeting #4 (28.02.2020)**](https://github.com/bounswe/bounswe2020group7/wiki/Meeting-%234-(28.02.2020))
 * [**Customer Meeting #1 (28.02.2020)**](https://github.com/bounswe/bounswe2020group7/wiki/Customer-Meeting-%231-(28.02.2020))
