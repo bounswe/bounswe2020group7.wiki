@@ -13,13 +13,13 @@ ___
 ## <img src="https://github.com/bounswe/bounswe2020group7/blob/master/non_project/cooltext351151958871120.gif?raw=true"  width="121" height="35" />
 
 * [**Requirements**](https://github.com/bounswe/bounswe2020group7/wiki/Project-Requirements)
-* [**Workspace Creation**](https://github.com/bounswe/bounswe2020group7/wiki/Workspace-Creation-Scenario)
+* [**Workspace Creation Scenario**](https://github.com/bounswe/bounswe2020group7/wiki/Workspace-Creation-Scenario)
   * [Mockup](https://github.com/bounswe/bounswe2020group7/wiki/Mock-Up-of-Workspace-Creation)
-* [**Application to a Workspace**](https://github.com/bounswe/bounswe2020group7/wiki/Application-to-a-Workspace-Scenario)
+* [**Application to a Workspace Scenario**](https://github.com/bounswe/bounswe2020group7/wiki/Application-to-a-Workspace-Scenario)
   * [Mockup #1](https://github.com/bounswe/bounswe2020group7/wiki/Mockup-of-Application-to-a-Workspace-1)
   * [Mockup #2](https://github.com/bounswe/bounswe2020group7/wiki/Mockup-of-Application-to-a-Workspace-2)
   * [Mockup #3](https://github.com/bounswe/bounswe2020group7/wiki/Mockup-of-Application-to-a-Workspace-3)
-* [**Follow Mechanism**](https://github.com/bounswe/bounswe2020group7/wiki/Follow-Mechanism-Scenario)
+* [**Follow Mechanism Scenario**](https://github.com/bounswe/bounswe2020group7/wiki/Follow-Mechanism-Scenario)
   * [Mockup #1](https://github.com/bounswe/bounswe2020group7/wiki/Mockup-of-Follow-Mechanism-1)
   * [Mockup #2](https://github.com/bounswe/bounswe2020group7/wiki/Mockup-of-Follow-Mechanism-2)
   * [Mockup #3](https://github.com/bounswe/bounswe2020group7/wiki/Mockup-of-Follow-Mechanism-3)
