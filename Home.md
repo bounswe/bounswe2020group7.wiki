@@ -46,7 +46,7 @@ ___
 * [**Customer Meeting #1 (28.02.2020)**](https://github.com/bounswe/bounswe2020group7/wiki/Customer-Meeting-%231-(28.02.2020))
 * [**Meeting #4 (28.02.2020)**](https://github.com/bounswe/bounswe2020group7/wiki/Meeting-%234-(28.02.2020))
 * [**Meeting #5 (05.03.2020)**](https://github.com/bounswe/bounswe2020group7/wiki/Meeting-%235-(05.03.2020))
-
+* [**Meeting #6 (12.03.2020)**](https://github.com/bounswe/bounswe2020group7/wiki/Meeting-%236-(12.03.2020))
 
 
 ___
