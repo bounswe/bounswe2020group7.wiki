@@ -82,7 +82,7 @@
 
 **1.1.2.2** Users shall be able to login by using their  Google accounts.
 
-**1.1.2.3** Users shall be able to reser their password if they ever forget it.
+**1.1.2.3** Users shall be able to reset their password if they ever forget it.
 
 </details>
 <br>
