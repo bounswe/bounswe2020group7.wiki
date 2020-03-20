@@ -166,11 +166,11 @@
 
 <br/>
 
-**1.1.6.1** A user shall be able to search only public workspaces, upcoming events, and users using keywords.
+**1.1.6.1** A user and a guest shall be able to search only public workspaces, upcoming events, and users using keywords.
 
-**1.1.6.2** Users shall be able to do an advanced search on only public workspaces, upcoming events, and any profile by specifying filters such as founder of the project, starting date, submission deadline, research area/topic and labels.
+**1.1.6.2** Users and guests shall be able to do an advanced search on only public workspaces, upcoming events, and any profile by specifying filters such as founder of the project, starting date, submission deadline, research area/topic and labels.
 
-**1.1.6.3** Users shall be able to sort search results according to the sorting criteria as date, and number of collobarators needed.
+**1.1.6.3** Users and guests shall be able to sort search results according to the sorting criteria as date, and number of collobarators needed.
 
 **1.1.6.4** Users shall be able to inspect only the public projects in any state that they searched.
 
