@@ -59,7 +59,7 @@
 
 <br/>
 
-**1.1.1.1** Guests shall be able to register by providing account information which includes name, surname, e-mail, affilities, profile photo, research, optionally ResearchGate and Google Scholar accounts.
+**1.1.1.1** Guests shall be able to register by providing account information which includes name, surname, e-mail, and optionally affinities, profile photo, past research, ResearchGate, and Google Scholar accounts.
 
 **1.1.1.2** Guests shall be able to register by using their Google accounts.
 
