@@ -16,35 +16,37 @@
 
 **8. Guest:** An unregistered person who uses the application.
 
-**9. Invisible:** Any user and guest (excluding the collaborators of the workspace) doesn't monitor the contents of the workspace.
+**9. Issue:** The Issue is a way to track ideas about the project. An issue will have a start item and items which will follow this item. In any item, there will be a sender user, a title and a description. Also, all of the issues will include a creator user, a deadline and an assignee list.
 
-**10. Label:** State of the Project, research field of the project, related keywords about the workspace.
+**10. Invisible:** Any user and guest (excluding the collaborators of the workspace) don't monitor the contents of the workspace.
 
-**11. Ongoing State:** It is the second of the three states of a project. This is the development phase of the project. After finding enough collaborators, the project will go to the second state which is the Ongoing State.
+**11. Label:** State of the Project, research field of the project, related keywords about the workspace.
 
-**12. Published State:** It is the last stage of a project. After milestones are completed with the request of owners of the project, the project will go to Published State.
+**12. Ongoing State:** It is the second of the three states of a project. This is the development phase of the project. After finding enough collaborators, the project will go to the second state which is the Ongoing State.
 
-**13. User:** A user who is registered to the system.
+**13. Published State:** It is the last stage of a project. After milestones are completed with the request of owners of the project, the project will go to Published State.
 
-**14. Search for Collaborators State:**  It is the first of the three states of a project. In this state, the founder of the project waits for requests from other Users and sends invitations to Users.
+**14. User:** A user who is registered to the system.
 
-**15. Semantic Search:** Semantic search is a data searching technique in which a search query aims to not only find keywords but to determine the intent and contextual meaning of the words a person is using for search.
+**15. Search for Collaborators State:**  It is the first of the three states of a project. In this state, the founder of the project waits for requests from other Users and sends invitations to Users.
 
-**16. Sorting Criteria:** Date, number of collobarators needed.
+**16. Semantic Search:** Semantic search is a data searching technique in which a search query aims to not only find keywords but to determine the intent and contextual meaning of the words a person is using for search.
 
-**17. Terms of Use:** The legal agreements between a service provider and a person who wants to use that service.
+**17. Sorting Criteria:** Date, number of collobarators needed.
 
-**18. Trending Projects:** Mostly viewed projects in the platform.
+**18. Terms of Use:** The legal agreements between a service provider and a person who wants to use that service.
 
-**19. Upcoming Event:** Upcoming Conferences, Journal Special Issues, Submission Deadlines and CFP (call for papers) documents.
+**19. Trending Projects:** Mostly viewed projects in the platform.
 
-**20. Visible:** Any user inspects the contents of the workspace.
+**20. Upcoming Event:** Upcoming Conferences, Journal Special Issues, Submission Deadlines and CFP (call for papers) documents.
 
-**21. Workspace:** A storage area for a group of users to develop their project/paper proposal collaboratively.
+**21. Visible:** Any user inspects the contents of the workspace.
 
-**22. Workspace Information:** Long & short description, title, labels, related upcoming events, number of collobarotors needed.
+**22. Workspace:** A storage area for a group of users to develop their project/paper proposal collaboratively.
 
-**23. Workspace Related Materials:** Editable files, plots, PDF files.
+**23. Workspace Information:** Long & short description, title, labels, related upcoming events, number of collaborators needed.
+
+**24. Workspace Related Materials:** Editable files, plots, PDF files.
 
 ## 1 Functional Requirements
 
@@ -130,7 +132,7 @@
 
 **1.1.4.11** Collaborators shall be able to leave the workspace.
 
-**1.1.4.12** Collaborators shall be able to create, close and reopen issues and assign any collaborator.
+**1.1.4.12** Collaborators shall be able to create, close and reopen issues and assign any collaborator.The definition of the issue can be found under the Glossary part. 
 
 **1.1.4.13** Collaborators shall be able to create milestones and add them to the project timeline.
 
@@ -250,7 +252,7 @@
 
 **1.2.4.5** The system should send notifications to the collaborators of the workspace when any request is sent to that workspace.
 
-**1.2.4.6** The system should send notifications to the collaborators of the workspace when a deadline of any assigned issue is close.
+**1.2.4.6** The system should send notifications to the collaborators of the workspace when a deadline for any assigned issue is close.
 
 </details>
 <br>
