@@ -1,6 +1,6 @@
 ## Glossary
 
-**1. Account Information:** Name, surname, e-mail, affilities, profile photo, research, optionally ResearchGate and Google Scholar accounts.
+**1. Account Information:** Name, surname, e-mail and affinities are necessary information. Profile photo, research, ResearchGate, and Google Scholar accounts are optional information.
 
 **2. Activity Stream:** All activities of followed users.(State changes of their workspaces, a update in the users' workspaces)
 
