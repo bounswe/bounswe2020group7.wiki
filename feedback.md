@@ -6,7 +6,7 @@ Registration part is moved under the guest part.
 
 •	I think instead of “registered users”, we can just refer them as “users” since there are “guests” and “users”, still they are different concepts. You can define “users” as the one that is registered to the system in the glossary part.
 
-Done
+Actually, we use "users" to refer both "guests" and "registered users". We changed "registered users" to "users" and "users" to "guests and users" to give same meaning in the document.
 
 •	1.1.2.1 can be decomposed into two separate requirements (one is for created account, one is for Google account) 
 
@@ -30,7 +30,7 @@ Only added ‘rate users that are collaborated with’ because users cannot comm
 
 •	In 1.1.4, some functionalities can be done only by the creator of the project/post. Therefore, writing the requirements as “registered users shall be able to…” does not fit well. Instead, we can express the main idea as “The project owner” or something like that. 
 
-Again, in the customer meeting we decided that every collaborator have the same abilities in a workspace.
+Again, in the customer meeting we decided that every collaborator have the same abilities in a workspace. 
 
 •	1.1.4.3 — instead of applying, “sending a request for collaboration” may be better. 
 
@@ -66,7 +66,7 @@ done
 
 •	1.1.4.12 — issue is a specific terminology, you need to provide a detailed information about what an issue is. 
 
-?????
+We add a explenation of Issue in the Glossary part(9th item). And we refer this part in the requirement to explain what an issue is. 
 
 •	1.1.4.13 — “… in the deadline and milestones mechanism.” part is a design issue, you can delete it. 
 
@@ -130,15 +130,15 @@ Deleted
 
 •	In general, the system should have a tag mechanism to enhance the recommendation, searching and related functionalities. You need to add related set of requirements about the tags. 
 
-Should be checked 1.2.2.4
+???????????? I think we can make more explanation about what a tag is
 
-•	1.2.3.1 — “provide” instead of “support”. 
+•	1.2.3.1 — “provide” instead of “support”.
 
 Done
 
 •	I did not understand the requirement 1.2.3.2, what is label, what is it used for?
 
-??????????????
+?????????????? Definition of the label can be found under the glossary. But I think we can maek more explanation.
 
 •	1.2.4.2, 1.2.4.3 — “shall” is better for this req. 
 
