@@ -1,23 +1,3 @@
-Skip to content
-Search or jump to…
-
-Pull requests
-Issues
-Marketplace
-Explore
- 
-@oykuyilmaz1 
-bounswe
-/
-bounswe2020group7
-10
-110
- Code Issues 5 Pull requests 0 Actions Projects 0 Wiki Security Insights Settings
-Editing Project Requirements
-Project Requirements
- 
-    
-Edit mode: 
 ## Glossary
 
 **1. Account Information:** Name, surname, e-mail, affilities, profile photo, research, optionally ResearchGate and Google Scholar accounts.
@@ -397,17 +377,3 @@ Edit mode:
 
 * <https://en.wikipedia.org/wiki/Privacy_policy>
 * <https://en.wikipedia.org/wiki/Terms_of_service>
-Edit message
-Write a small message here explaining this change. (Optional)
-© 2020 GitHub, Inc.
-Terms
-Privacy
-Security
-Status
-Help
-Contact GitHub
-Pricing
-API
-Training
-Blog
-About
