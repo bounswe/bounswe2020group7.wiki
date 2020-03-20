@@ -145,7 +145,7 @@
 
 <br/>
 
-**1.1.5.1** Users shall be able to edit their account information which includes name, surname, e-mail, affilities, profile photo, research, optionally ResearchGate and Google Scholar accounts.
+**1.1.5.1** Users shall be able to edit their account information which includes name, surname, e-mail, affinities, profile photo, research, ResearchGate and Google Scholar accounts.
 
 **1.1.5.2** Users shall be able to set their profiles as either public or private.
 
