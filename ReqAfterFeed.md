@@ -78,7 +78,7 @@
 
 <br/>
 
-**1.1.2.1** Users shall be able to login by using their e-mail addresses and passwords, or with their Google accounts.
+**1.1.2.1** Users shall be able to login by using their e-mail addresses and passwords.
 
 **1.1.2.2** Users shall be able to login by using their  Google accounts.
 
