@@ -155,9 +155,7 @@
 
 **1.1.5.5** Users shall be able to view private profiles that they are following.
 
-**1.1.5.6** Users shall be able to choose how to receive notifications.
-
-**1.1.5.7** Users shall be able to mute all of the notifications.
+**1.1.5.6** Users shall be able to mute all of the notifications.
 
 </details>
 <br>
