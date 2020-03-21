@@ -90,7 +90,7 @@ okay
 
 •	In general, what kind of information is provided in a profile page? Is a profile page of any user is the same with my own profile page? For example, can I see the followers list of another user?
 
-???
+??? tried to do bu not accomplished i think
 
 •	1.1.6.1, instead of “any profile”, you can write it as “user”. 
 
@@ -102,7 +102,7 @@ Done
 
 •	1.1.6.1 and 1.1.6.4 — are they referring the same thing, or contradict with each other? I am confused :) I think 1.1.6.4 is for viewing the details of a project after searching it or browsing. If that so, it should not be written under the req heading of “search”. 
 
-??????
+Done
 
 •	1.2.1.1 — what is a site map? Should it be in the home page? I think it would be better to write the system requirements as “system shall provide a site map…”. Same can be applied to the remaining. 
 
@@ -114,12 +114,11 @@ Done
 
 •	1.2.1.4, the search mechanism can be accessed from anywhere, not just through the home page. 
 
-??????????????????????????????????????
+Done
 
 •	As stated for a similar case, “recommendation of the new users to follow” is not a mechanism provided by home page, it is a mechanism of the system itself. 
 
-?????????????????????????????
-
+Done
 •	1.2.2.3 can be rewritten as “system shall support searching for semantically related content”.  
 
 Done
@@ -167,8 +166,7 @@ Done
 
 •	1.2.5.4 , the first part is more like a user req as “users shall be able to link the workspace to an upcoming event”. The rest of this req can be deleted… 
 
-????
-
+Done
 •	1.2.6.1 is not necessary I think. 
 
 Done
@@ -187,6 +185,6 @@ Done
 
 •	Is there any “requirements of the project” part? For example, I am creating project that would specify the requirements or tasks that should be accomplished. Besides, I may also distribute them among the collaborators so that I can keep track of the progress (which is I think done through the milestone within your system)
 
-????
+Check for 1.2.1.7, not sure
 
 
