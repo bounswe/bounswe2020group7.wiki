@@ -82,7 +82,7 @@
 
 **1.1.2.1** Users shall be able to login by using their e-mail addresses and passwords.
 
-**1.1.2.2** Users shall be able to login by using their  Google accounts.
+**1.1.2.2** Users shall be able to login by using their Google accounts.
 
 **1.1.2.3** Users shall be able to reset their password if they ever forget it.
 
@@ -138,6 +138,8 @@
 
 **1.1.4.14** Collaborators shall be able to change the state of the workspace.
 
+**1.1.4.15** Collaborators shall be able to be link the workspace to an upcoming event in the system.
+
 </details>
 <br>
 <details>
@@ -157,6 +159,8 @@
 
 **1.1.5.6** Users shall be able to mute all of the notifications.
 
+**1.1.5.7** Users shall be able to view sections as followers, comments, ratings, photo, name and e-mail in a profile.
+
 </details>
 <br>
 <details>
@@ -164,13 +168,11 @@
 
 <br/>
 
-**1.1.6.1** A user and a guest shall be able to search only public workspaces, upcoming events, and users using keywords.
+**1.1.6.1** A user and a guest shall be able to search public workspaces, upcoming events, and users using keywords.
 
 **1.1.6.2** Users and guests shall be able to do an advanced search on only public workspaces, upcoming events, and any profile by specifying filters such as founder of the project, starting date, submission deadline, research area/topic and labels.
 
 **1.1.6.3** Users and guests shall be able to sort search results according to the sorting criteria as date, and number of collobarators needed.
-
-**1.1.6.4** Users shall be able to inspect only the public projects in any state that they searched.
 
 </details>
 </ul>
@@ -187,7 +189,7 @@
 
 <ul>
 <details>
-<summary> <strong>1.2.1 Home Page</strong> </summary>
+<summary> <strong>1.2.1 Home Page & System</strong> </summary>
 
 <br/>
 
@@ -197,11 +199,13 @@
 
 **1.2.1.3** The home page shall have date information about upcoming events.
 
-**1.2.1.4** The home page shall provide a mechanism that users can use to search.
+**1.2.1.4** System shall provide a mechanism that users can use to search.
 
-**1.2.1.5** The home page shall provide profile recommendations for new people to follow.
+**1.2.1.5** System shall provide profile recommendations for new people to follow.
 
 **1.2.1.6** The home page shall provide workspace recommendations for Users which are at Search for Collaborators State according to the requirements explained in 1.2.4.
+
+**1.2.1.7** System shall provide a requirement management system that will help collaborators to distribute work power.
 
 </details>
 <br>
@@ -227,7 +231,7 @@
 
 **1.2.3.1** The platform shall support a recommendation system.
 
-**1.2.3.2** The platform shall provide labels according to the user's skills.
+**1.2.3.2** The platform shall provide definitive labels according to the user's skills.
 
 **1.2.3.3** Recommendation system shall recommend appropriate projects for the interests and technical suitability to Users.
 
@@ -264,8 +268,6 @@
 **1.2.5.2** System shall provide a functionality for collaborators to share materials such as PDF files, plots etc. in the workspace.
 
 **1.2.5.3** System shall prevent users who do not collaborate to access private workspaces
-
-**1.2.5.4** A workspace shall be able to be linked to an upcoming event in the system, and then the project's deadline shall automatically be set as the deadline of that particular upcoming event.
 
 </details>
 <br>
