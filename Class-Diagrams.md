@@ -1,1 +1,2 @@
-creat
+This diagram can be also found [here](https://www.lucidchart.com/invitations/accept/f2175120-e518-4172-a4db-928be8fd37a7) on Lucidchart. 
+![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/Usecase/Class_Diagram.png)
