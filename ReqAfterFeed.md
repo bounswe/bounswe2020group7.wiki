@@ -8,7 +8,7 @@
 
 **4. Collaborator:** Any user working on the same workspace.
 
-**5. Deadline and Milestone Mechanism:** A mechanism to add deadlines for some tasks of the workspace on a timeline.
+**5. Deadline and Milestone Mechanism:** A mechanism to add deadlines for some tasks of the workspace on a timeline. This also helps users to distribute reqiurements among the collaborators so that they can keep track of the progress.
 
 **6. Editable Files:** Markdown files(.md), any code file(.c,.py,.cpp,.java,.js,.m), txt files, .tex files, etc.
 
@@ -134,7 +134,7 @@
 
 **1.1.4.12** Collaborators shall be able to create, close and reopen issues and assign any collaborator.The definition of the issue can be found under the Glossary part. 
 
-**1.1.4.13** Collaborators shall be able to create milestones and add them to the project timeline.
+**1.1.4.13** Collaborators shall be able to create milestones and add them to the project timeline to distribute requirements and tasks, and also to keep track of the progress.
 
 **1.1.4.14** Collaborators shall be able to change the state of the workspace.
 
@@ -205,7 +205,6 @@
 
 **1.2.1.6** The home page shall provide workspace recommendations for Users which are at Search for Collaborators State according to the requirements explained in 1.2.4.
 
-**1.2.1.7** System shall provide a requirement management system that will help collaborators to distribute work power.
 
 </details>
 <br>
@@ -252,11 +251,11 @@
 
 **1.2.4.3** The system shall send notifications when a user gets a new comment or rating.
 
-**1.2.4.4** The system should send notifications to the user when he/she gets accepted from a project.
+**1.2.4.4** The system should send notifications to the user when he/she gets accepted for collaboration from a project.
 
-**1.2.4.5** The system should send notifications to the collaborators of the workspace when any request is sent to that workspace.
+**1.2.4.5** The system should send notifications to the collaborators of the workspace when any application for collaboration request is sent to that workspace.
 
-**1.2.4.6** The system should send notifications to the collaborators of the workspace when a deadline for any assigned issue is close.
+**1.2.4.6** The system should send notifications to the collaborators of the workspace when a deadline for any assigned issue is closed.
 
 </details>
 <br>
