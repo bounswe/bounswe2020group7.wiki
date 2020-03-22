@@ -20,7 +20,7 @@
 
 **10. Invisible:** Any user and guest (excluding the collaborators of the workspace) don't monitor the contents of the workspace.
 
-**11. Label:** State of the Project, research field of the project, related keywords about the workspace.
+**11. Label:**  Related keywords about the workspace indicating the contents of the workspace. Users can search the related keywords, and find related the posts with regards to these labels. E.g. State of the Project, research field of the project, difficulty.
 
 **12. Ongoing State:** It is the second of the three states of a project. This is the development phase of the project. After finding enough collaborators, the project will go to the second state which is the Ongoing State.
 
@@ -189,7 +189,7 @@
 
 <ul>
 <details>
-<summary> <strong>1.2.1 Home Page & System</strong> </summary>
+<summary> <strong>1.2.1 System </strong> </summary>
 
 <br/>
 
@@ -197,9 +197,9 @@
 
 **1.2.1.2** System shall provide the activities of the users that are followed or in collaboration as a stream in the home page.
 
-**1.2.1.3** The home page shall have date information about upcoming events.
+**1.2.1.3** System shall provide date information about upcoming events.
 
-**1.2.1.4** System shall provide a mechanism that users can use to search.
+
 
 **1.2.1.5** System shall provide profile recommendations for new people to follow.
 
@@ -214,13 +214,15 @@
 
 <br/>
 
-**1.2.2.1** Search engine shall search content concerning the research area, topic, and scope.
+**1.2.2.1** System shall provide a mechanism that users can use to search.
 
-**1.2.2.2** Search engine shall provide recent search history for the users.
+**1.2.2.2** Search engine shall search content concerning the research area, topic, and scope.
 
-**1.2.2.3** System shall support searching for semantically related content.
+**1.2.2.3** Search engine shall provide recent search history for the users.
 
-**1.2.2.4** System should have a tag mechanism to enhance the recommendation, searching and related functionalities.
+**1.2.2.4** System shall support searching for semantically related content.
+
+**1.2.2.5** System should have a tag mechanism to enhance the recommendation, searching and related functionalities.
 
 </details>
 <br>
