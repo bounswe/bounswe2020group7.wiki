@@ -40,9 +40,9 @@ Done
 
 All collaborators can do that as we discussed in the customer meeting
 
-******•	1.1.4.6 — what is the “workspace information”? You should provide more detailed information******
+•	1.1.4.6 — what is the “workspace information”? You should provide more detailed information
 
-******Detailed information can be found in our glossary.******
+Detailed information can be found in our glossary. But we added the description to requirements too.
 
 •	1.1.4.6 — instead of “while”, “during the project creation phase” could be written. 
 
@@ -66,7 +66,7 @@ done
 
 •	1.1.4.12 — issue is a specific terminology, you need to provide a detailed information about what an issue is. 
 
-**We add a explenation of Issue in the Glossary part(9th item). And we refer this part in the requirement to explain what an issue is. **
+We added an explanation of Issue in the Glossary part(9th item). And we refer this part in the requirement to explain what an issue is.
 
 •	1.1.4.13 — “… in the deadline and milestones mechanism.” part is a design issue, you can delete it. 
 
