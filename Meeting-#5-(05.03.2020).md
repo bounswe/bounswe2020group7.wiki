@@ -50,4 +50,4 @@
 | 4 | Burak Ömür - Kerem Uslular - Ertuğrul Bülbül - Alperen Divriklioğlu | Split the second scenario into smaller pieces and update the mockups accordingly.  | 07.03.2020 23.59 |
 | 5 | Mehmet Temizel - Ahmet Dadak - Meltem Arslan | Split the third scenario into smaller pieces and update the mockups accordingly. | 07.03.2020 23.59 |
 
-![](C:\Users\Oyku\Desktop\19_20_spring\Cmpe352\Week3\meetingnotes)
+![meetingnotes](https://user-images.githubusercontent.com/54734583/77248649-1ee72300-6c4c-11ea-9e52-c84dc5e6fd0b.jpeg)
