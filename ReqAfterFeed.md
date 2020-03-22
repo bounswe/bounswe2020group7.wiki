@@ -206,14 +206,19 @@
 
 #### 1.2.6 Profile Page  
 
- * 1.2.6.1 The profile page shall provide account information which includes name, surname, e-mail, affilities, profile photo, research, optionally ResearchGate and Google Scholar accounts.
+* 1.2.6.1 A profile page shall be public or private.
 
- * 1.2.6.2 System shall fetch information from the users' Google Scholar or ResearchGate account, if Google Scholar or ResearchGate account is provided to the system.
+* 1.2.6.2 Profile Page of any user shall be different from each other at least by e-mail information.
 
+* 1.2.6.3 Profile page shall include the research information which is fetched from Google Scholar or ResearchGate account of the user if this accounts are provided to the system.
 
- * 1.2.6.3 The profile page shall provide the follower information which is the number of followers, the number of followed users and links to profile pages followers and followed users.
+* 1.2.6.4 Profile page shall provide the follower information which is the number of followers, the number of followed users and links to profile pages followers and followed users.
 
+* 1.2.6.5 Profile page shall provide account information which includes name, surname, e-mail certainly and affilities, profile photo, research, ResearchGate and Google Scholar accounts if these information is provided to the system.
 
+* 1.2.6.6 A public profile page and all information provided (described in 1.2.6.3, 1.2.6.4, 1.2.6.5) shall be able to be viewed by any user in the system.
+
+* 1.2.6.7 A private profile page and all information provided (described in 1.2.6.3, 1.2.6.4, 1.2.6.5) shall be able to be viewed by only the followers of the owner of the profile page.
 
 ## 2. Non-Functional Requirements
 
