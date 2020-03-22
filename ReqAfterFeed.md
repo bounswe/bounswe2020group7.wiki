@@ -120,7 +120,7 @@
 
 **1.1.4.5** Collaborators of the workspace shall be able to accept/reject join requests to their workspaces.
 
-**1.1.4.6** Users shall set the workspace information during the workspace creation phase.
+**1.1.4.6** Users shall set the workspace information (which is long & short description, title, labels, related upcoming events, number of collaborators) during the workspace creation phase.
 
 **1.1.4.7** Collaborators of a workspace shall be able to upload the related materials such as editable files, plots, PDF files.
 
