@@ -90,7 +90,7 @@ okay
 
 •	In general, what kind of information is provided in a profile page? Is a profile page of any user is the same with my own profile page? For example, can I see the followers list of another user?
 
-??? tried to do bu not accomplished i think
+We rewrite the requirements in this part. It can be foun in the 1.2.6 part of our requirements.
 
 •	1.1.6.1, instead of “any profile”, you can write it as “user”. 
 
