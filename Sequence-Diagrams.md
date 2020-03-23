@@ -20,3 +20,6 @@
 
 ## 7. Advanced Filtered Search
 ![](https://user-images.githubusercontent.com/44057947/77357374-17617000-6d59-11ea-8b64-609621477c2e.jpg)
+
+## 8. Creating Issue
+![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/SequenceDiagrams/create%20issue.png?raw=true)
