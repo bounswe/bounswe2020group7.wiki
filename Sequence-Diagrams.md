@@ -11,3 +11,6 @@
 
 ## 4. Notification Creation
 ![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/SequenceDiagrams/notification_burak.png?raw=true)
+
+## 5. Viewing Activity Stream
+![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/SequenceDiagrams/View_Activity_Stream.png)
