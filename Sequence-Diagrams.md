@@ -14,3 +14,6 @@
 
 ## 5. Viewing Activity Stream
 ![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/SequenceDiagrams/View_Activity_Stream.png)
+
+## 6. Comment/Rate Profile
+![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/SequenceDiagrams/comment_oyku.png)
