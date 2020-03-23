@@ -1,2 +1,10 @@
 ## 1. Keyword Search with Date Sorting
 ![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/SequenceDiagrams/Basic%20Search%20-%20Burak.png?raw=true)
+
+## 2. Workspace Creation
+
+![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/SequenceDiagrams/Workspace%20Creation%20-%20Umut.png)
+
+## 3. Link ResearchGate and Google Scholar Account
+
+![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/SequenceDiagrams/Link%20ResearchGate%20and%20Google%20Scholar%20-%20Umut.png) 
