@@ -10,4 +10,4 @@
 ![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/SequenceDiagrams/Link%20ResearchGate%20and%20Google%20Scholar%20-%20Umut.png) 
 
 ## 4. Notification Creation
-![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/SequenceDiagrams/notif-burak.png?raw=true)
+![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/SequenceDiagrams/notification_burak.png?raw=true)
