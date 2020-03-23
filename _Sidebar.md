@@ -23,9 +23,10 @@ ___
   * [Mockup #1](https://github.com/bounswe/bounswe2020group7/wiki/Mockup-of-Follow-Mechanism-1)
   * [Mockup #2](https://github.com/bounswe/bounswe2020group7/wiki/Mockup-of-Follow-Mechanism-2)
   * [Mockup #3](https://github.com/bounswe/bounswe2020group7/wiki/Mockup-of-Follow-Mechanism-3)
-* [**Use Case Diagrams**](https://github.com/bounswe/bounswe2020group7/wiki/Use-Case-Diagrams)
-* [**Class Diagrams**](https://github.com/bounswe/bounswe2020group7/wiki/Class-Diagrams)
-* [**Sequence Diagrams**](https://github.com/bounswe/bounswe2020group7/wiki/Sequence-Diagrams)
+* Design Documents
+  * [**Use Case Diagrams**](https://github.com/bounswe/bounswe2020group7/wiki/Use-Case-Diagrams)
+  * [**Class Diagrams**](https://github.com/bounswe/bounswe2020group7/wiki/Class-Diagrams)
+  * [**Sequence Diagrams**](https://github.com/bounswe/bounswe2020group7/wiki/Sequence-Diagrams)
 ___
 
 ## <img src="https://github.com/bounswe/bounswe2020group7/blob/master/non_project/team_cool2.png?raw=true"  width="207" height="30" />
