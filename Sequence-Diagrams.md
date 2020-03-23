@@ -1,5 +1,5 @@
 ## 1. Keyword Search with Date Sorting
-![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/SequenceDiagrams/Basic_Search%20-%20burak.png?raw=true)
+![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/SequenceDiagrams/Base%20-%20search%20-%20Burak.png?raw=true)
 
 ## 2. Workspace Creation
 
