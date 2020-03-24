@@ -27,5 +27,5 @@
 ## 9. Inviting Users to Workspace
 ![](https://user-images.githubusercontent.com/45578933/77425720-38bb6e00-6de4-11ea-9921-15633df6ea1f.png)
 
-## 10. Responding to an Invite
+## 10. Responding to an Invitation
 ![](https://user-images.githubusercontent.com/45578933/77425727-3bb65e80-6de4-11ea-80e7-68aa893a212f.png)
