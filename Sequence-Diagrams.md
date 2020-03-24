@@ -29,3 +29,6 @@
 
 ## 10. Responding to an Invitation
 ![](https://user-images.githubusercontent.com/45578933/77425727-3bb65e80-6de4-11ea-80e7-68aa893a212f.png)
+
+## 11. Milestone Creation
+![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/SequenceDiagrams/Milestone%20Creation.png)
