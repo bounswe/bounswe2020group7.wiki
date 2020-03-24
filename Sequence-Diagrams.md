@@ -24,7 +24,7 @@
 ## 8. Creating Issue
 ![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/SequenceDiagrams/create%20issue.png?raw=true)
 
-## 9. Inviting Users to Workspace
+## 9. Inviting a User to Workspace
 ![](https://user-images.githubusercontent.com/45578933/77425720-38bb6e00-6de4-11ea-9921-15633df6ea1f.png)
 
 ## 10. Responding to an Invitation
