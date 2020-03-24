@@ -24,7 +24,7 @@ ___
   * [Mockup #2](https://github.com/bounswe/bounswe2020group7/wiki/Mockup-of-Follow-Mechanism-2)
   * [Mockup #3](https://github.com/bounswe/bounswe2020group7/wiki/Mockup-of-Follow-Mechanism-3)
 * Design Documents
-  * [**Use Case Diagrams**](https://github.com/bounswe/bounswe2020group7/wiki/Use-Case-Diagrams)
+  * [**Use Case Diagram**](https://github.com/bounswe/bounswe2020group7/wiki/Use-Case-Diagrams)
   * [**Class Diagram**](https://github.com/bounswe/bounswe2020group7/wiki/Class-Diagrams)
   * [**Sequence Diagrams**](https://github.com/bounswe/bounswe2020group7/wiki/Sequence-Diagrams)
 ___
