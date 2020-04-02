@@ -31,7 +31,9 @@ You may add several states or behavior to Journal class, such as Publisher info,
 * UpcomingEventController is I think not related to the User class. It should just update the event or similar functionalities, without being actually related to a user object or depend on it. 
 
 * Class diagram is really detailed, there may be other minor details, please check them.
+  * Done
 * However, as a general comment, it is a good class diagram :)
+ * :)
  
 Sequence Diagram
 
