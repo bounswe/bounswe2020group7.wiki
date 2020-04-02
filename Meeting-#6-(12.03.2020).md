@@ -14,6 +14,8 @@
 
 * Ahmet Dadak
 
+* Ramazan Yurt
+
 * Burak Ömür
 
 * Öykü Yılmaz
@@ -21,6 +23,8 @@
 * Kerem Uslular
 
 * Alperen Divriklioğlu
+
+* Mehmet Temizel
 
 # 2. Agenda
 
