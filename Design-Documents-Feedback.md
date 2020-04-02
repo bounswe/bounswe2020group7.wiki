@@ -1,14 +1,15 @@
-## Use Case Diagram
+ ## Use Case Diagram
 
 * Nice use case diagram :) I have some minor comments below. 
-** :)
+  * :)
 * What are the requests in the use case of “Accept/reject requests” what extends “view own workspaces”? Are they the incoming collaboration requests?
-** more specific description added
+  * more specific description added
 * You can add a “delete material” or “edit material” that extends “upload material”
-** Added
+  * Added
 * I am confused with “view own workspaces”. Are they the ones created by me or does it also cover that I am participated in? If so, do they provide the same functionality to owner and the collaborators?
-What is SFC and PS?
-** Annotation added
+  * Made more detailed
+* What is SFC and PS?
+  * Annotation added
 
 ## Class Diagram
 
