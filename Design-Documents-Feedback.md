@@ -15,7 +15,7 @@
 
 * As an example, in WorkspaceController class, why “invitations” and “applications” are static, but “workspaces” is not?
   * Because workspaces is different for every user. This list holds workspace list for the specific user, not all the workspaces
-You may add several states or behavior to Journal class, such as Publisher info, or Volume etc.
+* You may add several states or behavior to Journal class, such as Publisher info, or Volume etc.
   * added those, and issue number 
 * I think, there should not be an aggregation between UpcomingEvent and Workspace, since UpcomingEvent is a class, or instances are independent objects by themselves without affected by a Project instance. Same applies for UpcomingEventContoller and UpcomingEvent
   * We changed those a little bit but we did not understand those relations. Can you explain us the relations again?
