@@ -16,19 +16,20 @@
 * As an example, in WorkspaceController class, why “invitations” and “applications” are static, but “workspaces” is not?
   * Because workspaces is different for every user. This list holds workspace list for the specific user, not all the workspaces
 You may add several states or behavior to Journal class, such as Publisher info, or Volume etc.
-_added those, and issue number_ 
+  * added those, and issue number 
 * I think, there should not be an aggregation between UpcomingEvent and Workspace, since UpcomingEvent is a class, or instances are independent objects by themselves without affected by a Project instance. Same applies for UpcomingEventContoller and UpcomingEvent
-_We changed those a little bit but we did not understand those relations. Can you explain us the relations again?_
+  * We changed those a little bit but we did not understand those relations. Can you explain us the relations again?
 * I am not sure, it is actually a design issue, but Controller classes should be more general, instead of belonging to a single instance of object. For example, it seems that each user has its own CommentRateController. But it would be better to implement CommentRateController as the class with system-scope to deal with all commenting and rating operations of all users.
-_We have a question about this part. How can a class(class A) use another class(classB) methods? Does class B have to be static? What will be the relation between them?_
+  * We have a question about this part. How can a class(class A) use another class(classB) methods? Does class B have to be static? What will be the relation between them?
 * An ActivityStreamItem may also include a field like “owner”. A user that I am following or collaborating has an activity on the system, and that activity item falls in my home page. This item belongs to the user I am following, which should be also specified with an identification. 
-_Done_
+  * Done
 * Recommendation system should also be related to the Workspace. Besides, why does the SearchEngine depends on the RecommendationSystem? Which method of the SearchEngine actually utilized the RecommendationSystem. Similarly, why does WorkspaceController depends on SearchEngine? The dependencies should be rechecked. 
 * I don’t get the objective of the Filter class. What is the usage of it, can you explain it briefly?
-_We hold the search history and the user can save the filters they use to search. Besides, it looks more simple when we have classes_
+  * We hold the search history and the user can save the filters they use to search. Besides, it looks more simple when we have classes
 * Why does Issue class is the subclass of Milestone class?
-_Because they both have the same attributes, although they do not mean the same thing. Like a dog and a children, they both need to be fed, and be loved etc. but they are not the same._
+  * Because they both have the same attributes, although they do not mean the same thing. Like a dog and a children, they both need to be fed, and be loved etc. but they are not the same.
 * UpcomingEventController is I think not related to the User class. It should just update the event or similar functionalities, without being actually related to a user object or depend on it. 
+
 * Class diagram is really detailed, there may be other minor details, please check them.
 * However, as a general comment, it is a good class diagram :)
  
