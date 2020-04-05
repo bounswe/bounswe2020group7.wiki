@@ -14,11 +14,11 @@
 ## Class Diagram
 
 * As an example, in WorkspaceController class, why “invitations” and “applications” are static, but “workspaces” is not?
-  * Because workspaces is different for every user. This list holds workspace list for the specific user, not all the workspaces
+  * We change our design. In the new version, a static hash map is added to the system which is workspaces:HashMap<RegisteredUser:List<Workspace>>. In this hash map system stores the workspaces list of all registered users.
 * You may add several states or behavior to Journal class, such as Publisher info, or Volume etc.
-  * added those, and issue number 
+  * We added those, also we added issue number field.
 * I think, there should not be an aggregation between UpcomingEvent and Workspace, since UpcomingEvent is a class, or instances are independent objects by themselves without affected by a Project instance. Same applies for UpcomingEventContoller and UpcomingEvent
-  * We changed those a little bit but we did not understand those relations. Can you explain us the relations again?
+  * As your answer to our last question. 
 * I am not sure, it is actually a design issue, but Controller classes should be more general, instead of belonging to a single instance of object. For example, it seems that each user has its own CommentRateController. But it would be better to implement CommentRateController as the class with system-scope to deal with all commenting and rating operations of all users.
   * We have a question about this part. How can a class(class A) use another class(classB) methods? Does class B have to be static? What will be the relation between them?
 * An ActivityStreamItem may also include a field like “owner”. A user that I am following or collaborating has an activity on the system, and that activity item falls in my home page. This item belongs to the user I am following, which should be also specified with an identification. 
