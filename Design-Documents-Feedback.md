@@ -25,7 +25,7 @@
   * Done
 * Recommendation system should also be related to the Workspace. Besides, why does the SearchEngine depends on the RecommendationSystem? Which method of the SearchEngine actually utilized the RecommendationSystem. Similarly, why does WorkspaceController depends on SearchEngine? The dependencies should be rechecked. 
 * I don’t get the objective of the Filter class. What is the usage of it, can you explain it briefly?
-  * We hold the search history and the user can save the filters they use to search. Besides, it looks more simple when we have classes.
+  * We hold the search history and the user can save the filters they use to search. Besides, it looks more simple when we have Filter class.
 * Why does Issue class is the subclass of Milestone class?
   * Because they both have the same attributes, although they do not mean the same thing. Like a dog and a children, they both need to be fed, and be loved etc. but they are not the same.
 * UpcomingEventController is I think not related to the User class. It should just update the event or similar functionalities, without being actually related to a user object or depend on it. 
@@ -44,9 +44,9 @@
     * NotificationController-Notification(one-way association)
     * SearchEngine-RecommendationSystem(change the direction of dependency)
     * Controller-RegisteredUser(two-way association)
-    * // User-UpcomingEventController
-    * // SearchEngine-UpcomingEventController
-    * // SearchEngine-Filter
+    * User-UpcomingEventController(dependency)
+    * SearchEngine-UpcomingEventController(dependency)
+    * SearchEngine-Filter(dependency)
  
 ## Sequence Diagram
 
