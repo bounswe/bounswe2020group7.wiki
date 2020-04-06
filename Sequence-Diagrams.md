@@ -14,7 +14,7 @@
 ![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/SequenceDiagrams/Link%20Google%20Scholar.png)
 
 ## 5. Notification Creation
-![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/SequenceDiagrams/Notification_Fed.png?raw=true)
+![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/SequenceDiagrams/Notification_fed2.png?raw=true)
 
 ## 6. Viewing Activity Stream
 ![](https://user-images.githubusercontent.com/44057947/77357813-d158dc00-6d59-11ea-922b-c8cd082fc02e.png)
