@@ -33,7 +33,7 @@
 * Class diagram is really detailed, there may be other minor details, please check them.
   * Done
 * However, as a general comment, it is a good class diagram :)
- * :)
+  * :)
 
 * Most of the feedback about the class daigram states problems about the relations in the diagram. We chagne most of the relations according to  your answer in the piazza
  
@@ -51,17 +51,20 @@
 ## Sequence Diagram
 
 * For example, since you are creating a new Workspace object (in the 2nd sequence diagram), the “ws” object should be positioned in an aligned manner with the createWorkspace message.
-    * I change this according to your answer in the Piazza.
+    * This was changed according to your answer in the Piazza.
 * workspaces.insert(ws) is a valid statement, but not a valid message in a sequence diagram. Either it should be stated as a method, or left out by assuming that adding ws into the list is an instruction that is part of createWorkspace message. Same applies for all .get, .insert etc. list and map operations in all diagrams.
-    * In Workspace Creation and Link Google Scholar/ResearchGate Account diagrams these, I assumed that other functions makes this insertion operation.
+    * In Workspace Creation and Link Google Scholar/ResearchGate Account diagrams these, it is assumed that other functions makes this insertion operation.
 * I think linking Google Scholar and ResearchGate profiles should be separate operations, both in the sequence diagram and the class diagram (as separate methods in AccountInformation class). The reason is that either is optional. I can just link to my Google Scholar account without linking to ResearchGate. You should also show the API usage for fetching the information from google or researchgate in the sequence diagram, as a separate object/class.
-     * I add the API usage and divide this diagram into 2. Also, I update the class diagram.
+     * We added the API usage and divide this diagram into 2. Also, I update the class diagram.
 * In the same diagram, shouldn’t I call “addResearchItem” method instead of inserting to the list (this message can be sent to either AccountInformation or ResearchInformationController?)
-     * I also use this function. In the new version of the diagrams.
+     * We also use this function in the new version of the diagrams.
 * Notification Creation diagram could be better :) There should be a sequence of operations (just one of the possibilities is ok), that triggers the notification creation shown in the sequence diagram.  
 * I think “Viewing Activity Stream” is not a key use case. It is just view-get :) There is no “viewActivityStream” method in ActivityStreamController class. Additionally, how does it calls getActivityStream(Ahmet) without receiving any argument from registeredUser? The user passes itself as the argument?
 * Comment/Rate sequence may start from an earlier step, like searching user, viewing its profile. I think inspectUser method does a similar stuff, but let’s make it more comprehensive. 
+  * Added a reference block.
 * “Commenting not permitted” or “commenting was successful” should be returned to the registeredUser I think (check returns to user in the else part of first alternative, but I think it is not the return of addComment method) ?
+  * Changed it.
 * I am a little bit confused in this commenting diagram. Each user has its own CommentRateController. So, user oyku sends its addComment request to comCont object of CommentRateController class. If commenting is successful, new comment is added to the same comCont object, that belongs to oyku, but that comment will appear on cihat’s profile, right? 
+  * Actually, CommentRateController is a static class, so not everyone has a different controller. We changed it in the class diagram.
 * Invitation could be also better. It is something more than just “inviteUserToWS”. You can find a user from a recommendation, or search someone specifically, go its profile, then send an invitation for collaboration etc. Also, the system should initially check the workspace information. Where does this information come from? The user first getWorkspaces list etc. 
 * In responding to invitation diagram, again, I should first check my notifications or see the list of invitations in my profile page etc. Then, I can accept or reject it. If it is notification, then it should be updated as “seen”. Depending on “answer” (the one in the argument list), not just “check”, there should be two separate alternatives.
