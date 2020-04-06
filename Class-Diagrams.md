@@ -1,2 +1,2 @@
 This diagram can be also found [here](https://www.lucidchart.com/invitations/accept/dd557911-45f7-4048-8886-4de4f6b30823) on Lucidchart. 
-![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/Usecase/Final_Class_Diagram_Group7.png)
+![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/Usecase/FinalClassDiagram.png)
