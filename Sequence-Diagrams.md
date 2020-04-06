@@ -20,7 +20,7 @@
 ![](https://user-images.githubusercontent.com/44057947/77357813-d158dc00-6d59-11ea-922b-c8cd082fc02e.png)
 
 ## 7. Comment/Rate Profile
-![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/SequenceDiagrams/comment_oyku.png)
+![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/SequenceDiagrams/comment_oyku_.png)
 
 ## 8. Advanced Filtered Search
 ![](https://user-images.githubusercontent.com/44057947/77357374-17617000-6d59-11ea-8b64-609621477c2e.jpg)
