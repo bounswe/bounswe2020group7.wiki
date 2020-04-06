@@ -1,2 +1,2 @@
-This diagram can be also found [here](https://www.lucidchart.com/invitations/accept/623c8e89-276a-4b41-880c-00cf7aab15df) on Lucidchart. 
-![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/Usecase/Copy%20of%20Copy%20of%20Class%20Diagram-SonHal.png)
+This diagram can be also found [here](https://www.lucidchart.com/invitations/accept/dd557911-45f7-4048-8886-4de4f6b30823) on Lucidchart. 
+![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/Usecase/Final_Class_Diagram_Group7.png)
