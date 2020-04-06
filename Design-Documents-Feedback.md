@@ -14,7 +14,7 @@
 ## Class Diagram
 
 * As an example, in WorkspaceController class, why “invitations” and “applications” are static, but “workspaces” is not?
-  * We change our design. In the new version, this list will be also static and keep all workspaces in the system. Also a new list workspaceIds:List\<int> is added to registered users as a non static field. Using this field registered users can access their worksaces through WorkspaceController. 
+  * We change our design. In the new version, this list will be also static and keep all workspaces in the system. Also a new list workspaceIds:List\<int> is added to registered users as a non static field. Using this field registered users can access their worksaces through WorkspaceController. Also, we did the same thing for CommaentRate and CommentRateController.
 * You may add several states or behavior to Journal class, such as Publisher info, or Volume etc.
   * We added those, also we added issue number field.
 * I think, there should not be an aggregation between UpcomingEvent and Workspace, since UpcomingEvent is a class, or instances are independent objects by themselves without affected by a Project instance. Same applies for UpcomingEventContoller and UpcomingEvent
