@@ -35,7 +35,7 @@
 ![](https://user-images.githubusercontent.com/45578933/77425727-3bb65e80-6de4-11ea-80e7-68aa893a212f.png)
 
 ## 12. Milestone Creation
-![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/SequenceDiagrams/Milestone%20Creation2.png)
+![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/SequenceDiagrams/Milestone%20Creation-object.png)
 
 ## 13. Send Collaboration Request
 ![](https://user-images.githubusercontent.com/44380647/78622336-8aa4cf00-788d-11ea-934b-510a79740532.png)
