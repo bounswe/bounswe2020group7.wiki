@@ -40,3 +40,6 @@
 
 ## 13. Send Collaboration Request
 ![](https://user-images.githubusercontent.com/44380647/78622336-8aa4cf00-788d-11ea-934b-510a79740532.png)
+
+## 14. File Creation
+![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/SequenceDiagrams/File_Creation.png)
