@@ -44,6 +44,6 @@
 
 |   | Person | Action | Deadline |
 |:-:|:------:|:------:|:--------:|
-| 1 | Halil Umut Özdemir, Öykü Yılmaz | The class diagrams will be updated | 11.04.2020 |
-| 2 | Everyone | The sequence diagrams will be updated | 13.04.2020 |
+| 1 | Halil Umut Özdemir, Öykü Yılmaz | The class diagrams will be updated | 11.04.2020 23.00 |
+| 2 | Everyone | The sequence diagrams will be updated | 13.04.2020 23.00 |
 
