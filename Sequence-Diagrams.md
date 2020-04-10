@@ -27,7 +27,7 @@
 
 
 ## 9. Creating Issue
-![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/SequenceDiagrams/create-issue-fed.png?raw=true)
+![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/SequenceDiagrams/create-issue-v2.png)
 
 ## 10. Inviting a User to Workspace
 ![](https://user-images.githubusercontent.com/45578933/78882481-cd6ad080-7a60-11ea-9103-d46a716c390d.png)
