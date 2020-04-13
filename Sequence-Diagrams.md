@@ -1,5 +1,5 @@
 ## 1. Keyword Search with Date Sorting
-![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/SequenceDiagrams/Basic%20Search%20-%20Burak_final.png?raw=true)
+![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/SequenceDiagrams/Basic%20Search%20-%20Burakf.png)
 
 ## 2. Workspace Creation
 
@@ -14,7 +14,7 @@
 ![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/SequenceDiagrams/LinkGoogle_v2.png)
 
 ## 5. Notification Creation
-![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/SequenceDiagrams/Notification_final.png?raw=true)
+![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/SequenceDiagrams/Notificationf.png)
 
 ## 6. Viewing Activity Stream
 ![](https://user-images.githubusercontent.com/44057947/77357813-d158dc00-6d59-11ea-922b-c8cd082fc02e.png)
