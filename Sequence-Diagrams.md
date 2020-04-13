@@ -3,15 +3,15 @@
 
 ## 2. Workspace Creation
 
-![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/SequenceDiagrams/Workspace%20Creation.png)
+![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/SequenceDiagrams/Workspace%20Creation_v2.png)
 
 ## 3. Link ResearchGate Account
 
-![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/SequenceDiagrams/Link%20ResearchGate.png) 
+![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/SequenceDiagrams/LinkRG_v2.png) 
 
 ## 4. Link Google Scholar Account
 
-![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/SequenceDiagrams/Link%20Google%20Scholar.png)
+![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/SequenceDiagrams/LinkGoogle_v2.png)
 
 ## 5. Notification Creation
 ![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/SequenceDiagrams/Notification_final.png?raw=true)
