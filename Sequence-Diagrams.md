@@ -23,8 +23,7 @@
 ![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/SequenceDiagrams/comment_oyku_.png)
 
 ## 8. Advanced Filtered Search
-![](https://user-images.githubusercontent.com/44057947/78639622-f64f6200-78b6-11ea-9710-dd28fedbc685.jpg)
-
+![](https://user-images.githubusercontent.com/44057947/79159165-457a2300-7de0-11ea-8696-12f81a04c5f6.jpeg)
 
 ## 9. Creating Issue
 ![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/SequenceDiagrams/create-issue-v2.png)
