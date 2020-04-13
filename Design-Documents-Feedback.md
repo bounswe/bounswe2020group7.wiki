@@ -14,13 +14,13 @@
 ## Class Diagram
 
 * As an example, in WorkspaceController class, why “invitations” and “applications” are static, but “workspaces” is not?
-  * We change our design. In the new version, this list will be also static and keep all workspaces in the system. Also a new list workspaceIds:List\<int> is added to registered users as a non static field. Using this field registered users can access their worksaces through WorkspaceController. Also, we did the same thing for CommaentRate and CommentRateController.
+  * We change our design. In the new design the Controller classes are all singletons. So all the fields of these classes are non-static. But they have only one instance in the system. Also we add a new list, which keeps the workspaceId's of registered users.
 * You may add several states or behavior to Journal class, such as Publisher info, or Volume etc.
   * We added those, also we added issue number field.
 * I think, there should not be an aggregation between UpcomingEvent and Workspace, since UpcomingEvent is a class, or instances are independent objects by themselves without affected by a Project instance. Same applies for UpcomingEventContoller and UpcomingEvent
-  * Due to your answer to our last question, we change our cardinality values and make all fields and methods of controllers static(excluding ResearchItemController). With these changes we try to make our controller classes single in the system.
+  * Due to your answer to our last question, we change our cardinality values and make Controller classes singletons(excluding ResearchItemController). With these changes we try to make our controller classes single in the system.
 * I am not sure, it is actually a design issue, but Controller classes should be more general, instead of belonging to a single instance of object. For example, it seems that each user has its own CommentRateController. But it would be better to implement CommentRateController as the class with system-scope to deal with all commenting and rating operations of all users.
-  * We make all fields of the controller classes static. Also, we change cardinality values and relations between our controller classes and other classes. With these changes, we think that our controller classes have only 1 instance in the system. If these changes don't provide this meaning, please give us a feedback. Because we are not sure about this.
+  * We change our design and make controller classes singletons. If these changes don't provide this meaning, please give us feedback. Because we are not sure about this.
 * An ActivityStreamItem may also include a field like “owner”. A user that I am following or collaborating has an activity on the system, and that activity item falls in my home page. This item belongs to the user I am following, which should be also specified with an identification.
   * Done
 * Recommendation system should also be related to the Workspace. Besides, why does the SearchEngine depends on the RecommendationSystem? Which method of the SearchEngine actually utilized the RecommendationSystem. Similarly, why does WorkspaceController depends on SearchEngine? The dependencies should be rechecked. 
