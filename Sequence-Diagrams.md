@@ -16,29 +16,26 @@
 ## 5. Notification Creation
 ![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/SequenceDiagrams/Notificationf.png)
 
-## 6. Viewing Activity Stream
-![](https://user-images.githubusercontent.com/44057947/77357813-d158dc00-6d59-11ea-922b-c8cd082fc02e.png)
-
-## 7. Comment/Rate Profile
+## 6. Comment/Rate Profile
 ![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/SequenceDiagrams/comment_oyku_.png)
 
-## 8. Advanced Filtered Search
+## 7. Advanced Filtered Search
 ![](https://user-images.githubusercontent.com/44057947/79159165-457a2300-7de0-11ea-8696-12f81a04c5f6.jpeg)
 
-## 9. Creating Issue
+## 8. Creating Issue
 ![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/SequenceDiagrams/create-issue-v2.png)
 
-## 10. Inviting a User to Workspace
+## 9. Inviting a User to Workspace
 ![](https://user-images.githubusercontent.com/45578933/78882481-cd6ad080-7a60-11ea-9103-d46a716c390d.png)
 
-## 11. Responding to an Invitation
+## 10. Responding to an Invitation
 ![](https://user-images.githubusercontent.com/45578933/78882165-69480c80-7a60-11ea-8542-4bdde5ebd662.png)
 
-## 12. Milestone Creation
+## 11. Milestone Creation
 ![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/SequenceDiagrams/Milestone%20Creationlast.png)
 
-## 13. Send Collaboration Request
+## 12. Send Collaboration Request
 ![](https://user-images.githubusercontent.com/44380647/78622336-8aa4cf00-788d-11ea-934b-510a79740532.png)
 
-## 14. File Creation
+## 13. File Creation
 ![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/SequenceDiagrams/File_Creation.png)
