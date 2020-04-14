@@ -35,7 +35,7 @@
 * However, as a general comment, it is a good class diagram :)
   * :)
 
-* Most of the feedback about the class daigram states problems about the relations in the diagram. We chagne most of the relations according to  your answer in the piazza
+* Most of the feedback about the class diagram states problems about the relations in the diagram. We change most of the relations according to  your answer in the piazza
  
     * Relation changes => UpcomingEvent-UpcomingEventController(one-way association)
     * Worksapce-WorkspaceController(one-way association)
