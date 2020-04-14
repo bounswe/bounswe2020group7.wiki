@@ -26,10 +26,10 @@
 ![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/SequenceDiagrams/create-issue-v2.png)
 
 ## 9. Inviting a User to Workspace
-![](https://user-images.githubusercontent.com/45578933/78882481-cd6ad080-7a60-11ea-9103-d46a716c390d.png)
+![](https://user-images.githubusercontent.com/45578933/79203057-2660ad00-7e43-11ea-9110-d2e12f255af3.png)
 
 ## 10. Responding to an Invitation
-![](https://user-images.githubusercontent.com/45578933/78882165-69480c80-7a60-11ea-8542-4bdde5ebd662.png)
+![](https://user-images.githubusercontent.com/45578933/79202737-b4886380-7e42-11ea-9cf2-64af0b934c68.png)
 
 ## 11. Milestone Creation
 ![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/SequenceDiagrams/Milestone%20Creationlast3.png)
