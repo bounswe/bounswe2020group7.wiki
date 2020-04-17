@@ -50,7 +50,7 @@ ___
 * [**Meeting #7 (22.03.2020)**](https://github.com/bounswe/bounswe2020group7/wiki/Meeting-%237-(22.03.2020))
 * [**Meeting #8 (09.04.2020)**](https://github.com/bounswe/bounswe2020group7/wiki/Meeting-%238--(09.04.2020))
 * [**Meeting #9 (16.04.2020)**](https://github.com/bounswe/bounswe2020group7/wiki/Meeting-%239-(16.04.2020))
-
+* [**Meeting #10 (17.04.2020)**](https://github.com/bounswe/bounswe2020group7/wiki/Meeting-%2310-(17.04.2020))
 
 
 ___
