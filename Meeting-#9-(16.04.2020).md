@@ -45,6 +45,6 @@
 |   | Person | Action | Deadline |
 |:-:|:------:|:------:|:--------:|
 | 1 | Ahmet Dadak | The communication plan will be updated | 17.04.2020 23.00 |
-| 2 | Alperen Divriklioğlu | Questions about project plan will be asked via Piazza. | 13.04.2020 23.00 |
+| 2 | Alperen Divriklioğlu | Questions about project plan will be asked via Piazza. | 16.04.2020 23.00 |
 | 3 | Everyone | We will set a new communication after feedback. | 18.04.2020 23.00 |
 
