@@ -28,7 +28,7 @@
 
 # 2. Agenda
 
-1. Discussing about a new comunication plan for future meetings.
+1. Discussing about a new weekly meeting time.
 
 2. Discussing about what project plan is.
 
