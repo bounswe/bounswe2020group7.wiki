@@ -38,7 +38,7 @@
 
 * We discussed about the project plan and prepared questions about it to be asked
 
-* After the feedbacks given, we agreed on the necessity of the new meeting. 
+* We agreed to hold a new meeting after the feedback given. 
 
 # 4. Action Items
 
