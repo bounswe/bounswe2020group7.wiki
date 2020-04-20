@@ -27,7 +27,11 @@ ___
   * [**Use Case Diagram**](https://github.com/bounswe/bounswe2020group7/wiki/Use-Case-Diagrams)
   * [**Class Diagram**](https://github.com/bounswe/bounswe2020group7/wiki/Class-Diagrams)
   * [**Sequence Diagrams**](https://github.com/bounswe/bounswe2020group7/wiki/Sequence-Diagrams)
+* Plan Documents
+  * [**Project Plan**](https://github.com/bounswe/bounswe2020group7/wiki/Project-Plan)
+  * [**RAM**]()
 ___
+
 
 ## <img src="https://github.com/bounswe/bounswe2020group7/blob/master/non_project/team_cool2.png?raw=true"  width="207" height="30" />
 
