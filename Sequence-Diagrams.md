@@ -17,7 +17,7 @@
 ![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/SequenceDiagrams/Notificationf.png)
 
 ## 6. Comment/Rate Profile
-![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/SequenceDiagrams/comment_oyku_final.png)
+![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/SequenceDiagrams/comment.png)
 
 ## 7. Advanced Filtered Search
 ![](https://user-images.githubusercontent.com/44057947/79159165-457a2300-7de0-11ea-8696-12f81a04c5f6.jpeg)
