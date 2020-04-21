@@ -1,0 +1,2 @@
+![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/Plans/RAM_word%20-%20pdf.pdf)
+RAM as pdf can be found [**here**](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/Plans/RAM_word%20-%20pdf.pdf)
