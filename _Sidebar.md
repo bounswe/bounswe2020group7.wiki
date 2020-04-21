@@ -29,7 +29,7 @@ ___
   * [**Sequence Diagrams**](https://github.com/bounswe/bounswe2020group7/wiki/Sequence-Diagrams)
 * Plan Documents
   * [**Project Plan**](https://github.com/bounswe/bounswe2020group7/wiki/Project-Plan)
-  * [**RAM**]()
+  * [**RAM**](https://github.com/bounswe/bounswe2020group7/wiki/PLATON-RAM)
 ___
 
 
