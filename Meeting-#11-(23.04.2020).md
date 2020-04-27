@@ -53,4 +53,4 @@
 | 1 | Öykü, Alperen | Preparing first milestone report | 04.05.2020 23.00 |
 | 2 | Everyone | Doing research about Git | 27.04.2020 23.00 |
 | 3 | Everyone | Examining given tutorials about assignment | 27.04.2020 23.00 |
-
+| 4 | Meltem | Editing RAM | 27.04.2020 23.00 |
