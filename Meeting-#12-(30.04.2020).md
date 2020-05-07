@@ -59,7 +59,8 @@
 | 2 | Everyone | Discuss the programming language | @23.59 01.05.2020 |
 | 3 | Öykü Yılmaz | Implement a unit test for Registration with Google API | @23.59 06.05.2020 |
 | 4 | Burak Ömür, Meltem Arslan | Implement a unit test for Registration | @23.59 06.05.2020 |
-| 5 | Halil Umut Özdemir | Implement a unit test for Semantic Search | @23.59 06.05.2020 |
-| 6 | Ertuğrul Bülbül | Implement a unit test for Joke of the Day Part | @23.59 06.05.2020 |
-| 7 | Ahmet Dadak | Implement a unit test for Daily News Part | @23.59 06.05.2020 |
-| 8 | Hasan Ramazan Yurt, Mehmet Temizel, Alperen Divriklioğlu | Implement a unit test for Frontend | @23.59 06.05.2020 |
+| 5 | Kerem Uslular | Implement a unit test for Login | @23.59 06.05.2020 |
+| 6 | Halil Umut Özdemir | Implement a unit test for Semantic Search | @23.59 06.05.2020 |
+| 7 | Ertuğrul Bülbül | Implement a unit test for Joke of the Day Part | @23.59 06.05.2020 |
+| 8 | Ahmet Dadak | Implement a unit test for Daily News Part | @23.59 06.05.2020 |
+| 9 | Hasan Ramazan Yurt, Mehmet Temizel, Alperen Divriklioğlu | Implement a unit test for Frontend | @23.59 06.05.2020 |
