@@ -39,7 +39,8 @@
 * Decided table name and field names: 
 
        Table name -> Users;
-       Field Names -> Name(VARCHAR30), Surname(VARCHAR30), Password(CHAR256), E-mail(VARCHAR255), Token(VARCHAR256), Job(TINYINT), Field of Study(VARCHAR50), About me(TEXT330), Forget Password-Answer(VARCHAR50)
+       Field Names -> Name(VARCHAR30), Surname(VARCHAR30), Password(CHAR256), E-mail(VARCHAR255), Token(VARCHAR256), 
+                      Job(TINYINT), Field of Study(VARCHAR50), About me(TEXT330), Forget Password-Answer(VARCHAR50).
 
 * DBMS : MySQL
 
