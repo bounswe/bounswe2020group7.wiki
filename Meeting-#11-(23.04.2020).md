@@ -44,7 +44,6 @@
 
 * Python is selected as programming language and Django is selected as framework.
 
-* 
 
 # 4. Action Items
 
