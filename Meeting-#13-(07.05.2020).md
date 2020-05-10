@@ -57,5 +57,5 @@
 | 1 | Everyone | MySQL Installation & Creation of Local Database | @23.59 09.05.2020 |
 | 2 | Everyone | Implementation of individual work | @23.59 13.05.2020 |
 | 3 | Mehmet Temizel | Implement a unit test for Forget Password | @23.59 10.05.2020 |
-| 4 | Alperen Divriklioğlu | Implement a unit test for Login | @23.59 10.05.2020 |
+| 4 | Alperen Divriklioğlu | Implement a unit test for Logout | @23.59 10.05.2020 |
 | 5 | Halil Umut Özdemir, Hasan Ramazan Yurt | Creation of new branch for Project Version-0 | @23.59 08.05.2020 |
