@@ -50,6 +50,6 @@
 
 |   | Person | Action | Deadline |
 |:-:|:------:|:------:|:--------:|
-| 1 | Everyone | Write documentation of endpoint | 16.05.2020 |
-| 2 | Hasan Ramazan Yurt, Ahmet Dadak | Implement Frontend | 20.05.2020 |
-| 3 | Everyone | Implement and test endpoint | 20.05.2020 |
+| 1 | Everyone | Write documentation of endpoint | @23.59 16.05.2020 |
+| 2 | Hasan Ramazan Yurt, Ahmet Dadak | Implement Frontend | @22.30 20.05.2020 |
+| 3 | Everyone | Implement and test endpoint | @22.30 20.05.2020 |
