@@ -92,7 +92,7 @@ GET request parameters:
 
 ## Authentication
 
-This module uses the tokens of the system for authentication. To use this endpoint, firstly register to the system with ../api/register/ endpoint and get a token using ../api/login/ endpoint. And give this token as an input to the request as:
+This module uses the tokens of the system for authentication. To use this endpoint, firstly register to the system with `../api/register/` endpoint and get a token using `../api/login/` endpoint. And give this token as an input to the request as:
 
     { 
         token = "Your token will be here!!" 
