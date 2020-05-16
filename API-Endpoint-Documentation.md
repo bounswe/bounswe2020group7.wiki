@@ -86,7 +86,7 @@ GET request parameters:
     }
 
 * `token` parameter is explained in the **Authentication** part.
-* `search_string` parameter can be any string that you want to search. To see all of the users give empty string as the value of this parameter. You have to give the search_string parameter.
+* `search_string` parameter can be any string that you want to search. To see all of the users give an empty string as the value of this parameter. You have to give the search_string parameter.
 * `filter` parameter is set of filters in the system. `job` can be any job in our system. `field_of_study` can be any string. `filter` parameter and its subparameters are not obligatory parameters. If you don' give this as a parameter system makes a search without filtering.
 * `sorting_criteria`is the sorting criteria of the result list. If any parameter is given the default sorting is made according to the semantic points of the results. **name_increasing**, **name_decreasing**, **surname_increasing**, **surname_decreasing** can be given as a parameter. It sorts the result list according to the parameter given.
 
