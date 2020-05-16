@@ -10,8 +10,8 @@ NAME
     rest_api.register.register - Created on MAY 16, 2020
 
 DESCRIPTION
+
     This script controls the registration api of PLATON_API, using django&mysql backend.
-    Endpoint description:
         http://localhost:8000/api/register/
         
         'GET':
@@ -28,26 +28,8 @@ DESCRIPTION
                             'forget_password_ans':"",   string, forget password answer parameter given by user
                             'field_of_study':"" }       string, field of study parameter given by user
     
-Frontend Endpoint Description:
-        http://localhost:8000/api/register/home/
-        
-        'GET':
-            Form as HTML
-    
     @author: Burak Omur, darktheorys
     @company: Group7
-
-CLASSES
-    django.contrib.auth.forms.UserCreationForm(django.forms.models.ModelForm)
-        RegisterForm
-    
-    class RegisterForm(django.contrib.auth.forms.UserCreationForm)
-     |  RegisterForm(*args, **kwargs)
-     |  
-     |  A form that creates a user, with no privileges, from the given username and
-     |  password.
-     |  
-      ....
 
 FUNCTIONS
 
@@ -79,17 +61,5 @@ FUNCTIONS
         returns redirection to another url, or renders a from page
         
         This function takes Httpresponse object and if 'POST' request used, it sends the "post" request to a pre-known url to this given HttpResponse object
-
-DATA
-
-    DATABASES = {'default': {'ATOMIC_REQUESTS': False, 'AUTOCOMMIT': True,...
-    JOB_CHOICES = ((1, 'Student'), (2, 'Academician'), (3, 'Scientist'), (...
-    USER_TABLENAME = 'users'
-    WEBSITE_URL = 'http://localhost:8000'
-    connection = <django.db.DefaultConnectionProxy object>
-
-FILE
-
-    d:\masaüstü\352_dev\bounswe2020group7\practice-app\platon_api\rest_api\register\register.py
 
 ___
