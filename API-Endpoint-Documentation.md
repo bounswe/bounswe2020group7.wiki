@@ -1,1 +1,95 @@
-creat
+# 1. REGISTRATION ENDPONT DOCUMENTATION - PYDOC
+### * BELOW YOU CAN FIND AS TEXT FORMAT, BUT FROM [**HERE**](https://github.com/bounswe/bounswe2020group7/blob/practice-app-register/practice-app/platon_api/rest_api/register/rest_api.register.register.html) A HTML FORMAT
+### * DONT FORGET YOU NEED TO DONWLOAD TO VIEW HTML
+
+___
+
+Help on module rest_api.register.register in rest_api.register:
+
+NAME
+    rest_api.register.register - Created on MAY 16, 2020
+
+DESCRIPTION
+    This script controls the registration api of PLATON_API, using django&mysql backend.
+    Endpoint description:
+        http://localhost:8000/api/register/
+        
+        'GET':
+            Produces error
+        'POST':
+            Gets dictionary from body.
+            JSON Format : { 'name': "",                 string, Name parameter given by user
+                            'surname': "",              string, Surname parameter given by user
+                            'password1': "",            string, Password1 given by user
+                            'password2':"",             string, Password2 given by user to check whether Password1 is matched.
+                            'e_mail':"",                string, Email parameter given by user
+                            'about_me':"",              string, About me parameter given by user
+                            'job_id':"",                int, job id parameter chosen by user
+                            'forget_password_ans':"",   string, forget password answer parameter given by user
+                            'field_of_study':"" }       string, field of study parameter given by user
+    
+Frontend Endpoint Description:
+        http://localhost:8000/api/register/home/
+        
+        'GET':
+            Form as HTML
+    
+    @author: Burak Omur, darktheorys
+    @company: Group7
+
+CLASSES
+    django.contrib.auth.forms.UserCreationForm(django.forms.models.ModelForm)
+        RegisterForm
+    
+    class RegisterForm(django.contrib.auth.forms.UserCreationForm)
+     |  RegisterForm(*args, **kwargs)
+     |  
+     |  A form that creates a user, with no privileges, from the given username and
+     |  password.
+     |  
+      ....
+
+FUNCTIONS
+
+    isValid(name, surname, password1, password2, email, about_me, job_id, forget_pw_ans, field_of_study)
+            where 'name': string, Name parameter given by user
+            where 'surname': string, Surname parameter given by user
+            where 'password1': string, Password1 given by user
+            where 'password2': string, Password2 given by user to check whether Password1 is matched.
+            where 'email': string, Email parameter given by user
+            where 'about_me': string, About me parameter given by user
+            where 'job_id': string, job id parameter chosen by user
+            where 'forget_pw_ans': string, forget password answer parameter given by user
+            where 'field_of_study': string, field of study parameter given by user
+            
+            returns True if given values appropriate to insert in database, else False
+        
+        This function takes input parameters and checks them if they are valid and return the boolean result.
+    
+    register_api(response)
+        where 'response': HttpResponse, Name parameter given by user
+        
+        returns Json object if 'GET' requested else nothing
+        
+        This function takes Httpresponse object and if 'POST' request used, it inserts into database
+    
+    register_form(response)
+        where 'response': HttpResponse, Name parameter given by user
+        
+        returns redirection to another url, or renders a from page
+        
+        This function takes Httpresponse object and if 'POST' request used, it sends the "post" request to a pre-known url to this given HttpResponse object
+
+DATA
+
+    DATABASES = {'default': {'ATOMIC_REQUESTS': False, 'AUTOCOMMIT': True,...
+    JOB_CHOICES = ((1, 'Student'), (2, 'Academician'), (3, 'Scientist'), (...
+    USER_TABLENAME = 'users'
+    WEBSITE_URL = 'http://localhost:8000'
+    connection = <django.db.DefaultConnectionProxy object>
+
+FILE
+
+    d:\masaüstü\352_dev\bounswe2020group7\practice-app\platon_api\rest_api\register\register.py
+
+___
