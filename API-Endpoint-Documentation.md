@@ -70,7 +70,10 @@ This module makes a search in the registered users of the platform. You can give
 
 ## Input Format
 
-This endpoint has no POST request. So if you send a post request it will give an error.
+This endpoint has no POST request. So if you send a post request it will give an error. The output is the following:
+    {
+        "detail": "Method \"POST\" not allowed."
+    }
 
 GET request parameters:
 
