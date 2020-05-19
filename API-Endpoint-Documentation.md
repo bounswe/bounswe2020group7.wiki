@@ -24,7 +24,7 @@ DESCRIPTION
                             'password2':"",             string, Password2 given by user to check whether Password1 is matched.
                             'e_mail':"",                string, Email parameter given by user
                             'about_me':"",              string, About me parameter given by user
-                            'job_id':"",                int, job id parameter chosen by user
+                            'job_name':"",              string, one word job description
                             'forget_password_ans':"",   string, forget password answer parameter given by user
                             'field_of_study':"" }       string, field of study parameter given by user
     
@@ -33,14 +33,14 @@ DESCRIPTION
 
 FUNCTIONS
 
-    isValid(name, surname, password1, password2, email, about_me, job_id, forget_pw_ans, field_of_study)
+    isValid(name, surname, password1, password2, email, about_me, job_uuid, forget_pw_ans, field_of_study)
             where 'name': string, Name parameter given by user
             where 'surname': string, Surname parameter given by user
             where 'password1': string, Password1 given by user
             where 'password2': string, Password2 given by user to check whether Password1 is matched.
             where 'email': string, Email parameter given by user
             where 'about_me': string, About me parameter given by user
-            where 'job_id': string, job id parameter chosen by user
+            where 'job_uuid': string, job uuid parameter taken from external api
             where 'forget_pw_ans': string, forget password answer parameter given by user
             where 'field_of_study': string, field of study parameter given by user
             
@@ -55,13 +55,6 @@ FUNCTIONS
         
         This function takes Httpresponse object and if 'POST' request used, it inserts into database
     
-    register_form(response)
-        where 'response': HttpResponse, Name parameter given by user
-        
-        returns redirection to another url, or renders a from page
-        
-        This function takes Httpresponse object and if 'POST' request used, it sends the "post" request to a pre-known url to this given HttpResponse object
-
 ___
 
 # 2.Search Endpoint Documentation
