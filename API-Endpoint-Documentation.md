@@ -15,7 +15,7 @@ DESCRIPTION
         http://localhost:8000/api/register/
         
         'GET':
-            Produces error
+            Returns a random poem using an external API as JSON
         'POST':
             Gets dictionary from body.
             JSON Format : { 'name': "",                 string, Name parameter given by user
@@ -32,6 +32,16 @@ DESCRIPTION
     @company: Group7
 
 FUNCTIONS
+    getPoem()
+         returns a python dictionary, json that includes random poem
+
+       This function returns a random poet using an external api.
+
+    getJobName(name)
+         where name is the job name taken from user while registration
+         returns uuid of normalized job, or empty string
+        
+       This function takes a string and using an external api it normalizes and returns the uuid of that job.
 
     isValid(name, surname, password1, password2, email, about_me, job_uuid, forget_pw_ans, field_of_study)
             where 'name': string, Name parameter given by user
@@ -48,13 +58,18 @@ FUNCTIONS
         
         This function takes input parameters and checks them if they are valid and return the boolean result.
     
-    register_api(response)
-        where 'response': HttpResponse, Name parameter given by user
+    register_api(request)
+         where 'request': HttpResponse, Name parameter given by user
         
-        returns Json object if 'GET' requested else nothing
+         returns Json object if 'GET' requested else nothing
         
-        This function takes Httpresponse object and if 'POST' request used, it inserts into database
+       This function takes Httpresponse object and if 'POST' request used, it inserts into database
+
+    register_page(request)
+         where request HttpRequest to carry post and get requests
     
+       This function takes a request and if POST, then it registers into system using another endpoint of this api
+       If get, it renders a form to register and also a random poem.
 ___
 
 # 2.Search Endpoint Documentation
