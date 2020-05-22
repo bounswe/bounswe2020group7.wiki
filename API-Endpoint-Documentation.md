@@ -32,6 +32,7 @@ DESCRIPTION
     @company: Group7
 
 FUNCTIONS
+
     getPoem()
          returns a python dictionary, json that includes random poem
 
