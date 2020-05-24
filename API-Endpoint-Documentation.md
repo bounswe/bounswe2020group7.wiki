@@ -162,7 +162,7 @@ This module uses the tokens of the system for authentication. To use this endpoi
 
 > GET http://127.0.0.1:8000/api/search/?token=824514797890967718&search_string=trial
 
-    "There is a problem about an API. Please try again!!"
+    "There is a problem about the 3rd party APIs that I used. Please try again!!"
 
 * Input Error:
 
