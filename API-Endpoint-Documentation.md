@@ -168,4 +168,4 @@ This module uses the tokens of the system for authentication. To use this endpoi
 
 > GET http://127.0.0.1:8000/api/search/?token=824514797890967718&search_string=trial&filter={"job":"dent"}
 
-    "Wrong input. Please give an appropriate input!!"
+    "You give your input in wrong format. Please check the API documentation for the appropriate input format!!"
