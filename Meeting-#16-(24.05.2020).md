@@ -52,3 +52,11 @@
 |:-:|:------:|:------:|:--------:|
 | 1 | Öykü Yılmaz | Write endpoint documentation of practice app | @23.59 26.05.2020 |
 | 2 | Everyone | Personal endpoint documentation | @23.59 25.05.2020 |
+| 3 | Kerem, Mehmet, Meltem | Review the branch of Ertuğrul Bülbül | @23.59 25.05.2020 |
+| 4 | Burak, Ahmet | Review the branch of Meltem Arslan | @23.59 25.05.2020 |
+| 5 | Burak, Umut| Review the branch of Öykü Yılmaz | @23.59 25.05.2020 |
+| 6 | Ramazan, Kerem | Review the branch of Ahmet Dadak | @23.59 25.05.2020 |
+| 7 | Ertuğrul, Mehmet| Review the branch of Ramazan Yurt | @23.59 25.05.2020 |
+| 8 | Umut, Ahmet| Review the branch of Kerem Uslular | @23.59 25.05.2020 |
+| 9 | Meltem, Ramazan, Alperen | Review the branch of Mehmet Temizel | @23.59 25.05.2020 |
+| 10 | Alperen | Review the branch of frontend part | @23.59 25.05.2020 |
