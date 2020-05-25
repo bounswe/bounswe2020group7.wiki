@@ -27,19 +27,19 @@ This collection of endpoints is designed to give registration authorization. It 
                             'forget_password_ans':"",   string, forget password answer parameter given by user
                             'field_of_study':"" }       string, field of study parameter given by user
     
-* **Example Input** ***for "api/register/", not for frontend***
+* **Example Requests**
    * POST: "http://localhost:8000/api/register", content-type: "application/json"
 
          {
                'name' : 'burak', 'surname':'ömür', 'e_mail':'burak.omur@gmail.com', 'about_me':'a student only', 'job_name':"engineer",'forget_password_ans':"father" , 'field_of_study':"science",'password1': "123456",'password2':"123456" 
          }
 
-   * GET:
+   * GET: "http://localhost:8000/api/register"
 
          {
          }
 
-* **OUTPUT**
+* **Response Status Codes**
     * POST:
 
           HTTP_201_CREATED : If successfully inserted into database.
