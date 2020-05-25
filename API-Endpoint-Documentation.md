@@ -1,15 +1,14 @@
 # 1. Registration Endpoint Documentation
-### * BELOW YOU CAN FIND AS TEXT FORMAT, BUT FROM [**HERE**](https://github.com/bounswe/bounswe2020group7/blob/practice-app-register/practice-app/platon_api/rest_api/register/rest_api.register.register.html) A HTML FORMAT
-### * DONT FORGET YOU NEED TO DONWLOAD TO VIEW HTML
+#### BELOW YOU CAN FIND AS TEXT FORMAT, BUT FROM [**HERE**](https://github.com/bounswe/bounswe2020group7/blob/practice-app-register/practice-app/platon_api/rest_api/register/rest_api.register.register.html) A HTML FORMAT
+#### DONT FORGET YOU NEED TO DONWLOAD TO VIEW HTML
 
 ___
 
-Help on module rest_api.register.register in rest_api.register:
+### **DESCRIPTION**
 
-NAME
-    rest_api.register.register - Created on MAY 16, 2020
+This collection of endpoints is designed to give registration authorization. It takes necessary parameters from user and if valid it inserts into database.
 
-DESCRIPTION
+#### **Endpoint /api/register**
 
     This script controls the registration api of PLATON_API, using django&mysql backend.
         http://localhost:8000/api/register/
@@ -28,49 +27,52 @@ DESCRIPTION
                             'forget_password_ans':"",   string, forget password answer parameter given by user
                             'field_of_study':"" }       string, field of study parameter given by user
     
-    @author: Burak Omur, darktheorys
-    @company: Group7
+* **Example Input** ***for "api/register/", not for frontend***
+   * POST: "http://localhost:8000/api/register", content-type: "application/json"
 
-FUNCTIONS
+         {
+               'name' : 'burak', 'surname':'ömür', 'e_mail':'burak.omur@gmail.com', 'about_me':'a student only', 'job_name':"engineer",'forget_password_ans':"father" , 'field_of_study':"science",'password1': "123456",'password2':"123456" 
+         }
 
-    getPoem()
-         returns a python dictionary, json that includes random poem
+   * GET:
 
-       This function returns a random poet using an external api.
+         {
+         }
 
-    getJobName(name)
-         where name is the job name taken from user while registration
-         returns uuid of normalized job, or empty string
+* **OUTPUT**
+    * POST:
+
+          HTTP_201_CREATED : If successfully inserted into database.
+          HTTP_400_BAD_REQUEST : If given parameters not appropriate to insert into database.
+          HTTP_403_FORBIDDEN: If some error occurred due to api/server/database.
+    * GET:
+
+          HTTP_200_OK : Supports get request and returns a random poem in body in application/json format.
+
+#### **Endpoint /api/register/fe**
+
+    This script controls the registration api of PLATON_API, using django&mysql backend.
+        http://localhost:8000/api/register/fe
         
-       This function takes a string and using an external api it normalizes and returns the uuid of that job.
-
-    isValid(name, surname, password1, password2, email, about_me, job_uuid, forget_pw_ans, field_of_study)
-            where 'name': string, Name parameter given by user
-            where 'surname': string, Surname parameter given by user
-            where 'password1': string, Password1 given by user
-            where 'password2': string, Password2 given by user to check whether Password1 is matched.
-            where 'email': string, Email parameter given by user
-            where 'about_me': string, About me parameter given by user
-            where 'job_uuid': string, job uuid parameter taken from external api
-            where 'forget_pw_ans': string, forget password answer parameter given by user
-            where 'field_of_study': string, field of study parameter given by user
-            
-            returns True if given values appropriate to insert in database, else False
-        
-        This function takes input parameters and checks them if they are valid and return the boolean result.
+        'GET':
+            Renders a html page that includes form and random poem.
+        'POST':
+            Gets dictionary from body.
+            JSON Format : { 'name': "",                 string, Name parameter given by user
+                            'surname': "",              string, Surname parameter given by user
+                            'password1': "",            string, Password1 given by user
+                            'password2':"",             string, Password2 given by user to check whether Password1 is matched.
+                            'e_mail':"",                string, Email parameter given by user
+                            'about_me':"",              string, About me parameter given by user
+                            'job_name':"",              string, one word job description
+                            'forget_password_ans':"",   string, forget password answer parameter given by user
+                            'field_of_study':"" }       string, field of study parameter given by user
     
-    register_api(request)
-         where 'request': HttpResponse, Name parameter given by user
-        
-         returns Json object if 'GET' requested else nothing
-        
-       This function takes Httpresponse object and if 'POST' request used, it inserts into database
-
-    register_page(request)
-         where request HttpRequest to carry post and get requests
-    
-       This function takes a request and if POST, then it registers into system using another endpoint of this api
-       If get, it renders a form to register and also a random poem.
+* **Using form of our known HTML it takes parameters and posts into above described endpoint.**
+* **Output:**
+    * Always a random poem.
+    * Redirects into itself.
+    * If fail to insert, it shows an error message.
 ___
 
 # 2.Search Endpoint Documentation
