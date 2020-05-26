@@ -158,19 +158,19 @@ This module uses the tokens of the system for authentication. To use this endpoi
 
 > GET http://127.0.0.1:8000/api/search/?search_string=trial&filter={"job":"student"}
 
-    "You have to give your token"
+    "You have to give your token" Status Code: 401
 
 * 3rd Party API Error:
 
 > GET http://127.0.0.1:8000/api/search/?token=824514797890967718&search_string=trial
 
-    "There is a problem about the 3rd party APIs that I used. Please try again!!"
+    "There is a problem about the 3rd party APIs that I used. Please try again!!" , Status Code: 500
 
 * Input Error:
 
 > GET http://127.0.0.1:8000/api/search/?token=824514797890967718&search_string=trial&filter={"job":"dent"}
 
-    "You give your input in wrong format. Please check the API documentation for the appropriate input format!!"
+    "You give your input in wrong format. Please check the API documentation for the appropriate input format!!" Status Code : 400
 
 
     # 2.Search Endpoint Documentation
