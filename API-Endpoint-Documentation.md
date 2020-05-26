@@ -728,7 +728,7 @@ This module makes a search in the registered users of the platform. You can give
 
 # 9.Log In Endpoint Documentation
 
-This module makes a search in the registered users of the platform. You can give a search string and filters about the job and field of study of the user that you want to find. Also, a sorting criteria can be given as parameter. It searches and finds a list of users according to your criteria.
+This module allows a registered user to log in to the platform by returning the user a unique token.
 
 ## Input Format
 
@@ -741,94 +741,43 @@ This endpoint has no POST request. So if you send a post request it will give an
 GET request parameters:
 
     {   
-        token = "Your token will be here!!",
-        search_string = "The string that you want to search will be here",
-        filter = {"job" = "job_filter", "field_of_study" = "field_of_study_filter" },
-        sorting_criteria = "Sorting criteria will be here"
+        e_mail = "Your email will be here.",
+        password = "Your password will be here, hashed for protection."
     }
 
-* `token` parameter is explained in the **Authentication** part.
-* `search_string` parameter can be any string that you want to search. To see all of the users give an empty string`(like search_string="" not search_string=)` as the value of this parameter. You have to give the search_string parameter.
-* `filter` parameter is set of filters in the system. `job` can be any job in our system. `field_of_study` can be any string. `filter` parameter and its subparameters are not obligatory parameters. If you don' give this as a parameter system makes a search without filtering.
-* `sorting_criteria`is the sorting criteria of the result list. If any parameter is given the default sorting is made according to the semantic points of the results. **name_increasing**, **name_decreasing**, **surname_increasing**, **surname_decreasing** can be given as a parameter. It sorts the result list according to the parameter given.
+* `e_mail` parameter is the e-mail address user provides while registering to the system via `../api/register/` endpoint and then uses everytime they want to login to the platform. It must be a string in a e-mail address form, as indicated in the implementation.
+* `password` parameter is the password users set while registering to the to the system via `../api/register/` endpoint and can be changed via `../api/forgot_password/`. It is hashed for extra protection.
 
-## Authentication
-
-This module uses the tokens of the system for authentication. To use this endpoint, firstly register to the system with `../api/register/` endpoint and get a token using `../api/login/` endpoint. And give this token as an input to the request as:
-
-    { 
-        token = "Your token will be here!!" 
-    }
 
 ## Sample Output
 
 ### Request 
 
-> GET http://127.0.0.1:8000/api/search/?token=824514797890967718&search_string=trial&filter={"job":"student"}
+> GET http://127.0.0.1:8000/api/login/?e_mail=dummytest@hotmail.com&password=677g43e38y9608hs327604gp49j69
 
 ### Output
 
-    [
-        {
-            "name": "Test1",
-            "surname": "Test1",
-            "e-mail": "test@test.com",
-            "about_me": "I am a test user and I will be deleted when API is deployed!!",
-            "job": "Student",
-            "field_of_study": "Test Field1"
-        },
-        {
-            "name": "Test1",
-            "surname": "Test1",
-            "e-mail": "test@test.com",
-            "about_me": "I am a test user and I will be deleted when API is deployed!!",
-            "job": "Student",
-            "field_of_study": "Test Field1"
-        },
-        {
-            "name": "Test1",
-            "surname": "Test1",
-            "e-mail": "test@test.com",
-            "about_me": "I am a test user and I will be deleted when API is deployed!!",
-            "job": "Student",
-            "field_of_study": "Test Field1"
-        },
-        {
-            "name": "Test1",
-            "surname": "Test1",
-            "e-mail": "test@test.com",
-            "about_me": "I am a test user and I will be deleted when API is deployed!!",
-            "job": "Student",
-            "field_of_study": "Test Field1"
-        }
-    ]
+    "Welcome back!"
 
 ## Error Codes
 
-* Token Error:
+* Wrong Password:
 
-> GET http://127.0.0.1:8000/api/search/?search_string=trial&filter={"job":"student"}
+> GET http://127.0.0.1:8000/api/login/?e_mail=dummytest@hotmail.com&password=38glm2t1r22sue3oytkt7p8hti38m
 
-    "You have to give your token"
+    "Invalid e-mail or password!"
 
-* 3rd Party API Error:
+* Incorrect Email Format:
 
-> GET http://127.0.0.1:8000/api/search/?token=824514797890967718&search_string=trial
+> GET http://127.0.0.1:8000/api/login/?e_mail=dummytesthotmail.com&password=677g43e38y9608hs327604gp49j69
 
-    "There is a problem about the 3rd party APIs that I used. Please try again!!"
+    "Please use a valid e-mail address."
 
-* Input Error:
+* Empty Input:
 
-> GET http://127.0.0.1:8000/api/search/?token=824514797890967718&search_string=trial&filter={"job":"dent"}
+> GET http://127.0.0.1:8000/api/login/?e_mail=dummytest@hotmail.com&password=
 
-    "You give your input in wrong format. Please check the API documentation for the appropriate input format!!"
-
-
-    # 2.Search Endpoint Documentation
-
-This module makes a search in the registered users of the platform. You can give a search string and filters about the job and field of study of the user that you want to find. Also, a sorting criteria can be given as parameter. It searches and finds a list of users according to your criteria.
-
-
+    "Please fill all the required fields."
 
 
 # 10.Log Out Endpoint Documentation
