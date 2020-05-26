@@ -170,15 +170,7 @@ This module uses the tokens of the system for authentication. To use this endpoi
 
 > GET http://127.0.0.1:8000/api/search/?token=824514797890967718&search_string=trial&filter={"job":"dent"}
 
-    "You give your input in wrong format. Please check the API documentation for the appropriate input format!!" Status Code : 400
-
-
-    # 2.Search Endpoint Documentation
-
-This module makes a search in the registered users of the platform. You can give a search string and filters about the job and field of study of the user that you want to find. Also, a sorting criteria can be given as parameter. It searches and finds a list of users according to your criteria.
-
-
-
+    "You give your input in wrong format. Please check the API documentation for the appropriate input format!!" Status Code: 400
 
 # 3.Delete User Endpoint Documentation
 
