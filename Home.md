@@ -2,7 +2,6 @@ ___
 
 # **Welcome** to the Group 7's wiki!
 
-
 ## About Us
 * We are some junior computer students at Boğaziçi University and we take CMPE 352 course together. They call us Group 7 but we are a team. 
 * Here you can find general documentation about our project, group members, meeting notes, and communication plan.
@@ -29,8 +28,7 @@ _Back line from left to right: Ahmet Dadak, Kerem Uslular, H. Umut Ozdemir, Alpe
 ___
 
 ## Project
-* Project information will be uploaded soon.
-
+* To see our first application click [here](http://platonapi-env.eba-uiumcp2a.eu-central-1.elasticbeanstalk.com/).
 ## :mag: **Research**
 * [**GitHub Repository Exploration**](https://github.com/bounswe/bounswe2020group7/wiki/Research-GitHub-Repository-Exploration)
 * [**Git as a version management system**](https://github.com/bounswe/bounswe2020group7/wiki/Git-Research)
