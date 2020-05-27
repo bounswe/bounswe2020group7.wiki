@@ -1,12 +1,11 @@
 # 1. Registration Endpoint Documentation
-#### BELOW YOU CAN FIND AS TEXT FORMAT, BUT FROM [**HERE**](https://github.com/bounswe/bounswe2020group7/blob/practice-app-register/practice-app/platon_api/rest_api/register/rest_api.register.register.html) A HTML FORMAT
-#### DONT FORGET YOU NEED TO DONWLOAD TO VIEW HTML
+
 
 ___
-
 ### **DESCRIPTION**
 
-This collection of endpoints is designed to give registration authorization. It takes necessary parameters from user and if valid it inserts into database.
+This collection of endpoints is designed to give registration authorization. It takes necessary parameters from user and if valid it inserts into database.BELOW YOU CAN FIND AS TEXT FORMAT, BUT FROM [**HERE**](https://github.com/bounswe/bounswe2020group7/blob/practice-app-register/practice-app/platon_api/rest_api/register/rest_api.register.register.html) A HTML FORMAT
+DONT FORGET YOU NEED TO DONWLOAD TO VIEW HTML
 
 #### **Endpoint /api/register**
 
