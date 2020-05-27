@@ -748,18 +748,15 @@ GET request parameters:
 
 * **Success Response:**
 
-  * **Code:** 200
-    **Content:** `"You have succesfully logged out. Goodbye, see you soon!"`
+  * **Code:** 200, **Content:** `"You have succesfully logged out. Goodbye, see you soon!"`
  
 * **Error Response:**
 
-  * **Code:** 401 Unauthorized
-    **Content:** `"401 Unauthorized"`
+  * **Code:** 401 Unauthorized, **Content:** `"401 Unauthorized"`
 
   OR
 
-  * **Code:** 400 Bad Request
-    **Content:** `"400 Bad Request"`
+  * **Code:** 400 Bad Request, **Content:** `"400 Bad Request"`
 
 * **Sample Call:**
 
