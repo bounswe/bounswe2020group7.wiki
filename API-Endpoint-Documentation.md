@@ -788,7 +788,66 @@ This module uses the tokens of the system for authentication. To use this endpoi
 
     "Bad Request"
 
+# 12.Translation Endpoint Documentation
 
+This module translates about me part of a registered user according to the given token. The translation is from English to Yoda.
+
+## Input Format
+
+This endpoint has no POST request. So if you send a post request it will give an error. The output is the following:
+
+    {
+        "detail": "Method \"POST\" not allowed."
+    }
+
+GET request parameters:
+
+    {   
+        token = "Your token will be in URL",
+    }
+
+* `token` parameter is explained in the **Authentication** part.
+
+## Authentication
+
+This module uses the tokens of the system for authentication. To use this endpoint, firstly register to the system with `../api/register/` endpoint and get a token using `../api/login/` endpoint. And give this token as an input to the request as:
+
+    { 
+        token = "Your token will be in the URL" 
+    }
+
+## Sample Output
+
+### Request 
+
+> GET http://127.0.0.1:8000/api/translation/b2a52d9e497071389f750333b4376e920d6e6c80b6fa84a43c4684ee614f5ee9
+
+### Output
+
+    [
+      {
+    "translated": "A junior student at bogazici university and my major degree is in computer engineering,  I am,Also I study a minor degree in electrics and electronics engineering.Finally,I like everything about basketball."
+      }
+    ]
+
+## Error Codes
+
+* Invalid Token Error: When one input invalid token
+
+> GET http://127.0.0.1:8000/api/translation/invalidtoken
+
+    "error": "Unauthorized access" Status Code: 404
+
+* Key Error: When one requests more than 5 in an hour.
+
+> GET http://127.0.0.1:8000/api/search/b2a52d9e497071389f750333b4376e920d6e6c80b6fa84a43c4684ee614f5ee9
+
+    {
+    "error": {
+        "code": 429,
+        "message": "Too Many Requests: Rate limit of 5 requests per hour exceeded. Please wait for 59 minutes and 56 seconds."
+             }
+    }
 
 
 
