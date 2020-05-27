@@ -1,6 +1,10 @@
 ## Who am I?
 
-I'm Alperen, a junior computer engineering student at Boğaziçi University. 
+I'm Alperen, a junior computer engineering student at Boğaziçi University.
+
+## Personal contribution to Group 7's practice app
+
+I implemented the "logout" endpoint of our practice app. It provides the users with the ability to log out from the application.
 
 ## Work experience
 
