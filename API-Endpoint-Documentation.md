@@ -840,7 +840,7 @@ This module uses the tokens of the system for authentication. To use this endpoi
 
 * Key Error: When one requests more than 5 in an hour.
 
-> GET http://127.0.0.1:8000/api/search/b2a52d9e497071389f750333b4376e920d6e6c80b6fa84a43c4684ee614f5ee9
+> GET http://127.0.0.1:8000/api/translation/b2a52d9e497071389f750333b4376e920d6e6c80b6fa84a43c4684ee614f5ee9
 
     {
     "error": {
