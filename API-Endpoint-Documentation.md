@@ -416,12 +416,11 @@ This module uses the tokens of the system for authentication. To use this endpoi
 ### Output
 
     {
-        "name": "Test1",
-        "surname": "Test1",
-        "e-mail": "test@test.com",
-        "about_me": "I am a test user and I will be deleted when API is deployed!!",
-        "job": "Student",
-        "field_of_study": "Test Field1"
+        "status": "success",
+        "token": "824514797890967718",
+        "title": "Courtship Signals",
+        "joke": "Q. Why shouldn't you marry a tennis player?\r\nA. Because Love means nothing to them.",
+       
     }
         
 
@@ -431,8 +430,10 @@ This module uses the tokens of the system for authentication. To use this endpoi
 
 > GET http://127.0.0.1:8000/api/joke/
 
-    "You have to give your token"
-
+    {
+        "status": "invalid_token",
+       
+    }
 
 
 # 7.Forgot Password Endpoint Documentation
