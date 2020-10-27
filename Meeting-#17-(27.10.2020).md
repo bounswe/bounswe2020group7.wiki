@@ -62,19 +62,20 @@ Android -- Burak Ömür, Öykü Yılmaz, Orkan Akisu, Ertuğrul Bülbül
 
 * Everyone will make a research about the programming languages and frameworks that can be used in coding. Then, we will discuss and agree on the languages in the next meeting.
 
-
+* Our next meeting will be held on 30.10.2020.
 
 # 4. Action Items
 
 |   | Person | Action | Deadline |
 |:-:|:------:|:------:|:--------:|
 | 1 | Burhan Can Akkuş, Umutcan Uvut, Hilal Demir, Hüseyin Can Bölükbaş, Orkan Akisu | Create personal wiki pages | 31.10.2020 @23.59 |
-| 2 |  |  | 31.10.2020 @23.59 |
-| 3 |  |  |  |
-| 4 |  |  |  |
-| 5 |  |  |  |
-| 6 |  |  |  |
-| 8 |  |  |  |
-| 9 |  |  |  |
-| 10 |  |  |  |
+| 2 | Create a Trello page | Ertuğrul Bülbül | 02.11.2020 @23.59 |
+| 3 | Review Requirements | Everyone | 29.10.2020 @23.59|
+| 4 | Update Class Diagram | Halil Umut Özdemir, Öykü Yılmaz  | 02.11.2020 @23.59 |
+| 5 | Update Use Case Diagram | Burak Ömür, Hilal Demir| 02.11.2020 @23.59 |
+| 6 | Update Sequence Diagrams | Ahmet Dadak, Burhan Can Akkuş, Alperen Divriklioğlu | 02.11.2020 @23.59 |
+| 8 | Update Wiki Page | Burak Ömür | 02.11.2020 @23.59 |
+| 9 | Create Issues | Öykü Yılmaz | 27.10.2020 @23.59 |
+| 10 | Update Project Plan | Ahmet Dadak, Hasan Ramazan Yurt, Orkan Akisu, Hilal Demir, Hüseyin Can Bölükbaş, Umutcan Uvut | 02.11.2020 @23.59 |
+| 11 | Manage Labels | Burhan Can Akkuş, Ertuğrul Bülbül| 02.11.2020 @23.59 |
 
