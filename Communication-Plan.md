@@ -9,14 +9,14 @@
 | Available Team Members and Customer | Discussing the project and asking questions about confusing parts of the project | Face-to-face | Available place decided by customer | When necessary | Communicator |
 
 # Team Members
-* [***Öykü Yılmaz***](https://github.com/bounswe/bounswe2020group7/wiki/%C3%96yk%C3%BC-Y%C4%B1lmaz) (Communicator)
-* [***Burak Ömür***](https://github.com/bounswe/bounswe2020group7/wiki/Burak-%C3%96m%C3%BCr)
-* [***Meltem Arslan***](https://github.com/bounswe/bounswe2020group7/wiki/Meltem-Arslan)
-* [***Halil Umut Özdemir***](https://github.com/bounswe/bounswe2020group7/wiki/Halil-Umut-%C3%96zdemir)
-* [***Hasan Ramazan Yurt***](https://github.com/bounswe/bounswe2020group7/wiki/Hasan-Ramazan-Yurt)
-* [***Ahmet Dadak***](https://github.com/bounswe/bounswe2020group7/wiki/Ahmet-Dadak)
-* [***Kerem Uslular***](https://github.com/bounswe/bounswe2020group7/wiki/Kerem-Uslular)
-* [***Mehmet Temizel***](https://github.com/bounswe/bounswe2020group7/wiki/Mehmet-Temizel)
-* [***Ertuğrul Bülbül***](https://github.com/bounswe/bounswe2020group7/wiki/Ertu%C4%9Frul-B%C3%BClb%C3%BCl)
-* [***Alperen Divriklioğlu***](https://github.com/bounswe/bounswe2020group7/wiki/Alperen-Divriklio%C4%9Flu)
+
+* [**Burak Ömür**](https://github.com/bounswe/bounswe2020group7/wiki/Burak-%C3%96m%C3%BCr)
+* [**Halil Umut Özdemir**](https://github.com/bounswe/bounswe2020group7/wiki/Halil-Umut-%C3%96zdemir)
+* [**Hasan Ramazan Yurt**](https://github.com/bounswe/bounswe2020group7/wiki/Hasan-Ramazan-Yurt)
+* [**Öykü Yılmaz (Communicator)**](https://github.com/bounswe/bounswe2020group7/wiki/%C3%96yk%C3%BC-Y%C4%B1lmaz)
+* [**Ahmet Dadak**](https://github.com/bounswe/bounswe2020group7/wiki/Ahmet-Dadak)
+* [**Ertuğrul Bülbül**](https://github.com/bounswe/bounswe2020group7/wiki/Ertu%C4%9Frul-B%C3%BClb%C3%BCl)
+* [**Alperen Divriklioğlu**](https://github.com/bounswe/bounswe2020group7/wiki/Alperen-Divriklio%C4%9Flu)
+* [**Burhan Can Akkuş**](https://github.com/bounswe/bounswe2020group7/wiki/Burhan-Can-Akkuş)
+* [**Hüseyin Can Bölükbaş**](https://github.com/bounswe/bounswe2020group7/wiki/H%C3%BCseyin-Can-B%C3%B6l%C3%BCkba%C5%9F)
 
