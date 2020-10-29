@@ -3,8 +3,13 @@ ___
 # **Welcome** to the Group 7's wiki!
 
 ## About Us
-* We are some junior computer students at Boğaziçi University and we take CMPE 352 course together. They call us Group 7 but we are a team. 
+* We are some junior/senior computer students at Boğaziçi University and we take CMPE 352/451 course together. They call us Group 7 but we are a team. 
 * Here you can find general documentation about our project, group members, meeting notes, and communication plan.
+___
+* Our group members have slightly changed from CMPE352 to CMPE451. **Don't worry, Group 7's spirit will always be one.**
+___
+
+
 
 ![IMG_2192](https://user-images.githubusercontent.com/45578933/75605022-e3938180-5aef-11ea-9ae6-1539c1a79d4f.jpeg)
 _Front line from left to right: Mehmet Temizel, H. Ramazan Yurt, Oyku Yilmaz, Meltem Arslan, Burak Omur._
@@ -12,20 +17,18 @@ _Front line from left to right: Mehmet Temizel, H. Ramazan Yurt, Oyku Yilmaz, Me
 _Back line from left to right: Ahmet Dadak, Kerem Uslular, H. Umut Ozdemir, Alperen Divriklioglu, Ertugrul Bulbul._
 
 ## Who we are
-* [***Ahmet Dadak***](https://github.com/bounswe/bounswe2020group7/wiki/Ahmet-Dadak)
-* [***Alperen Divriklioğlu***](https://github.com/bounswe/bounswe2020group7/wiki/Alperen-Divriklio%C4%9Flu)
-* [***Burak Ömür***](https://github.com/bounswe/bounswe2020group7/wiki/Burak-%C3%96m%C3%BCr)
-* [***Ertuğrul Bülbül***](https://github.com/bounswe/bounswe2020group7/wiki/Ertu%C4%9Frul-B%C3%BClb%C3%BCl)
-* [***Halil Umut Özdemir***](https://github.com/bounswe/bounswe2020group7/wiki/Halil-Umut-%C3%96zdemir)
-* [***Hasan Ramazan Yurt***](https://github.com/bounswe/bounswe2020group7/wiki/Hasan-Ramazan-Yurt)
-* [***Kerem Uslular***](https://github.com/bounswe/bounswe2020group7/wiki/Kerem-Uslular)
-* [***Mehmet Temizel***](https://github.com/bounswe/bounswe2020group7/wiki/Mehmet-Temizel)
-* [***Meltem Arslan***](https://github.com/bounswe/bounswe2020group7/wiki/Meltem-Arslan)
-* [***Öykü Yılmaz***](https://github.com/bounswe/bounswe2020group7/wiki/%C3%96yk%C3%BC-Y%C4%B1lmaz)
 
+* [**Burak Ömür**](https://github.com/bounswe/bounswe2020group7/wiki/Burak-%C3%96m%C3%BCr)
+* [**Halil Umut Özdemir**](https://github.com/bounswe/bounswe2020group7/wiki/Halil-Umut-%C3%96zdemir)
+* [**Hasan Ramazan Yurt**](https://github.com/bounswe/bounswe2020group7/wiki/Hasan-Ramazan-Yurt)
+* [**Öykü Yılmaz (Communicator)**](https://github.com/bounswe/bounswe2020group7/wiki/%C3%96yk%C3%BC-Y%C4%B1lmaz)
+* [**Ahmet Dadak**](https://github.com/bounswe/bounswe2020group7/wiki/Ahmet-Dadak)
+* [**Ertuğrul Bülbül**](https://github.com/bounswe/bounswe2020group7/wiki/Ertu%C4%9Frul-B%C3%BClb%C3%BCl)
+* [**Alperen Divriklioğlu**](https://github.com/bounswe/bounswe2020group7/wiki/Alperen-Divriklio%C4%9Flu)
+* [**Burhan Can Akkuş**](https://github.com/bounswe/bounswe2020group7/wiki/Burhan-Can-Akkuş)
+* [**Hüseyin Can Bölükbaş**](https://github.com/bounswe/bounswe2020group7/wiki/H%C3%BCseyin-Can-B%C3%B6l%C3%BCkba%C5%9F)
 
-
-___
+__
 
 ## Project
 * To see our first application click [here](http://platonapi-env.eba-uiumcp2a.eu-central-1.elasticbeanstalk.com/).
