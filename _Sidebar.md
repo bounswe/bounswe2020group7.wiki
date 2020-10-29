@@ -30,19 +30,23 @@ ___
 * Plan Documents
   * [**Project Plan**](https://github.com/bounswe/bounswe2020group7/wiki/Project-Plan)
   * [**RAM**](https://github.com/bounswe/bounswe2020group7/wiki/PLATON-RAM)
-___
 
+___
+## <img src="https://github.com/bounswe/bounswe2020group7/blob/master/non_project/team_cool2.png?raw=true"  width="207" height="30" />
+
+* [**Meltem Arslan**](https://github.com/bounswe/bounswe2020group7/wiki/Meltem-Arslan)
+* [**Kerem Uslular**](https://github.com/bounswe/bounswe2020group7/wiki/Kerem-Uslular)
+* [**Mehmet Temizel**](https://github.com/bounswe/bounswe2020group7/wiki/Mehmet-Temizel)
+
+___
 
 ## <img src="https://github.com/bounswe/bounswe2020group7/blob/master/non_project/team_cool2.png?raw=true"  width="207" height="30" />
 
 * [**Burak Ömür**](https://github.com/bounswe/bounswe2020group7/wiki/Burak-%C3%96m%C3%BCr)
-* [**Meltem Arslan**](https://github.com/bounswe/bounswe2020group7/wiki/Meltem-Arslan)
 * [**Halil Umut Özdemir**](https://github.com/bounswe/bounswe2020group7/wiki/Halil-Umut-%C3%96zdemir)
 * [**Hasan Ramazan Yurt**](https://github.com/bounswe/bounswe2020group7/wiki/Hasan-Ramazan-Yurt)
 * [**Öykü Yılmaz (Communicator)**](https://github.com/bounswe/bounswe2020group7/wiki/%C3%96yk%C3%BC-Y%C4%B1lmaz)
 * [**Ahmet Dadak**](https://github.com/bounswe/bounswe2020group7/wiki/Ahmet-Dadak)
-* [**Kerem Uslular**](https://github.com/bounswe/bounswe2020group7/wiki/Kerem-Uslular)
-* [**Mehmet Temizel**](https://github.com/bounswe/bounswe2020group7/wiki/Mehmet-Temizel)
 * [**Ertuğrul Bülbül**](https://github.com/bounswe/bounswe2020group7/wiki/Ertu%C4%9Frul-B%C3%BClb%C3%BCl)
 * [**Alperen Divriklioğlu**](https://github.com/bounswe/bounswe2020group7/wiki/Alperen-Divriklio%C4%9Flu)
 * [**Burhan Can Akkuş**](https://github.com/bounswe/bounswe2020group7/wiki/Burhan-Can-Akkuş)
