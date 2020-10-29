@@ -45,6 +45,7 @@ ___
 * [**Mehmet Temizel**](https://github.com/bounswe/bounswe2020group7/wiki/Mehmet-Temizel)
 * [**Ertuğrul Bülbül**](https://github.com/bounswe/bounswe2020group7/wiki/Ertu%C4%9Frul-B%C3%BClb%C3%BCl)
 * [**Alperen Divriklioğlu**](https://github.com/bounswe/bounswe2020group7/wiki/Alperen-Divriklio%C4%9Flu)
+* [**Burhan Can Akkuş**](https://github.com/bounswe/bounswe2020group7/wiki/Burhan-Can-Akkuş)
 
 ___
 
