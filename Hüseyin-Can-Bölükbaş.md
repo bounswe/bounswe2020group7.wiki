@@ -11,4 +11,4 @@ I am currently senior Computer Engineering student in Boğaziçi University. I l
 * C#
 ## Contact with Me
 * [LinkedIn](https://www.linkedin.com/in/canbolukbas/)
-* [Mail Me](canbolukbas98@gmail.com)
+* [Mail Me](mailto:canbolukbas98@gmail.com)
