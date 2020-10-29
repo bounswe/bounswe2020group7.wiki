@@ -12,15 +12,3 @@ I am currently senior Computer Engineering student in Boğaziçi University. I l
 ## Contact with Me
 [LinkedIn](https://www.linkedin.com/in/canbolukbas/)
 Mail: canbolukbas98@gmail.com
-
-
-
-
-deneme
-# h1
-allllllah
-## h2
-dsdksdkk
-### h3
-**bold**
-
