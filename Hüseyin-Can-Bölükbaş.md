@@ -2,8 +2,8 @@
 ## Introduction
 I am currently senior Computer Engineering student in Boğaziçi University. I like doing creative activities and learning new concepts. I can define myself as a prudent person.
 ## Work Experiences
-* Yapı Kredi(1 Month): Developed a PL/SQL project.
-* Rapsodo(2 Months): Worked as a Computer Vision Intern. My responsibility was to increase the success rate of an object detection system.
+* Yapı Kredi Bank(1 Month): Worked as a Software Development Intern. Developed a PL/SQL project.
+* Rapsodo(2 Months): Worked as a Computer Vision Intern. My main responsibility was to increase the success rate of an object detection system.
 ## Programming Skills
 * Python
 * C++
@@ -11,4 +11,4 @@ I am currently senior Computer Engineering student in Boğaziçi University. I l
 * C#
 ## Contact with Me
 [LinkedIn](https://www.linkedin.com/in/canbolukbas/)
-Mail: canbolukbas98@gmail.com
+[Mail Me](canbolukbas98@gmail.com)
