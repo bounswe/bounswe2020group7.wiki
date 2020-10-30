@@ -8,9 +8,9 @@
 
 **4. Collaborator:** Any user working on the same workspace.
 
-**5. Deadline and Milestone Mechanism:** A mechanism to add deadlines for some tasks of the workspace on a timeline. This also helps users to distribute reqiurements among the collaborators so that they can keep track of the progress.
+**5. Deadline and Milestone Mechanism:** A mechanism to add deadlines for some tasks of the workspace on a timeline. This also helps users to distribute requirements among the collaborators so that they can keep track of the progress.
 
-**6. Editable Files:** Markdown files(.md), any code file(.c,.py,.cpp,.java,.js,.m), txt files, .tex files, etc.
+**6. Editable Files:** Markdown files(.md), any code file(.c,.py,.cpp,.java,.js,.m), txt files, .tex files
 
 **7. Filter:** Founder of the Project, Starting Date, Submission Deadline, Research Area/Topic and labels are filters in the advanced search of the platform.
 
@@ -32,7 +32,7 @@
 
 **16. Semantic Search:** Semantic search is a data searching technique in which a search query aims to not only find keywords but to determine the intent and contextual meaning of the words a person is using for search.
 
-**17. Sorting Criteria:** Date, number of collobarators needed.
+**17. Sorting Criteria:** Date, number of collaborators needed.
 
 **18. Terms of Use:** The legal agreements between a service provider and a person who wants to use that service.
 
@@ -54,9 +54,9 @@
 
 #### 1.1.1 Guests and Registration  
 
- * 1.1.1.1 Guests shall be able to register by providing account information which includes name, surname, e-mail, and optionally affinities, profile photo, past research, ResearchGate, and Google Scholar accounts.
+ * 1.1.1.1 Guests shall be able to register by providing account information which includes name, surname, e-mail, affinities and optionally profile photo, past research, ResearchGate, and Google Scholar accounts.
 
- * 1.1.1.2 Guests shall be able to register by using their Google accounts.
+ * 1.1.1.2 Guests should be able to register by using their Google accounts.
 
  * 1.1.1.3 Guests shall accept the Terms of Use and Privacy Policy in order to register.
 
@@ -64,9 +64,9 @@
 
  * 1.1.1.5 Guests shall be able to see upcoming events and their details, and project descriptions.
 
- * 1.1.1.6 Guests shall be able to see trending projects.
+ * 1.1.1.6 Guests should be able to see trending projects.
 
-#### 1.1.2 Login   
+#### 1.1.2 Login
 
  * 1.1.2.1 Users shall be able to login by using their e-mail addresses and passwords.
 
@@ -102,7 +102,7 @@
 
  * 1.1.4.7 Collaborators of a workspace shall be able to upload the related materials such as editable files, plots, PDF files.
 
- * 1.1.4.8 Collaborators of a workspace shall be able to edit editable files.
+ * 1.1.4.8 Collaborators of a workspace should be able to edit editable files.
 
  * 1.1.4.9 Users shall be able to view the related materials of the public workspaces when the project is in the Published State or the Search for Collaborators State.
 
@@ -140,24 +140,24 @@
 
  * 1.1.6.2 Users and guests shall be able to do an advanced search on only public workspaces, upcoming events, and any profile by specifying filters such as founder of the project, starting date, submission deadline, research area/topic and labels.
 
- * 1.1.6.3 Users and guests shall be able to sort search results according to the sorting criteria as date, and number of collobarators needed.
+ * 1.1.6.3 Users and guests shall be able to sort search results of workspaces according to the sorting criteria as date, and number of collaborators needed, alphabetical order.
+
+ * 1.1.6.4 Users and guests shall be able to sort search results of upcoming events according to the sorting criteria as date, alphabetical order.
+
+ * 1.1.6.5 Users and guests shall be able to sort search results of users according to the sorting criteria as alphabetical order.
 
 
 ### 1.2 System Requirements   
 
 #### 1.2.1 System   
 
- * 1.2.1.1 System shall provide a site map to navigate the users.
+ * 1.2.1.1 System shall provide the activities of the users that are followed or in collaboration as a stream in the home page.
 
- * 1.2.1.2 System shall provide the activities of the users that are followed or in collaboration as a stream in the home page.
+ * 1.2.1.2 System shall provide date information about upcoming events.
 
- * 1.2.1.3 System shall provide date information about upcoming events.
+ * 1.2.1.3 System should provide profile recommendations for new people to follow. should yap
 
-
-
- * 1.2.1.5 System shall provide profile recommendations for new people to follow.
-
- * 1.2.1.6 The home page shall provide workspace recommendations for Users which are at Search for Collaborators State according to the requirements explained in 1.2.4.
+ * 1.2.1.4 System shall provide workspace recommendations for Users which are at Search for Collaborators State according to the requirements explained in 1.2.4. 
 
 
 #### 1.2.2 Search Engine  
@@ -182,7 +182,7 @@
 
  * 1.2.3.4 Recommendation system shall recommend appropriate Users for the projects which are at the Search for Collaborators State.
 
-#### 1.2.4 Notification   
+#### 1.2.4 Notification 
 
  * 1.2.4.1 The system should send notifications to users when new conferences have been added.
 
@@ -193,8 +193,6 @@
  * 1.2.4.4 The system should send notifications to the user when he/she gets accepted for collaboration from a project.
 
  * 1.2.4.5 The system should send notifications to the collaborators of the workspace when any application for collaboration request is sent to that workspace.
-
- * 1.2.4.6 The system should send notifications to the collaborators of the workspace when a deadline for any assigned issue is closed.
 
 #### 1.2.5 Project/Issue Management System  
 
@@ -214,7 +212,7 @@
 
 * 1.2.6.4 Profile page shall provide the follower information which is the number of followers, the number of followed users and links to profile pages followers and followed users.
 
-* 1.2.6.5 Profile page shall provide account information which includes name, surname, e-mail certainly and affilities, profile photo, research, ResearchGate and Google Scholar accounts if these information is provided to the system.
+* 1.2.6.5 Profile page shall provide account information which includes name, surname, e-mail certainly and affinities, profile photo, research, ResearchGate and Google Scholar accounts if these information is provided to the system.
 
 * 1.2.6.6 A public profile page and all information provided (described in 1.2.6.3, 1.2.6.4, 1.2.6.5) shall be able to be viewed by any user in the system.
 
@@ -236,9 +234,9 @@
 
  * 2.2.2 System shall use HTTPS Protocol.
 
- * 2.2.3 System objects shall be encrypted with MD5.
+ * 2.2.3 System objects shall be encrypted.
 
- * 2.2.4 System shall be backed up to AWS at the end of each day.
+ * 2.2.4 System shall be backed up to AWS at the end of each day according to GMT +3.
 
 ###  2.3 Portability   
 
@@ -252,8 +250,6 @@
 
  * 2.3.5 Web Application shall support Opera version 66.0.3515.115 or later.
 
- * 2.3.6 Mobile Browsers shall redirect to the mobile application.
-
 ###  2.4 Ethical Issues and Legal Constraints   
 
  * 2.4.1 In this application "personal information", "contact information", "copyrighted contents", etc. shall be used according to the rules of [GDPR](https://github.com/bounswe/bounswe2020group7/wiki/GDPR-Research) and [KVKK](https://github.com/bounswe/bounswe2020group7/wiki/GDPR-Research).
@@ -262,7 +258,7 @@
 
  * 2.4.3 New users should accept the "Terms of Use" and "Privacy Policy" of the platform which are prepared according to relevant regulations.
 
-  2.5 Implementation   
+###  2.5 Implementation   
 
  * 2.5.1 The application shall be deployable on a remote and manually configurable remote server.
 
@@ -270,11 +266,9 @@
 
  * 2.5.3 The application shall include necessary API implementations.
 
- * 2.5.4 The color designs of the platform will be made to improve the experience of color-blind people.
+ * 2.5.4 There shall be a web platform and a native Android application that supports the same functionalities.
 
- * 2.5.5 There shall be a web platform and a native Android application that supports the same functionalities.
-
- * 2.5.6 The implementation of the system should follow [W3C standards](https://www.w3.org/standards/) and [W3C Activity Streams Protocol](https://www.w3.org/TR/activitystreams-core/).
+ * 2.5.5 The implementation of the system should follow [W3C standards](https://www.w3.org/standards/) and [W3C Activity Streams Protocol](https://www.w3.org/TR/activitystreams-core/).
 
 
 
