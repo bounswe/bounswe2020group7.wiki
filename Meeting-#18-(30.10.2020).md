@@ -38,13 +38,14 @@
 
 * Project requirements revised. Some of them were removed as they were redundant and some were changed to nice-to-have format.
 
+* For Backend Implementation, Python language will be used. The framework will be determined among Backend subteam members.
+
 * For Android Implementation, the language will be determined among Android subteam members.
-
-
 
 # 4. Action Items
 
 |   | Person | Action | Deadline |
 |:-:|:------:|:------:|:--------:|
-| 1 | Burak Ömür, Öykü Yılmaz, Ertuğrul Bülbül, Orkan Akisu | Determining Android Implementation language | 02.11.2020 @23.59 |
+| 1 | Halil Umut Özdemir, Hilal Demir, Alperen Divriklioğlu, Hüseyin Can Bölükbaş | Determining Backend framework | 02.11.2020 @23.59 | 
+| 2 | Burak Ömür, Öykü Yılmaz, Ertuğrul Bülbül, Orkan Akisu | Determining Android Implementation language | 02.11.2020 @23.59 | 
 
