@@ -155,7 +155,7 @@
 
  * 1.2.1.2 System shall provide date information about upcoming events.
 
- * 1.2.1.3 System should provide profile recommendations for new people to follow. should yap
+ * 1.2.1.3 System should provide profile recommendations for new people to follow.
 
  * 1.2.1.4 System shall provide workspace recommendations for Users which are at Search for Collaborators State according to the requirements explained in 1.2.4. 
 
