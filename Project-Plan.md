@@ -11,4 +11,3 @@ Plan As pdf can be found [**here**](https://github.com/bounswe/bounswe2020group7
 
 Gantt Chart As pdf can be found [**here**](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/Plans/Platon_gc_v2.pdf)
 
-![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/Plans/revised_plan/gantt_revised.jpg)
