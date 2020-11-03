@@ -32,7 +32,7 @@ Three months ago, there have been a new finding about the black holes and Aysin 
 
 1. She first enters the website and sees the initial page. 
 
-1. She logs into the platform using her Google account.
+1. She logs into the platform using her credentials.
 
 1. After the login process, she will enter the home page of the platform.
 
@@ -48,25 +48,21 @@ Three months ago, there have been a new finding about the black holes and Aysin 
 
 ### Acceptance Criteria
 
-1.1.2.1 Registered users shall be able to login by using their e-mail addresses and passwords, or with their Google accounts.
+1.1.2.1 Users shall be able to login by using their e-mail addresses and passwords.
 
-1.1.4.1 Registered users shall be able to create public/private workspace.
+1.1.4.1 Users shall be able to create public/private workspace.
 
-1.1.4.2 Registered users shall be able to invite registered users to the workspace at Search for Collaborators State.
+1.1.4.2 Users shall be able to invite users to the workspace at Search for Collaborators State.
 
-1.1.4.6 Registered users shall set the workspace information while creation of the workspace.
+1.1.4.6 Users shall set the workspace information (which is long & short description, title, labels, related upcoming events, number of collaborators) during the workspace creation phase.
 
-1.1.4.7 Collaborators of a workspace shall be able to upload the related materials.
+1.1.4.7 Collaborators of a workspace shall be able to upload the related materials such as editable files, plots, PDF files.
 
 1.1.4.8 Collaborators of a workspace shall be able to edit editable files.
 
-1.1.4.12 Collaborators shall be able to create, close and reopen issues and assign any collaborator.
+1.1.4.12 Collaborators shall be able to create, close and reopen issues and assign any collaborator.The definition of the issue can be found under the Glossary part.
 
-1.2.1.1 The home page shall have a site map to navigate the users.
-
-1.2.1.2 The home page shall have an activity stream for registered users.
-
-1.2.1.3 The home page shall have date information about upcoming events.
+1.2.1.2 System shall provide date information about upcoming events.
 
 1.2.1.4 The home page shall provide a mechanism that users can use to search.
 
