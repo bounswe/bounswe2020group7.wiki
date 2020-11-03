@@ -32,7 +32,7 @@ ___
   * [**RAM**](https://github.com/bounswe/bounswe2020group7/wiki/PLATON-RAM)
 
 ___
-## <img src="https://github.com/bounswe/bounswe2020group7/blob/master/non_project/team_cool2.png?raw=true"  width="207" height="30" />
+## <img src="https://github.com/bounswe/bounswe2020group7/blob/master/non_project/team_cool_old3.png?raw=true"  width="207" height="30" />
 
 * [**Meltem Arslan**](https://github.com/bounswe/bounswe2020group7/wiki/Meltem-Arslan)
 * [**Kerem Uslular**](https://github.com/bounswe/bounswe2020group7/wiki/Kerem-Uslular)
