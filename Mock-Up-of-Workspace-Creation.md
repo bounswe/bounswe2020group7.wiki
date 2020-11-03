@@ -5,7 +5,7 @@ Ayşin Özker is a woman professor who studies mathematical physics and general 
 
 ![1](https://user-images.githubusercontent.com/54734583/76242707-31bf2800-6248-11ea-850f-c6536d520e80.jpg)
 
-2. She logs into the platform using her Google account.
+2. She logs into the platform using her credentials.
 
 ![2](https://user-images.githubusercontent.com/54734583/76242712-3388eb80-6248-11ea-94b6-f98767852603.jpg)
 
