@@ -28,6 +28,7 @@ _Back line from left to right: Ahmet Dadak, Kerem Uslular, H. Umut Ozdemir, Alpe
 * [**Burhan Can Akkuş**](https://github.com/bounswe/bounswe2020group7/wiki/Burhan-Can-Akkuş)
 * [**Hüseyin Can Bölükbaş**](https://github.com/bounswe/bounswe2020group7/wiki/H%C3%BCseyin-Can-B%C3%B6l%C3%BCkba%C5%9F)
 * [**Hilal Demir**](https://github.com/bounswe/bounswe2020group7/wiki/Hilal-Demir)
+* [**Umutcan Uvut**](https://github.com/bounswe/bounswe2020group7/wiki/Umutcan-Uvut)
 
 __
 
