@@ -70,7 +70,7 @@
 
  * 1.1.2.1 Users shall be able to login by using their e-mail addresses and passwords.
 
- * 1.1.2.2 Users shall be able to login by using their Google accounts.
+ * 1.1.2.2 Users should be able to login by using their Google accounts.
 
  * 1.1.2.3 Users shall be able to reset their password if they ever forget it.
 
@@ -92,7 +92,7 @@
 
  * 1.1.4.2 Users shall be able to invite users to the workspace at Search for Collaborators State.
 
- * 1.1.4.3 Users shall be able to send a request for collaboration to the public workspaces at Search for Collaborators State.
+ * 1.1.4.3 Users shall be able to send a request for collaboration to the public workspaces at Search for Collaborators State or Ongoing State.
 
  * 1.1.4.4 Users shall be able to accept/reject workspace invitations.
 
@@ -140,11 +140,11 @@
 
  * 1.1.6.2 Users and guests shall be able to do an advanced search on only public workspaces, upcoming events, and any profile by specifying filters such as founder of the project, starting date, submission deadline, research area/topic and labels.
 
- * 1.1.6.3 Users and guests shall be able to sort search results of workspaces according to the sorting criteria as date, and number of collaborators needed, alphabetical order.
+ * 1.1.6.3 Users and guests should be able to sort search results of workspaces according to the sorting criteria as date, and number of collaborators needed, alphabetical order.
 
- * 1.1.6.4 Users and guests shall be able to sort search results of upcoming events according to the sorting criteria as date, alphabetical order.
+ * 1.1.6.4 Users and guests should be able to sort search results of upcoming events according to the sorting criteria as date, alphabetical order.
 
- * 1.1.6.5 Users and guests shall be able to sort search results of users according to the sorting criteria as alphabetical order.
+ * 1.1.6.5 Users and guests should be able to sort search results of users according to the sorting criteria as alphabetical order.
 
 
 ### 1.2 System Requirements   
@@ -159,6 +159,7 @@
 
  * 1.2.1.4 System shall provide workspace recommendations for Users which are at Search for Collaborators State according to the requirements explained in 1.2.4. 
 
+ * 1.2.1.5 System shall verify each newly registered account via e-mail.
 
 #### 1.2.2 Search Engine  
 
@@ -190,9 +191,9 @@
 
  * 1.2.4.3 The system shall send notifications when a user gets a new comment or rating.
 
- * 1.2.4.4 The system should send notifications to the user when he/she gets accepted for collaboration from a project.
+ * 1.2.4.4 The system shall send notifications to the user when he/she gets accepted for collaboration from a project.
 
- * 1.2.4.5 The system should send notifications to the collaborators of the workspace when any application for collaboration request is sent to that workspace.
+ * 1.2.4.5 The system shall send notifications to the collaborators of the workspace when any application for collaboration request is sent to that workspace.
 
 #### 1.2.5 Project/Issue Management System  
 
