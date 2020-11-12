@@ -8,5 +8,4 @@ Plan As pdf can be found [**here**](https://github.com/bounswe/bounswe2020group7
 ![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/Plans/Platonv2-4.jpg)
 
 
-Gantt Chart As pdf can be found [**here**](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/Plans/Platon_gc_v2.pdf)
 
