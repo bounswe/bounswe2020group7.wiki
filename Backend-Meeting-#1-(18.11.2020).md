@@ -18,15 +18,19 @@
 
 # 3. Meeting Notes
 
-* All tasks are allocated to team members. No task left in the project plan.
+* All tasks are allocated to the team members. No task is left in the project plan.
 
-* Assigning somebody to specialize in Activity Streams is an option.
+* Assigning somebody to specialize in Activity Streams is an option. We'll decide that on next meeting.
 
-* Initial Notifications Implementation is an option, although it is not included in Internal Milestone. 
+* Notifications Implementation may be implemented before Internal Milestone.
 
-* Reporting System task in the system is stated as not important by the previous customer. Therefore storing reports in the database is just an option right now.
+* Reporting System task in the system was stated as not important by the previous customer. Therefore storing reports in the database is just an option right now. 
 
 * Umut will implement Private Profile Restriction System. It will be in the form of a decorator. It will also be used by Follow System.
+
+* Hilal will implement JobsAPI and SkillsAPI.
+
+* Hüseyin Can is working on the Follow System.
 
 
 # 4. Action Items
