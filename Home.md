@@ -7,10 +7,9 @@ ___
 * Here you can find general documentation about our project, group members, meeting notes, and communication plan.
 ___
 * Our group members have slightly changed from CMPE352 to CMPE451. **Don't worry, Group 7's spirit will always be one.**
+
 ___
-
-
-
+* Old Members (CMPE 352)
 ![IMG_2192](https://user-images.githubusercontent.com/45578933/75605022-e3938180-5aef-11ea-9ae6-1539c1a79d4f.jpeg)
 _Front line from left to right: Mehmet Temizel, H. Ramazan Yurt, Oyku Yilmaz, Meltem Arslan, Burak Omur._
 
