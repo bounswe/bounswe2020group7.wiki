@@ -43,25 +43,16 @@ Germione decides to continue her life in academics and she wants to apply for a 
 
 * 1.2.1.4 System shall provide workspace recommendations for Users which are at Search for Collaborators State according to the requirements explained in 1.2.4.
 * 1.2.2.1 System shall provide a mechanism that users can use to search.
-
 * 1.2.2.2 Search engine shall search content concerning the research area, topic, and scope.
-
 * 1.2.2.3 Search engine shall provide recent search history for the users.
-
 * 1.2.2.4 System shall support searching for semantically related content.
-
 * 1.2.2.5 System should have a tag mechanism to enhance the recommendation, searching and related functionalities.
 * 1.2.3.1 The platform shall support a recommendation system.
-
 * 1.2.3.2 The platform shall provide definitive labels according to the user's skills.
-
 * 1.2.3.3 Recommendation system shall recommend appropriate projects for the interests and technical suitability to Users.
-
 * 1.2.3.4 Recommendation system shall recommend appropriate Users for the projects which are at the Search for Collaborators State.
 * 1.2.6.1 A profile page shall be public or private.
-
 * 1.2.6.2 Profile Page of any user shall be different from each other at least by e-mail information.
-
 * 1.2.6.3 Profile page shall include the research information which is fetched from Google Scholar or ResearchGate account of the user if this accounts are provided to the system.
 
 * 1.2.6.4 Profile page shall provide the follower information which is the number of followers, the number of followed users and links to profile pages followers and followed users.
