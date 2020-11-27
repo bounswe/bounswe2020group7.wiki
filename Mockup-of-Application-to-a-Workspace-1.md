@@ -27,6 +27,4 @@
 * (1.1.1.5) Guests shall be able to see upcoming events and their details, and project descriptions.
 * (1.1.6.1) A user shall be able to search only public workspaces, upcoming events, and any profile using keywords.
 * (1.1.2.1) Users shall be able to login by using their e-mail addresses and passwords.
-* (1.1.4.3) Registered users shall be able to apply to the public workspaces at Search for Collaborators State or Ongoing State.
-* (1.2.4.4) The system shall send notifications to the registered user when he/she gets accepted from a project.
 * (2.3.1) Mobile Application shall support Android version 7.1.2 or later.
