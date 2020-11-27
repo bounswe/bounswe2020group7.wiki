@@ -9,7 +9,7 @@ ___
 * Our group members have slightly changed from CMPE352 to CMPE451. **Don't worry, Group 7's spirit will always be one.**
 ___
 ### How we look (CMPE 451)
-
+![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/group.png)
 ### How we used to look (CMPE 352)
 ![IMG_2192](https://user-images.githubusercontent.com/45578933/75605022-e3938180-5aef-11ea-9ae6-1539c1a79d4f.jpeg)
 _Front line from left to right: Mehmet Temizel, H. Ramazan Yurt, Oyku Yilmaz, Meltem Arslan, Burak Omur._
