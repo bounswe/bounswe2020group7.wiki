@@ -46,11 +46,10 @@
 12. He is very happy because he will a part of his "dream project" this time.
 
 ### Acceptance Criteria
-* (2.3.1) Mobile Application shall support Android version 7.1.2 or later.
 * (1.1.1.2) Guests shall be able to do basic & advanced search with using filters.
+* (1.1.1.5) Guests shall be able to see upcoming events and their details, and project descriptions.
 * (1.1.6.1) A user shall be able to search only public workspaces, upcoming events, and any profile using keywords.
-* (1.1.1.3) Guests shall be able to see upcoming events and their details, and project descriptions.
-* (1.1.6.3) Users shall be able to sort search results according to the sorting criteria.
-* (1.1.2.1) Registered users shall be able to login by using their e-mail addresses and passwords, or with their Google accounts.
-* (1.1.4.3) Registered users shall be able to apply to the public workspaces at Search for Collaborators State.
-* (1.2.4.4) The system should send notifications to the registered user when he/she gets accepted from a project.
+* (1.1.2.1) Users shall be able to login by using their e-mail addresses and passwords.
+* (1.1.4.3) Registered users shall be able to apply to the public workspaces at Search for Collaborators State or Ongoing State.
+* (1.2.4.4) The system shall send notifications to the registered user when he/she gets accepted from a project.
+* (2.3.1) Mobile Application shall support Android version 7.1.2 or later.
