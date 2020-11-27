@@ -64,10 +64,6 @@ Three months ago, there have been a new finding about the black holes and Aysin 
 
 1.2.1.2 System shall provide date information about upcoming events.
 
-1.2.1.4 The home page shall provide a mechanism that users can use to search.
-
-1.2.1.5 The home page shall provide profile recommendations for new people to follow.
 
 1.2.3.4 Recommendation system shall recommend appropriate Registered Users for the projects which are at the Search for Collaborators State.
 
-1.2.5.4 A workspace shall be able to be linked to an upcoming event in the system, and then the project's deadline shall automatically be set as the deadline of that particular upcoming event.
