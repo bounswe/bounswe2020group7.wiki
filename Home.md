@@ -34,7 +34,7 @@ _Back line from left to right: Ahmet Dadak, Kerem Uslular, H. Umut Ozdemir, Alpe
 __
 
 ## Project
-* To see our first application click [here](http://platonapi-env.eba-uiumcp2a.eu-central-1.elasticbeanstalk.com/).
+* To see our first application click [here](http://ec2-18-198-208-63.eu-central-1.compute.amazonaws.com).
 ## :mag: **Research**
 * [**GitHub Repository Exploration**](https://github.com/bounswe/bounswe2020group7/wiki/Research-GitHub-Repository-Exploration)
 * [**Git as a version management system**](https://github.com/bounswe/bounswe2020group7/wiki/Git-Research)
