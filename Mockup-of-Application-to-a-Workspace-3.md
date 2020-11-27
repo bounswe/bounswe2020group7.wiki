@@ -8,4 +8,4 @@
 
 
 ### Acceptance Criteria
-* (1.2.4.4) The system should send notifications to the registered user when he/she gets accepted from a project.
+* (1.2.4.4) The system shall send notifications to the registered user when he/she gets accepted from a project.
