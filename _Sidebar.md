@@ -60,6 +60,7 @@ ___
 ___
 
 ## <img src="https://github.com/bounswe/bounswe2020group7/blob/master/non_project/meet_cool2.png?raw=true"  width="207" height="30" />
+* [**Backend Meeting #2 (16.12.2020)**](https://github.com/bounswe/bounswe2020group7/wiki/Backend-Meeting-%232-(16.12.2020))
 * [**Meeting #23 (15.12.2020)**](https://github.com/bounswe/bounswe2020group7/wiki/Meeting-%2323-(15.12.2020))
 * [**Meeting #22 (25.11.2020)**](https://github.com/bounswe/bounswe2020group7/wiki/Meeting-%2322-(25.11.2020))
 * [**Meeting #21 (21.11.2020)**](https://github.com/bounswe/bounswe2020group7/wiki/Meeting-%2321-(21.11.2020))
