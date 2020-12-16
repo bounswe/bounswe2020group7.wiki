@@ -18,7 +18,7 @@
 
 1. Discuss the current progress on backend.
 
-2. Preparing for Initial Milestone 2.
+2. Preparing for Internal Milestone 2.
 
 3. Going over open issues related to us.
 
