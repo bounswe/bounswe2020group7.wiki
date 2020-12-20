@@ -1,7 +1,7 @@
 # 1. Details
 
 * **Location**: Discord
-* **Date**: 03.12.2020
+* **Date**: 02.12.2020
 * **Time**: 18.00-18.30
 
 ## Attendees
