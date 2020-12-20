@@ -7,6 +7,7 @@
 | All Team Members | Giving feedback | Slack, Skype | Web Platform | Anytime | Any Team Member |
 | All Team Members | Tracking issues and tasks | GitHub | Web Platform | Anytime | Any Team Member |
 | Available Team Members and Customer | Discussing the project and asking questions about confusing parts of the project | Face-to-face | Available place decided by customer | When necessary | Communicator |
+| Backend Team | General Discussion about the project specifically on backend part | Web Platform | Discord | Every Wednesday @18.00| Any Team Member |
 
 # Team Members
 
