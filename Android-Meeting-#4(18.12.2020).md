@@ -1,7 +1,7 @@
 # 1. Details
 
 * **Location**: Zoom
-* **Date**: 09.12.2020
+* **Date**: 18.12.2020
 * **Time**: 21.00
 
 ## Attendees
