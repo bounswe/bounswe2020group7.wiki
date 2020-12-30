@@ -85,4 +85,14 @@ To delete a milestone, click on the delete button on the right of the milestone.
 You will receive notifications for:
 by default. If you do not want to receive notifications, you may mute them.
 ### Home Page
-Home page consists of mainly three parts: Upcoming events, Trending Projects, and 
+Home page consists of mainly three parts: Upcoming events, Trending Projects, and Activity Stream
+#### Upcoming events
+Upcoming Conferences, Journal Special Issues, Submission Deadlines and CFP (call for papers) documents. These are provided by CFP API. If you search for an upcoming event, you may visit its website by clicking on the search result.
+#### Trending Projects
+Under this section, trending public workspaces are listed. You  may see its details by clicking on the name of the project.
+#### Activity Stream
+### Search
+Platon supports semantic search. Semantic search is a data searching technique in which a search query aims to not only find keywords but to determine the intent and contextual meaning of the words a person is using for search.
+You may search for users, workspaces, and upcoming events.
+You may use the filters related to every search type to narrow down your search.
+Only public workspaces will be listed in the workspace search.
