@@ -73,6 +73,7 @@ __
 * [**Meeting #24 (15.12.2020)**](https://github.com/bounswe/bounswe2020group7/wiki/Meeting-%2324-(15.12.2020))
 * [**Backend Meeting #4 (16.12.2020)**](https://github.com/bounswe/bounswe2020group7/wiki/Backend-Meeting-%232-(16.12.2020))
 * [**Backend Meeting #5 (23.12.2020)**](https://github.com/bounswe/bounswe2020group7/wiki/Backend-Meeting-%235-(23.12.2020))
+* [**Meeting #25 (28.12.2020)**](https://github.com/bounswe/bounswe2020group7/wiki/Meeting-%2325-(28.12.2020))
 
 
 ___
