@@ -33,7 +33,7 @@
 |   | Person | Action | Deadline |
 |:-:|:------:|:------:|:--------:|
 | 1 | Alperen Divriklioglu | Complete Missing Unit Tests | 4.01.2021 | 
-| 2 | ? | Implement Report System | 12.01.2021 |
+| 2 | Hilal Demir | Implement Report System | 12.01.2021 |
 | 3 | Hüseyin Can Bölükbaş | Research & Implement Activity Stream | 12.01.2021 |
 | 4 | Halil Umut Özdemir | Implement Recommendation System | 12.01.2021 |
 | 5 | ? | Implement Tag-based Search & Notification Systems | 12.01.2021 |
