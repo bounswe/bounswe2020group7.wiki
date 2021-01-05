@@ -34,6 +34,7 @@ ___
   * [**Milestone Report 1 (04.05.2020)**](https://github.com/bounswe/bounswe2020group7/blob/master/deliverables/M1-Group7.pdf)
   * [**Milestone Report 2 (26.05.2020)**](https://github.com/bounswe/bounswe2020group7/blob/master/practice-app/M2-Group7.pdf)
   * [**Milestone Report 3 (29.11.2020)**](https://github.com/bounswe/bounswe2020group7/blob/master/deliverables/M3-Group7.pdf)
+  * [**Milestone Report 4 (05.01.2021)**](https://github.com/bounswe/bounswe2020group7/blob/master/deliverables/M4-Group7.pdf)
 ___
 ## <img src="https://github.com/bounswe/bounswe2020group7/blob/master/non_project/team_cool_old3.png?raw=true"  width="207" height="30" />
 
