@@ -6,7 +6,7 @@ Plan As pdf can be found [**here**](https://github.com/bounswe/bounswe2020group7
 ![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/Plans/Platonv2-2.jpg)
 ![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/Plans/Platonv2-3.jpg)
 ![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/Plans/Platonv2-4.jpg)
-
+![](https://github.com/bounswe/bounswe2020group7/blob/master/non_project/Plans/Platonv2-5.jpg)
 
 
 
