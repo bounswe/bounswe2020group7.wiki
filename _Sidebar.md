@@ -65,6 +65,7 @@ ___
 * [**Meeting #26 (29.12.2020)**](https://github.com/bounswe/bounswe2020group7/wiki/Meeting-%2326-(29.12.2020))
 * [**Meeting #25 (28.12.2020)**](https://github.com/bounswe/bounswe2020group7/wiki/Meeting-%2325-(28.12.2020))
 * [**Backend Meeting #5 (23.12.2020)**](https://github.com/bounswe/bounswe2020group7/wiki/Backend-Meeting-%235-(23.12.2020))
+* [**Frontend Meeting #4 (21.12.2020)**](https://github.com/bounswe/bounswe2020group7/wiki/Frontend-Meeting-%234-(21.12.2020))
 * [**Android Meeting #4 (18.12.2020)**](https://github.com/bounswe/bounswe2020group7/wiki/Android-Meeting-%234(18.12.2020))
 * [**Backend Meeting #4 (16.12.2020)**](https://github.com/bounswe/bounswe2020group7/wiki/Backend-Meeting-%234-(16.12.2020))
 * [**Meeting #24 (15.12.2020)**](https://github.com/bounswe/bounswe2020group7/wiki/Meeting-%2324-(15.12.2020))
