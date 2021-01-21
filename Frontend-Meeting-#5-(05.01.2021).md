@@ -21,7 +21,7 @@
 
 # 3. Meeting Notes
 
-* After assessment of Milestone 2, I was seen that some tasks from Milestone 2 are not completed.
+* After assessment of Milestone 2, It was seen that some tasks from Milestone 2 are not completed.
 * Tasks for Milestone 3 are distributed.
 
 # 4. Action Items
