@@ -28,7 +28,7 @@
 
 |   | Person | Action | Deadline |
 |:-:|:------:|:------:|:--------:|
-| 1 | Ahmet Dadak | Implementation of recommendation section for workspaces and collaborators. | 19.02.2021 |
-| 2 | Burhan Can Akkuş | Implementation of the activity stream. | 19.02.2021 |
-| 3 | Hasan Ramazan Yurt | Implementation of recommendation section for the profile. | 19.02.2021 |
-| 4 | Umutcan Uvut | Implementation of upcoming events widget section. | 19.02.2021 |
+| 1 | Ahmet Dadak | Implementation of recommendation section for workspaces and collaborators. | 19.01.2021 |
+| 2 | Burhan Can Akkuş | Implementation of the activity stream. | 19.01.2021 |
+| 3 | Hasan Ramazan Yurt | Implementation of recommendation section for the profile. | 19.01.2021 |
+| 4 | Umutcan Uvut | Implementation of upcoming events widget section. | 19.01.2021 |
