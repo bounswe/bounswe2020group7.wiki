@@ -2,21 +2,41 @@
 Platon is an academic collaboration platform that unites everyone that has interest in being part of a research project. It is prepared by 7th group for CMPE 352/451 course, Bogazici University students. 
 ## For Guests
 If you do not have an account yet, you can still use some functionalities of Platon. You can search for users, upcoming events, and even workspaces that are currently being worked on or published. You can see the trending projects.
-If you want to be a part of Platon, you may register with providing your name, surname, email and your job.
+--------- 1
+If you want to be a part of Platon, you may register by providing your name, surname, email and your job. To go to the register page, click register on the right top.
+--------- 2
 Further, you can link your Google Scholar and ResearchGate accounts to fetch your projects.
 You have to give an email address in use, since a verification code will be sent to it. You have to verify your account to log in.
+You have to accept Terms&Conditions to register.
+
 ## For Users
-Platon does not require a username for the users. You may log in with providing your email address and password.
+Platon does not require a username for the users. You may log in with providing your email address and password. To log in, click on the LOGIN button on the right top.
+--------- 3
+--------- 4
+--------- 5
 ### Your Profile
 To go to your profile, click on the profile icon on the right top.
+--------- 6
+--------- 7
+--------- 8
 You may personalize your profile by several ways:
 #### Change Account Information
-If you are not satisfied with your current information, you may click "Edit Profile" button in your profile page. Here, you may add some of your skills, change your current information, upload a profile photo, and link your Google Scholar and ResearchGate accounts. You can change the privacy of your profile (see Engaging With Other Profiles)
+If you are not satisfied with your current information, you may click "Edit Profile" button in your profile page. 
+--------- 9
+Here, you may add some of your skills, change your current information, upload a profile photo, and link your Google Scholar and ResearchGate accounts. You can change the privacy of your profile (see Engaging With Other Profiles)
 If you link your account, the projects you registered there will be automatically uploaded to your profile.
 You may add yourself an existing skill, or you may create a skill. You can choose from the list for existing skills, or just type the skill name you want to add and then click the add button.
-You may also click the "Create Research" button to add your past research. You need to provide your project's title, a description of it, and also a date. Date and title are mandatory. You can edit your research information later on by clicking "Update Research" button. You can also delete it, if you change your mind.
+--------- 10
+You may also click the "Create Research" button on your profile to add your past research.
+--------- 11
+You need to provide your project's title, a description of it, and also a date. Date and title are mandatory. 
+--------- 12
+You can edit your research information later on by clicking "Update Research" button. 
+--------- 13
+You can also delete it by clicking the delete button, if you change your mind.
+--------- 15
 #### Engaging With Other Profiles
-There are two types of profiles in Platon: public and private. If you choose the privacy of your account as public, other profiles can see your name, surname, job, institution, skills, followers, following, and past research information. Registered users will be able to follow you without sending a follow request first
+There are two types of profiles in Platon: public and private. If you choose the privacy of your account as public, other profiles can see your name, surname, job, institution, skills, followers, following, and past research information. Registered users will be able to follow you without sending a follow request first.
 If you want a private profile, other users and guests can only view your name, surname, profile photo and your job. To view your other personal information, they will have to send you a follow request. You will have the option to accept and reject their request.
 If you accept, they will view your information as if you had a public account.
 You can see your followers, following, and follow requests in your profile under the tabs named "FOLLOWERS", "FOLLOWING", and "REQUESTS" respectively.
