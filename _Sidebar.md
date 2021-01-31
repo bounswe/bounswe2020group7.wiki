@@ -35,8 +35,13 @@ ___
   * [**Milestone Report 2 (26.05.2020)**](https://github.com/bounswe/bounswe2020group7/blob/master/practice-app/M2-Group7.pdf)
   * [**Milestone Report 3 (29.11.2020)**](https://github.com/bounswe/bounswe2020group7/blob/master/deliverables/M3-Group7.pdf)
   * [**Milestone Report 4 (05.01.2021)**](https://github.com/bounswe/bounswe2020group7/blob/master/deliverables/M4-Group7.pdf)
-* [**API Documentation**](https://github.com/bounswe/bounswe2020group7/wiki/API-Documentation)
-
+  * [**Milestone Report 5 (Final Milestone) (31.01.2021)**](https://github.com/bounswe/bounswe2020group7/blob/master/deliverables/FinalMilestone-Group7.pdf)
+* API Documentation
+  * [**API Documentation (352)**](https://github.com/bounswe/bounswe2020group7/wiki/API-Documentation)
+  * [**API Documentation (451)**](https://github.com/bounswe/bounswe2020group7/blob/master/deliverables/platon_api_documantation.pdf)
+* Manuals
+  * [**User Manual**](https://github.com/bounswe/bounswe2020group7/blob/master/deliverables/platon_user_manual.pdf)
+  * [**System Manual**](https://github.com/bounswe/bounswe2020group7/blob/master/deliverables/platon_system_manual.pdf)
 ___
 ## <img src="https://github.com/bounswe/bounswe2020group7/blob/master/non_project/team_cool_old3.png?raw=true"  width="207" height="30" />
 
